@@ -306,8 +306,8 @@ Basilio Quill,Kill,Thank goodness.,[chuckles] Thank goodness.,To review,,M5 Rogu
 Basilio Quill,Kill,That settles it.,[chuckles] That settles it.,To review,,M5 Rogue,1,11_basilio_quill.kill.3
 Basilio Quill,Kill,No claim there.,[chuckles] No claim there.,To review,,M5 Rogue,1,11_basilio_quill.kill.4
 Basilio Quill,Big kill,That was a very expensive ship.,[laughs] That was a very expensive ship.,To review,,M5 Rogue,1,11_basilio_quill.bigkill.0
-Basilio Quill,Big kill,Imagine the cargo space.,[laughs] Imagine the cargo space.,To review,,M5 Rogue,1,11_basilio_quill.bigkill.1
-Basilio Quill,Big kill,I'd hate to insure that.,[laughs] I'd hate to insure that.,To review,,M5 Rogue,1,11_basilio_quill.bigkill.2
+Basilio Quill,Big kill,Imagine the cargo space.,[cheerfully] Imagine the cargo space.,To review,Tag changed: fewer laughs,M5 Rogue,1,11_basilio_quill.bigkill.1
+Basilio Quill,Big kill,I'd hate to insure that.,[cheerfully] I'd hate to insure that.,To review,Tag changed: fewer laughs,M5 Rogue,1,11_basilio_quill.bigkill.2
 Basilio Quill,Hurt,Has anything broken loose back there?,[annoyed] Has anything broken loose back there?,To review,,M5 Rogue,1,11_basilio_quill.hurt.0
 Basilio Quill,Hurt,I just had that fixed.,[annoyed] I just had that fixed.,To review,,M5 Rogue,1,11_basilio_quill.hurt.1
 Basilio Quill,Hurt,What fell over?,[annoyed] What fell over?,To review,,M5 Rogue,1,11_basilio_quill.hurt.2
@@ -490,37 +490,37 @@ Juno Rask,Deploy,Last Laugh here.,[playfully] Last Laugh here.,To review,,F4 Fir
 Juno Rask,Deploy,Anybody taking bets?,[playfully] Anybody taking bets?,To review,,F4 Firebrand,1.05,18_juno_rask.deploy.2
 Juno Rask,Deploy,I've got a good feeling. Weird.,[playfully] I've got a good feeling. Weird.,To review,,F4 Firebrand,1.05,18_juno_rask.deploy.3
 Juno Rask,Kill,Missed me. My turn.,[laughs] Missed me. My turn.,To review,,F4 Firebrand,1.05,18_juno_rask.kill.0
-Juno Rask,Kill,Bad luck.,[laughs] Bad luck.,To review,,F4 Firebrand,1.05,18_juno_rask.kill.1
-Juno Rask,Kill,That's my cue.,[laughs] That's my cue.,To review,,F4 Firebrand,1.05,18_juno_rask.kill.2
-Juno Rask,Kill,Ha! Got one.,[laughs] Ha! Got one.,To review,,F4 Firebrand,1.05,18_juno_rask.kill.3
-Juno Rask,Kill,Missed your chance.,[laughs] Missed your chance.,To review,,F4 Firebrand,1.05,18_juno_rask.kill.4
+Juno Rask,Kill,Bad luck.,[playfully] Bad luck.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.kill.1
+Juno Rask,Kill,That's my cue.,[sarcastically] That's my cue.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.kill.2
+Juno Rask,Kill,Ha! Got one.,[smug] Ha! Got one.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.kill.3
+Juno Rask,Kill,Missed your chance.,[cheerfully] Missed your chance.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.kill.4
 Juno Rask,Big kill,Quite the dramatic exit.,[laughs] Quite the dramatic exit.,To review,,F4 Firebrand,1.05,18_juno_rask.bigkill.0
-Juno Rask,Big kill,Hell of a curtain call.,[laughs] Hell of a curtain call.,To review,,F4 Firebrand,1.05,18_juno_rask.bigkill.1
-Juno Rask,Big kill,I'd give that a ten.,[laughs] I'd give that a ten.,To review,,F4 Firebrand,1.05,18_juno_rask.bigkill.2
+Juno Rask,Big kill,Hell of a curtain call.,[delighted] Hell of a curtain call.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.bigkill.1
+Juno Rask,Big kill,I'd give that a ten.,[amused] I'd give that a ten.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.bigkill.2
 Juno Rask,Hurt,That almost worked.,[sarcastically] That almost worked.,To review,,F4 Firebrand,1.05,18_juno_rask.hurt.0
 Juno Rask,Hurt,Almost had me.,[sarcastically] Almost had me.,To review,,F4 Firebrand,1.05,18_juno_rask.hurt.1
 Juno Rask,Hurt,"Nice try, though.","[sarcastically] Nice try, though.",To review,,F4 Firebrand,1.05,18_juno_rask.hurt.2
-Juno Rask,Low hull,"Oh, hell. Here we go again.","[laughs nervously] Oh, hell. Here we go again.",To review,,F4 Firebrand,1.05,18_juno_rask.low.0
-Juno Rask,Low hull,Third time lucky? No thanks.,[laughs nervously] Third time lucky? No thanks.,To review,,F4 Firebrand,1.05,18_juno_rask.low.1
-Juno Rask,Low hull,I hate this part!,[laughs nervously] I hate this part!,To review,,F4 Firebrand,1.05,18_juno_rask.low.2
+Juno Rask,Low hull,"Oh, hell. Here we go again.","[strained] Oh, hell. Here we go again.",To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.low.0
+Juno Rask,Low hull,Third time lucky? No thanks.,[nervously] Third time lucky? No thanks.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.low.1
+Juno Rask,Low hull,I hate this part!,[strained] I hate this part!,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.low.2
 Juno Rask,Overload,A brief delay. Please hold.,[sighs] A brief delay. Please hold.,To review,,F4 Firebrand,1.05,18_juno_rask.overload.0
 Juno Rask,Overload,Hold the applause.,[sighs] Hold the applause.,To review,,F4 Firebrand,1.05,18_juno_rask.overload.1
 Juno Rask,Overload,Little help here?,[sighs] Little help here?,To review,,F4 Firebrand,1.05,18_juno_rask.overload.2
 Juno Rask,Ally lost,Wait. That was one of ours.,[quietly] Wait. That was one of ours.,To review,,F4 Firebrand,1.05,18_juno_rask.allylost.0
 Juno Rask,Ally lost,Oh. No jokes this time.,[quietly] Oh. No jokes this time.,To review,,F4 Firebrand,1.05,18_juno_rask.allylost.1
 Juno Rask,Ally lost,Damn. I liked them.,[quietly] Damn. I liked them.,To review,,F4 Firebrand,1.05,18_juno_rask.allylost.2
-Juno Rask,Victory,Still alive. Terrible habit of mine.,[laughs] Still alive. Terrible habit of mine.,To review,,F4 Firebrand,1.05,18_juno_rask.victory.0
-Juno Rask,Victory,Beat the odds again.,[laughs] Beat the odds again.,To review,,F4 Firebrand,1.05,18_juno_rask.victory.1
-Juno Rask,Victory,Who's collecting?,[laughs] Who's collecting?,To review,,F4 Firebrand,1.05,18_juno_rask.victory.2
+Juno Rask,Victory,Still alive. Terrible habit of mine.,[cheerfully] Still alive. Terrible habit of mine.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.victory.0
+Juno Rask,Victory,Beat the odds again.,[smug] Beat the odds again.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.victory.1
+Juno Rask,Victory,Who's collecting?,[cheerfully] Who's collecting?,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,18_juno_rask.victory.2
 Elias Finch,Deploy,Saint Elmo. Capacitors look mostly stable.,[excited] Saint Elmo. Capacitors look mostly stable.,To review,,M4 Boffin,1.10,19_elias_finch.deploy.0
 Elias Finch,Deploy,I've made a few changes.,[excited] I've made a few changes.,To review,,M4 Boffin,1.10,19_elias_finch.deploy.1
 Elias Finch,Deploy,"Engineering, watch this.","[excited] Engineering, watch this.",To review,,M4 Boffin,1.10,19_elias_finch.deploy.2
 Elias Finch,Deploy,Saint Elmo ready. I think.,[excited] Saint Elmo ready. I think.,To review,,M4 Boffin,1.10,19_elias_finch.deploy.3
 Elias Finch,Kill,"Oh, that worked beautifully.","[laughs] Oh, that worked beautifully.",To review,,M4 Boffin,1.10,19_elias_finch.kill.0
-Elias Finch,Kill,"Oh, lovely.","[laughs] Oh, lovely.",To review,,M4 Boffin,1.10,19_elias_finch.kill.1
-Elias Finch,Kill,There's the flash.,[laughs] There's the flash.,To review,,M4 Boffin,1.10,19_elias_finch.kill.2
-Elias Finch,Kill,Right on cue.,[laughs] Right on cue.,To review,,M4 Boffin,1.10,19_elias_finch.kill.3
-Elias Finch,Kill,It works!,[laughs] It works!,To review,,M4 Boffin,1.10,19_elias_finch.kill.4
+Elias Finch,Kill,"Oh, lovely.","[excited] Oh, lovely.",To review,Tag changed: fewer laughs,M4 Boffin,1.10,19_elias_finch.kill.1
+Elias Finch,Kill,There's the flash.,[cheerfully] There's the flash.,To review,Tag changed: fewer laughs,M4 Boffin,1.10,19_elias_finch.kill.2
+Elias Finch,Kill,Right on cue.,[delighted] Right on cue.,To review,Tag changed: fewer laughs,M4 Boffin,1.10,19_elias_finch.kill.3
+Elias Finch,Kill,It works!,[excited] It works!,To review,Tag changed: fewer laughs,M4 Boffin,1.10,19_elias_finch.kill.4
 Elias Finch,Big kill,Excellent. That was the control group.,[excited] Excellent. That was the control group.,To review,,M4 Boffin,1.10,19_elias_finch.bigkill.0
 Elias Finch,Big kill,Did we get that on film?,[excited] Did we get that on film?,To review,,M4 Boffin,1.10,19_elias_finch.bigkill.1
 Elias Finch,Big kill,That's going in the paper.,[excited] That's going in the paper.,To review,,M4 Boffin,1.10,19_elias_finch.bigkill.2
@@ -679,10 +679,10 @@ Zora Flint,Deploy,Let me see their faces.,[confidently] Let me see their faces.,
 Zora Flint,Deploy,Widowmaker here.,[confidently] Widowmaker here.,To review,,F4 Firebrand,1.05,25_zora_flint.deploy.2
 Zora Flint,Deploy,I want names before we start.,[confidently] I want names before we start.,To review,,F4 Firebrand,1.05,25_zora_flint.deploy.3
 Zora Flint,Kill,You were warned.,[laughs] You were warned.,To review,,F4 Firebrand,1.05,25_zora_flint.kill.0
-Zora Flint,Kill,Not the one.,[laughs] Not the one.,To review,,F4 Firebrand,1.05,25_zora_flint.kill.1
-Zora Flint,Kill,Stay down.,[laughs] Stay down.,To review,,F4 Firebrand,1.05,25_zora_flint.kill.2
-Zora Flint,Kill,You had your chance.,[laughs] You had your chance.,To review,,F4 Firebrand,1.05,25_zora_flint.kill.3
-Zora Flint,Kill,Who's next?,[laughs] Who's next?,To review,,F4 Firebrand,1.05,25_zora_flint.kill.4
+Zora Flint,Kill,Not the one.,[fiercely] Not the one.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,25_zora_flint.kill.1
+Zora Flint,Kill,Stay down.,[grimly] Stay down.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,25_zora_flint.kill.2
+Zora Flint,Kill,You had your chance.,[coldly] You had your chance.,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,25_zora_flint.kill.3
+Zora Flint,Kill,Who's next?,[satisfied] Who's next?,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,25_zora_flint.kill.4
 Zora Flint,Big kill,Get me the crew list for that one.,[triumphant] Get me the crew list for that one.,To review,,F4 Firebrand,1.05,25_zora_flint.bigkill.0
 Zora Flint,Big kill,Find out who was aboard.,[triumphant] Find out who was aboard.,To review,,F4 Firebrand,1.05,25_zora_flint.bigkill.1
 Zora Flint,Big kill,They won't be taking anyone else.,[triumphant] They won't be taking anyone else.,To review,,F4 Firebrand,1.05,25_zora_flint.bigkill.2
@@ -1003,10 +1003,10 @@ Jett Halden,Deploy,Bet I can make that.,[excited] Bet I can make that.,To review
 Jett Halden,Deploy,Halden coming through.,[excited] Halden coming through.,To review,,L2 Library (Jett),1.15,37_jett_halden.deploy.2
 Jett Halden,Deploy,Don't blink.,[excited] Don't blink.,To review,,L2 Library (Jett),1.15,37_jett_halden.deploy.3
 Jett Halden,Kill,Told you I would fit.,[laughs] Told you I would fit.,To review,,L2 Library (Jett),1.15,37_jett_halden.kill.0
-Jett Halden,Kill,Too slow!,[laughs] Too slow!,To review,,L2 Library (Jett),1.15,37_jett_halden.kill.1
-Jett Halden,Kill,Told you I'd fit.,[laughs] Told you I'd fit.,To review,,L2 Library (Jett),1.15,37_jett_halden.kill.2
-Jett Halden,Kill,Just squeezed by.,[laughs] Just squeezed by.,To review,,L2 Library (Jett),1.15,37_jett_halden.kill.3
-Jett Halden,Kill,See that?,[laughs] See that?,To review,,L2 Library (Jett),1.15,37_jett_halden.kill.4
+Jett Halden,Kill,Too slow!,[excited] Too slow!,To review,Tag changed: fewer laughs,L2 Library (Jett),1.15,37_jett_halden.kill.1
+Jett Halden,Kill,Told you I'd fit.,[cheerfully] Told you I'd fit.,To review,Tag changed: fewer laughs,L2 Library (Jett),1.15,37_jett_halden.kill.2
+Jett Halden,Kill,Just squeezed by.,[delighted] Just squeezed by.,To review,Tag changed: fewer laughs,L2 Library (Jett),1.15,37_jett_halden.kill.3
+Jett Halden,Kill,See that?,[excited] See that?,To review,Tag changed: fewer laughs,L2 Library (Jett),1.15,37_jett_halden.kill.4
 Jett Halden,Big kill,Plenty of room now!,[excited] Plenty of room now!,To review,,L2 Library (Jett),1.15,37_jett_halden.bigkill.0
 Jett Halden,Big kill,What a gap!,[excited] What a gap!,To review,,L2 Library (Jett),1.15,37_jett_halden.bigkill.1
 Jett Halden,Big kill,You could fly anything through there.,[excited] You could fly anything through there.,To review,,L2 Library (Jett),1.15,37_jett_halden.bigkill.2
@@ -1192,19 +1192,19 @@ Mira Quill,Deploy,Jackdaw here. I'm ready!,[playfully] Jackdaw here. I'm ready!,
 Mira Quill,Deploy,Can I come with you?,[playfully] Can I come with you?,To review,,F5 Quicksilver,1.05,44_mira_quill.deploy.2
 Mira Quill,Deploy,Wait for me!,[playfully] Wait for me!,To review,,F5 Quicksilver,1.05,44_mira_quill.deploy.3
 Mira Quill,Kill,Did you see me get through?,[laughs] Did you see me get through?,To review,,F5 Quicksilver,1.05,44_mira_quill.kill.0
-Mira Quill,Kill,Got one!,[laughs] Got one!,To review,,F5 Quicksilver,1.05,44_mira_quill.kill.1
-Mira Quill,Kill,"That counted, right?","[laughs] That counted, right?",To review,,F5 Quicksilver,1.05,44_mira_quill.kill.2
-Mira Quill,Kill,There it goes!,[laughs] There it goes!,To review,,F5 Quicksilver,1.05,44_mira_quill.kill.3
-Mira Quill,Kill,I saw it first!,[laughs] I saw it first!,To review,,F5 Quicksilver,1.05,44_mira_quill.kill.4
+Mira Quill,Kill,Got one!,[dryly] Got one!,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.kill.1
+Mira Quill,Kill,"That counted, right?","[playfully] That counted, right?",To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.kill.2
+Mira Quill,Kill,There it goes!,[smug] There it goes!,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.kill.3
+Mira Quill,Kill,I saw it first!,[dryly] I saw it first!,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.kill.4
 Mira Quill,Big kill,I got it. I actually got it!,[laughs] I got it. I actually got it!,To review,,F5 Quicksilver,1.05,44_mira_quill.bigkill.0
-Mira Quill,Big kill,Look at it go!,[laughs] Look at it go!,To review,,F5 Quicksilver,1.05,44_mira_quill.bigkill.1
-Mira Quill,Big kill,How did we manage that?,[laughs] How did we manage that?,To review,,F5 Quicksilver,1.05,44_mira_quill.bigkill.2
+Mira Quill,Big kill,Look at it go!,[delighted] Look at it go!,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.bigkill.1
+Mira Quill,Big kill,How did we manage that?,[amused] How did we manage that?,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.bigkill.2
 Mira Quill,Hurt,Clipped a feather.,[sarcastically] Clipped a feather.,To review,,F5 Quicksilver,1.05,44_mira_quill.hurt.0
 Mira Quill,Hurt,Just a scratch. I think.,[sarcastically] Just a scratch. I think.,To review,,F5 Quicksilver,1.05,44_mira_quill.hurt.1
 Mira Quill,Hurt,"Hey, that hurt!","[sarcastically] Hey, that hurt!",To review,,F5 Quicksilver,1.05,44_mira_quill.hurt.2
-Mira Quill,Low hull,I need help getting out.,[laughs nervously] I need help getting out.,To review,,F5 Quicksilver,1.05,44_mira_quill.low.0
-Mira Quill,Low hull,Somebody come get me!,[laughs nervously] Somebody come get me!,To review,,F5 Quicksilver,1.05,44_mira_quill.low.1
-Mira Quill,Low hull,I can't get clear!,[laughs nervously] I can't get clear!,To review,,F5 Quicksilver,1.05,44_mira_quill.low.2
+Mira Quill,Low hull,I need help getting out.,[nervously] I need help getting out.,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.low.0
+Mira Quill,Low hull,Somebody come get me!,[shakily] Somebody come get me!,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.low.1
+Mira Quill,Low hull,I can't get clear!,[nervously] I can't get clear!,To review,Tag changed: fewer laughs,F5 Quicksilver,1.05,44_mira_quill.low.2
 Mira Quill,Overload,I'm overloaded. Cover me!,[sighs] I'm overloaded. Cover me!,To review,,F5 Quicksilver,1.05,44_mira_quill.overload.0
 Mira Quill,Overload,My shields are gone!,[sighs] My shields are gone!,To review,,F5 Quicksilver,1.05,44_mira_quill.overload.1
 Mira Quill,Overload,I'm stuck. Help!,[sighs] I'm stuck. Help!,To review,,F5 Quicksilver,1.05,44_mira_quill.overload.2
@@ -1354,13 +1354,13 @@ Jill,Deploy,Scarlet Regnant ready.,[confidently] Scarlet Regnant ready.,To revie
 Jill,Deploy,Let me at them.,[confidently] Let me at them.,To review,,F4 Firebrand,1.05,50_jill.deploy.2
 Jill,Deploy,"Oh, this'll be fun.","[confidently] Oh, this'll be fun.",To review,,F4 Firebrand,1.05,50_jill.deploy.3
 Jill,Kill,Down and staying down.,[laughs] Down and staying down.,To review,,F4 Firebrand,1.05,50_jill.kill.0
-Jill,Kill,That's one!,[laughs] That's one!,To review,,F4 Firebrand,1.05,50_jill.kill.1
-Jill,Kill,Down you go!,[laughs] Down you go!,To review,,F4 Firebrand,1.05,50_jill.kill.2
-Jill,Kill,Who's next?,[laughs] Who's next?,To review,,F4 Firebrand,1.05,50_jill.kill.3
-Jill,Kill,Count it!,[laughs] Count it!,To review,,F4 Firebrand,1.05,50_jill.kill.4
+Jill,Kill,That's one!,[smug] That's one!,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,50_jill.kill.1
+Jill,Kill,Down you go!,[mocking] Down you go!,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,50_jill.kill.2
+Jill,Kill,Who's next?,[confidently] Who's next?,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,50_jill.kill.3
+Jill,Kill,Count it!,[dismissively] Count it!,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,50_jill.kill.4
 Jill,Big kill,Now that's a kill.,[laughs] Now that's a kill.,To review,,F4 Firebrand,1.05,50_jill.bigkill.0
-Jill,Big kill,Now we're talking!,[laughs] Now we're talking!,To review,,F4 Firebrand,1.05,50_jill.bigkill.1
-Jill,Big kill,That one's worth two!,[laughs] That one's worth two!,To review,,F4 Firebrand,1.05,50_jill.bigkill.2
+Jill,Big kill,Now we're talking!,[smug] Now we're talking!,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,50_jill.bigkill.1
+Jill,Big kill,That one's worth two!,[delighted] That one's worth two!,To review,Tag changed: fewer laughs,F4 Firebrand,1.05,50_jill.bigkill.2
 Jill,Hurt,Took a hit. Hit them back harder.,[annoyed] Took a hit. Hit them back harder.,To review,,F4 Firebrand,1.05,50_jill.hurt.0
 Jill,Hurt,Just a scratch.,[annoyed] Just a scratch.,To review,,F4 Firebrand,1.05,50_jill.hurt.1
 Jill,Hurt,Ha! My turn.,[annoyed] Ha! My turn.,To review,,F4 Firebrand,1.05,50_jill.hurt.2
@@ -1651,10 +1651,10 @@ Rafael Montoya,Deploy,You're on the air!,[grandly] You're on the air!,To review,
 Rafael Montoya,Deploy,"Folks, have I got a show for you.","[grandly] Folks, have I got a show for you.",To review,,L5 Library (Montoya),1,61_rafael_montoya.deploy.2
 Rafael Montoya,Deploy,Are we live? Good.,[grandly] Are we live? Good.,To review,,L5 Library (Montoya),1,61_rafael_montoya.deploy.3
 Rafael Montoya,Kill,Cut to commercial.,[laughs] Cut to commercial.,To review,,L5 Library (Montoya),1,61_rafael_montoya.kill.0
-Rafael Montoya,Kill,That's a wrap!,[laughs] That's a wrap!,To review,,L5 Library (Montoya),1,61_rafael_montoya.kill.1
-Rafael Montoya,Kill,You heard it here first!,[laughs] You heard it here first!,To review,,L5 Library (Montoya),1,61_rafael_montoya.kill.2
-Rafael Montoya,Kill,"Goodnight, folks!","[laughs] Goodnight, folks!",To review,,L5 Library (Montoya),1,61_rafael_montoya.kill.3
-Rafael Montoya,Kill,And they're out!,[laughs] And they're out!,To review,,L5 Library (Montoya),1,61_rafael_montoya.kill.4
+Rafael Montoya,Kill,That's a wrap!,[theatrically] That's a wrap!,To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.1
+Rafael Montoya,Kill,You heard it here first!,[grandly] You heard it here first!,To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.2
+Rafael Montoya,Kill,"Goodnight, folks!","[smug] Goodnight, folks!",To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.3
+Rafael Montoya,Kill,And they're out!,[theatrically] And they're out!,To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.4
 Rafael Montoya,Big kill,That's a headline.,[grandly] That's a headline.,To review,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.0
 Rafael Montoya,Big kill,There's your headline!,[grandly] There's your headline!,To review,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.1
 Rafael Montoya,Big kill,Tell me we recorded that!,[grandly] Tell me we recorded that!,To review,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.2
