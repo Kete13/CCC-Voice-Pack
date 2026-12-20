@@ -1,8 +1,9 @@
 """Generate voice lines with the ElevenLabs API.
 
 Reads generate-request.json (which lines), manifest/lines.csv (the script), manifest/voices.json
-(voice IDs) and manifest/settings.json (model and effects). Writes mono .ogg files to
-sounds/ccc_voices/<captain>/<event>_<variant>.ogg and a log to logs/<request_id>.md.
+(voice IDs) and manifest/settings.json (model and effects). Writes clean mono .ogg masters to
+masters/<captain>/<event>_<variant>.ogg, then the in-game version with the radio effect to
+sounds/ccc_voices/<captain>/<event>_<variant>.ogg, and a log to logs/<request_id>.md.
 
 The API key comes from the ELEVENLABS_API_KEY environment variable (a GitHub secret).
 Uses only the Python standard library, plus ffmpeg for the .ogg conversion.
@@ -27,8 +28,9 @@ def api(method, path, key, body=None):
 
 
 def out_path(line_id):
+    """Clean master; the in-game file (with the radio effect) is made from it by tools/apply_radio.py."""
     captain, event, variant = line_id.split(".")
-    return os.path.join("sounds", "ccc_voices", captain, f"{event}_{variant}.ogg")
+    return os.path.join("masters", captain, f"{event}_{variant}.ogg")
 
 
 def voice_key(voice):
@@ -114,6 +116,14 @@ def main():
                             "-c:a", "libvorbis", "-q:a", "5", dest], check=True)
             made.append((r, path, headers.get("request-id", "")))
             time.sleep(0.5)
+
+    if made:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from apply_radio import process
+        pp = settings["post_process"]
+        for r, p, _ in made:
+            process(os.path.join(ROOT, p), os.path.join(ROOT, p.replace("masters", os.path.join("sounds", "ccc_voices"), 1)), pp)
+        log.append(f"Applied `{pp['name']}` to {len(made)} files (masters kept in `masters/`).")
 
     log += ["", "| Line ID | Spoken text | File |", "| --- | --- | --- |"]
     log += [f"| {r['Line ID']} | {r['Spoken text (with tags)']} | `{p}` |" for r, p, _ in made]

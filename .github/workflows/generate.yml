@@ -38,7 +38,7 @@ jobs:
           git config user.name "voice-pack-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add sounds logs
+          git add masters sounds logs
           git commit -m "Voice lines: $id (${{ steps.gen.outcome }})" || echo "nothing to commit"
           git push -f origin "$branch"
 

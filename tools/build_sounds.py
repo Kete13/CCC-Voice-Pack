@@ -57,6 +57,13 @@ def main():
             lengths[f"ccc_voice_{captain}_{event}_{variant}"] = round(
                 ogg_seconds(os.path.join(folder, name)), 3)
 
+    mbase = os.path.join(ROOT, "masters")
+    for captain in sorted(os.listdir(mbase)) if os.path.isdir(mbase) else []:
+        if not os.path.isdir(os.path.join(mbase, captain)):
+            continue
+        for name in os.listdir(os.path.join(mbase, captain)):
+            if name.endswith(".ogg") and not os.path.exists(os.path.join(base, captain, name)):
+                problems.append(f"masters/{captain}/{name} has no processed file: run tools/apply_radio.py")
     for n in notes:
         print("note:", n)
     for p in problems:
