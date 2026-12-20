@@ -1274,12 +1274,12 @@ Valeria,Deploy,"Oh, look at them all!","[commanding] Oh, look at them all!",Appr
 Valeria,Deploy,Your queen is here. Try to keep up.,[commanding] Your queen is here. Try to keep up.,Approved,,F4 Firebrand,1.05,47_valeria.deploy.3
 Valeria,Kill,Bitten. Next.,[triumphant] Bitten. Next.,Approved,,F4 Firebrand,1.05,47_valeria.kill.0
 Valeria,Kill,Next!,[triumphant] Next!,Approved,,F4 Firebrand,1.05,47_valeria.kill.1
-Valeria,Kill,Down you go.,[triumphant] Down you go.,Approved,,F4 Firebrand,1.05,47_valeria.kill.2
-Valeria,Kill,"Oh, lovely.","[triumphant] Oh, lovely.",Approved,,F4 Firebrand,1.05,47_valeria.kill.3
+Valeria,Kill,Down you go.,[dismissively] Down you go.,Approved,Tag changed: less repetition,F4 Firebrand,1.05,47_valeria.kill.2
+Valeria,Kill,"Oh, lovely.","[amused] Oh, lovely.",Approved,Tag changed: less repetition,F4 Firebrand,1.05,47_valeria.kill.3
 Valeria,Kill,Now there's a lesson.,[triumphant] Now there's a lesson.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.kill.4
-Valeria,Big kill,A big one. Put that in the chronicles.,[laughs] A big one. Put that in the chronicles.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.bigkill.0
+Valeria,Big kill,A big one. Put that in the chronicles.,[proudly] A big one. Put that in the chronicles.,Approved,New wording: update CaptainChatter.java to match. Tag changed: fewer laughs,F4 Firebrand,1.05,47_valeria.bigkill.0
 Valeria,Big kill,What a magnificent sight!,[laughs] What a magnificent sight!,Approved,,F4 Firebrand,1.05,47_valeria.bigkill.1
-Valeria,Big kill,I'm going to commission a painting,[laughs] I'm going to commission a painting.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.bigkill.2
+Valeria,Big kill,I'm going to commission a painting,[delighted] I'm going to commission a painting.,Approved,New wording: update CaptainChatter.java to match. Tag changed: fewer laughs,F4 Firebrand,1.05,47_valeria.bigkill.2
 Valeria,Hurt,A little blood. Queens bleed too.,[furious] A little blood. Queens bleed too.,Approved,,F4 Firebrand,1.05,47_valeria.hurt.0
 Valeria,Hurt,My blue blood is all over the console,[furious] My blue blood is all over the console.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.hurt.1
 Valeria,Hurt,They'll pay for that.,[furious] They'll pay for that.,Approved,,F4 Firebrand,1.05,47_valeria.hurt.2

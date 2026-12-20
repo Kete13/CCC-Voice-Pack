@@ -1,16 +1,8 @@
 {
   "_comment": "Committing a change to this file starts a generation run. filter matches the start of Line IDs; lines, if given, lists exact Line IDs instead.",
-  "request_id": "003-nyx-fewer-laughs",
-  "filter": "06_nyx_serrano",
-  "lines": [
-    "06_nyx_serrano.bigkill.0",
-    "06_nyx_serrano.bigkill.2",
-    "06_nyx_serrano.kill.0",
-    "06_nyx_serrano.kill.2",
-    "06_nyx_serrano.kill.3",
-    "06_nyx_serrano.kill.4"
-  ],
+  "request_id": "004-valeria",
+  "filter": "47_valeria",
   "include_unreviewed": false,
-  "force": true,
+  "force": false,
   "dry_run": false
 }
