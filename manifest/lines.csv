@@ -161,33 +161,33 @@ Lucien Valcourt,Ally lost,I knew their colours.,[solemnly] I knew their colours.
 Lucien Valcourt,Victory,"Victory, and with honour intact.","[proudly] Victory, and with honour intact.",To review,,M2 Patrician,0.90,05_lucien_valcourt.victory.0
 Lucien Valcourt,Victory,You have my thanks.,[proudly] You have my thanks.,To review,,M2 Patrician,0.90,05_lucien_valcourt.victory.1
 Lucien Valcourt,Victory,"A splendid showing, all of you.","[proudly] A splendid showing, all of you.",To review,,M2 Patrician,0.90,05_lucien_valcourt.victory.2
-Nyx Serrano,Deploy,Still getting me on your screens? Good.,[confidently] Still getting me on your screens? Good.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.0
-Nyx Serrano,Deploy,Miss me?,[confidently] Miss me?,To review,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.1
-Nyx Serrano,Deploy,Try to keep this off the record.,[confidently] Try to keep this off the record.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.2
-Nyx Serrano,Deploy,Afterimage. Just passing through.,[confidently] Afterimage. Just passing through.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.3
-Nyx Serrano,Kill,Too slow.,[laughs] Too slow.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.kill.0
-Nyx Serrano,Kill,You blinked.,[laughs] You blinked.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.kill.1
-Nyx Serrano,Kill,Bye.,[laughs] Bye.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.kill.2
-Nyx Serrano,Kill,Never saw us.,[laughs] Never saw us.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.kill.3
-Nyx Serrano,Kill,Nice try.,[laughs] Nice try.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.kill.4
-Nyx Serrano,Big kill,"Big one down. Hold on, let me enjoy it.","[laughs] Big one down. Hold on, let me enjoy it.",To review,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.0
-Nyx Serrano,Big kill,Can we get a picture?,[laughs] Can we get a picture?,To review,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.1
-Nyx Serrano,Big kill,"Oh, that looked expensive.","[laughs] Oh, that looked expensive.",To review,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.2
-Nyx Serrano,Hurt,They actually hit me. Rude.,[annoyed] They actually hit me. Rude.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.hurt.0
-Nyx Serrano,Hurt,Hey! That was close.,[annoyed] Hey! That was close.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.hurt.1
-Nyx Serrano,Hurt,They can see me?,[annoyed] They can see me?,To review,,F5 Quicksilver,1.10,06_nyx_serrano.hurt.2
-Nyx Serrano,Low hull,I'm hit bad. Get me out of sight.,[defiant] I'm hit bad. Get me out of sight.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.low.0
-Nyx Serrano,Low hull,I need to disappear. Now.,[defiant] I need to disappear. Now.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.low.1
-Nyx Serrano,Low hull,I'm not dying twice.,[defiant] I'm not dying twice.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.low.2
-Nyx Serrano,Overload,"Overloaded, I'm exposed. Move.","[frustrated] Overloaded, I'm exposed. Move.",To review,,F5 Quicksilver,1.10,06_nyx_serrano.overload.0
-Nyx Serrano,Overload,Bad time to be visible.,[frustrated] Bad time to be visible.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.overload.1
-Nyx Serrano,Overload,Cover me. Quick!,[frustrated] Cover me. Quick!,To review,,F5 Quicksilver,1.10,06_nyx_serrano.overload.2
-Nyx Serrano,Ally lost,Who just dropped off my scope?,[angrily] Who just dropped off my scope?,To review,,F5 Quicksilver,1.10,06_nyx_serrano.allylost.0
-Nyx Serrano,Ally lost,"Wait, who vanished?","[angrily] Wait, who vanished?",To review,,F5 Quicksilver,1.10,06_nyx_serrano.allylost.1
-Nyx Serrano,Ally lost,Check for pods. I'll wait.,[angrily] Check for pods. I'll wait.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.allylost.2
-Nyx Serrano,Victory,Done. They never saw it coming.,[smug] Done. They never saw it coming.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.victory.0
-Nyx Serrano,Victory,Still officially dead.,[smug] Still officially dead.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.victory.1
-Nyx Serrano,Victory,You didn't see me.,[smug] You didn't see me.,To review,,F5 Quicksilver,1.10,06_nyx_serrano.victory.2
+Nyx Serrano,Deploy,Try to keep up,[confidently] Try to keep up.,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.deploy.0
+Nyx Serrano,Deploy,Miss me?,[confidently] Miss me?,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.1
+Nyx Serrano,Deploy,Try to keep this off the record.,[confidently] Try to keep this off the record.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.2
+Nyx Serrano,Deploy,Afterimage reporting.,[confidently] Afterimage reporting.,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.deploy.3
+Nyx Serrano,Kill,Too slow.,[laughs] Too slow.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.0
+Nyx Serrano,Kill,You blinked.,[laughs] You blinked.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.1
+Nyx Serrano,Kill,Bye.,[laughs] Bye.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.2
+Nyx Serrano,Kill,Never saw us.,[laughs] Never saw us.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.3
+Nyx Serrano,Kill,Nice try.,[laughs] Nice try.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.4
+Nyx Serrano,Big kill,"Big one down. Hold on, let me enjoy it.","[laughs] Big one down. Hold on, let me enjoy it.",Approved,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.0
+Nyx Serrano,Big kill,Can we get a picture?,[laughs] Can we get a picture?,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.1
+Nyx Serrano,Big kill,"Oh, that looked expensive.","[laughs] Oh, that looked expensive.",Approved,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.2
+Nyx Serrano,Hurt,They actually hit me!,[annoyed] They actually hit me!,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.hurt.0
+Nyx Serrano,Hurt,Hey! That was close.,[annoyed] Hey! That was close.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.hurt.1
+Nyx Serrano,Hurt,They actually tracked that?,[annoyed] They actually tracked that?,Approved,Reworded from stealth to speed (was: They can see me?). Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.hurt.2
+Nyx Serrano,Low hull,I'm hit bad. Get me out of here!,[urgently] I'm hit bad. Get me out of here!,Approved,Reworded (was: Get me out of sight). Tag changed to suit the line. Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.low.0
+Nyx Serrano,Low hull,I need to jump clear. Now.,[urgently] I need to jump clear. Now.,Approved,Reworded from stealth to speed (was: I need to disappear). Tag changed to suit the line. Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.low.1
+Nyx Serrano,Low hull,I'm not dying twice.,[defiant] I'm not dying twice.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.low.2
+Nyx Serrano,Overload,"Overloaded, I'm exposed!","[frustrated] Overloaded, I'm exposed!",Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.overload.0
+Nyx Serrano,Overload,Bad time to be standing still.,[frustrated] Bad time to be standing still.,Approved,Reworded from stealth to speed (was: Bad time to be visible). Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.overload.1
+Nyx Serrano,Overload,Cover me. Quick!,[frustrated] Cover me. Quick!,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.overload.2
+Nyx Serrano,Ally lost,Who just dropped off my scope?,[angrily] Who just dropped off my scope?,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.allylost.0
+Nyx Serrano,Ally lost,"Wait, who vanished?","[angrily] Wait, who vanished?",Approved,,F5 Quicksilver,1.10,06_nyx_serrano.allylost.1
+Nyx Serrano,Ally lost,Check for pods!,[urgently] Check for pods!,Approved,New wording: update CaptainChatter.java to match. Tag changed to suit the line,F5 Quicksilver,1.10,06_nyx_serrano.allylost.2
+Nyx Serrano,Victory,Done. They never saw it coming.,[smug] Done. They never saw it coming.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.victory.0
+Nyx Serrano,Victory,Still officially dead.,[smug] Still officially dead.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.victory.1
+Nyx Serrano,Victory,Blink and you missed me.,[smug] Blink and you missed me.,Approved,Reworded from stealth to speed (was: You didn't see me). Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.victory.2
 Esme Kade,Deploy,I've got a lead. Follow me in.,[focused] I've got a lead. Follow me in.,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.0
 Esme Kade,Deploy,Bloodhound here. Who are we after?,[focused] Bloodhound here. Who are we after?,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.1
 Esme Kade,Deploy,That's a familiar face.,[focused] That's a familiar face.,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.2
@@ -1268,33 +1268,33 @@ Elian Voss,Ally lost,Save their final coordinates.,[quietly] Save their final co
 Elian Voss,Victory,The chart holds. Good.,[relieved] The chart holds. Good.,To review,,F1 Old Guard,0.90,46_elian_voss.victory.0
 Elian Voss,Victory,Back on course.,[relieved] Back on course.,To review,,F1 Old Guard,0.90,46_elian_voss.victory.1
 Elian Voss,Victory,Log the passage.,[relieved] Log the passage.,To review,,F1 Old Guard,0.90,46_elian_voss.victory.2
-Valeria,Deploy,"Serpent's Kiss, on the hunt. Try to keep up.","[commanding] Serpent's Kiss, on the hunt. Try to keep up.",To review,,F4 Firebrand,1.05,47_valeria.deploy.0
-Valeria,Deploy,Raise my colours!,[commanding] Raise my colours!,To review,,F4 Firebrand,1.05,47_valeria.deploy.1
-Valeria,Deploy,"Oh, look at them all!","[commanding] Oh, look at them all!",To review,,F4 Firebrand,1.05,47_valeria.deploy.2
-Valeria,Deploy,Your queen is here. Try to keep up.,[commanding] Your queen is here. Try to keep up.,To review,,F4 Firebrand,1.05,47_valeria.deploy.3
-Valeria,Kill,Bitten. Next.,[triumphant] Bitten. Next.,To review,,F4 Firebrand,1.05,47_valeria.kill.0
-Valeria,Kill,Next!,[triumphant] Next!,To review,,F4 Firebrand,1.05,47_valeria.kill.1
-Valeria,Kill,Down you go.,[triumphant] Down you go.,To review,,F4 Firebrand,1.05,47_valeria.kill.2
-Valeria,Kill,"Oh, lovely.","[triumphant] Oh, lovely.",To review,,F4 Firebrand,1.05,47_valeria.kill.3
-Valeria,Kill,There's a lesson.,[triumphant] There's a lesson.,To review,,F4 Firebrand,1.05,47_valeria.kill.4
-Valeria,Big kill,A big one. Put it in the chronicles.,[laughs] A big one. Put it in the chronicles.,To review,,F4 Firebrand,1.05,47_valeria.bigkill.0
-Valeria,Big kill,What a magnificent sight!,[laughs] What a magnificent sight!,To review,,F4 Firebrand,1.05,47_valeria.bigkill.1
-Valeria,Big kill,I want that painted!,[laughs] I want that painted!,To review,,F4 Firebrand,1.05,47_valeria.bigkill.2
-Valeria,Hurt,A little blood. Queens bleed too.,[furious] A little blood. Queens bleed too.,To review,,F4 Firebrand,1.05,47_valeria.hurt.0
-Valeria,Hurt,Queens bleed too.,[furious] Queens bleed too.,To review,,F4 Firebrand,1.05,47_valeria.hurt.1
-Valeria,Hurt,They'll pay for that.,[furious] They'll pay for that.,To review,,F4 Firebrand,1.05,47_valeria.hurt.2
-Valeria,Low hull,Still flying. Crowns are earned the hard way.,[defiant] Still flying. Crowns are earned the hard way.,To review,,F4 Firebrand,1.05,47_valeria.low.0
-Valeria,Low hull,I haven't had my crown yet!,[defiant] I haven't had my crown yet!,To review,,F4 Firebrand,1.05,47_valeria.low.1
-Valeria,Low hull,"Hold together, you beautiful thing!","[defiant] Hold together, you beautiful thing!",To review,,F4 Firebrand,1.05,47_valeria.low.2
-Valeria,Overload,Overloaded. Worth it.,[impatiently] Overloaded. Worth it.,To review,,F4 Firebrand,1.05,47_valeria.overload.0
-Valeria,Overload,Worth it. Cover me!,[impatiently] Worth it. Cover me!,To review,,F4 Firebrand,1.05,47_valeria.overload.1
-Valeria,Overload,I regret nothing!,[impatiently] I regret nothing!,To review,,F4 Firebrand,1.05,47_valeria.overload.2
-Valeria,Ally lost,"A loyal ship, gone. Someone answers for that.","[angrily] A loyal ship, gone. Someone answers for that.",To review,,F4 Firebrand,1.05,47_valeria.allylost.0
-Valeria,Ally lost,Who did that? Give me a name.,[angrily] Who did that? Give me a name.,To review,,F4 Firebrand,1.05,47_valeria.allylost.1
-Valeria,Ally lost,They sailed under my colours.,[angrily] They sailed under my colours.,To review,,F4 Firebrand,1.05,47_valeria.allylost.2
-Valeria,Victory,They broke. Of course they broke.,[triumphant] They broke. Of course they broke.,To review,,F4 Firebrand,1.05,47_valeria.victory.0
-Valeria,Victory,Somebody fetch me a throne.,[triumphant] Somebody fetch me a throne.,To review,,F4 Firebrand,1.05,47_valeria.victory.1
-Valeria,Victory,Well? Where's my applause?,[triumphant] Well? Where's my applause?,To review,,F4 Firebrand,1.05,47_valeria.victory.2
+Valeria,Deploy,"Serpent's Kiss, on the hunt!","[commanding] Serpent's Kiss, on the hunt!",Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.deploy.0
+Valeria,Deploy,Raise my colours!,[commanding] Raise my colours!,Approved,,F4 Firebrand,1.05,47_valeria.deploy.1
+Valeria,Deploy,"Oh, look at them all!","[commanding] Oh, look at them all!",Approved,,F4 Firebrand,1.05,47_valeria.deploy.2
+Valeria,Deploy,Your queen is here. Try to keep up.,[commanding] Your queen is here. Try to keep up.,Approved,,F4 Firebrand,1.05,47_valeria.deploy.3
+Valeria,Kill,Bitten. Next.,[triumphant] Bitten. Next.,Approved,,F4 Firebrand,1.05,47_valeria.kill.0
+Valeria,Kill,Next!,[triumphant] Next!,Approved,,F4 Firebrand,1.05,47_valeria.kill.1
+Valeria,Kill,Down you go.,[triumphant] Down you go.,Approved,,F4 Firebrand,1.05,47_valeria.kill.2
+Valeria,Kill,"Oh, lovely.","[triumphant] Oh, lovely.",Approved,,F4 Firebrand,1.05,47_valeria.kill.3
+Valeria,Kill,Now there's a lesson.,[triumphant] Now there's a lesson.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.kill.4
+Valeria,Big kill,A big one. Put that in the chronicles.,[laughs] A big one. Put that in the chronicles.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.bigkill.0
+Valeria,Big kill,What a magnificent sight!,[laughs] What a magnificent sight!,Approved,,F4 Firebrand,1.05,47_valeria.bigkill.1
+Valeria,Big kill,I'm going to commission a painting,[laughs] I'm going to commission a painting.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.bigkill.2
+Valeria,Hurt,A little blood. Queens bleed too.,[furious] A little blood. Queens bleed too.,Approved,,F4 Firebrand,1.05,47_valeria.hurt.0
+Valeria,Hurt,My blue blood is all over the console,[furious] My blue blood is all over the console.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.hurt.1
+Valeria,Hurt,They'll pay for that.,[furious] They'll pay for that.,Approved,,F4 Firebrand,1.05,47_valeria.hurt.2
+Valeria,Low hull,Still flying.,[defiant] Still flying.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.low.0
+Valeria,Low hull,They haven't bested me yet!,[defiant] They haven't bested me yet!,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.low.1
+Valeria,Low hull,"Hold together, you beautiful thing!","[defiant] Hold together, you beautiful thing!",Approved,,F4 Firebrand,1.05,47_valeria.low.2
+Valeria,Overload,Overloaded. Worth it.,[impatiently] Overloaded. Worth it.,Approved,,F4 Firebrand,1.05,47_valeria.overload.0
+Valeria,Overload,Cover me!,[impatiently] Cover me!,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.overload.1
+Valeria,Overload,I regret nothing!,[impatiently] I regret nothing!,Approved,,F4 Firebrand,1.05,47_valeria.overload.2
+Valeria,Ally lost,"A loyal ship, gone.","[angrily] A loyal ship, gone.",Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.allylost.0
+Valeria,Ally lost,Who did that?,[angrily] Who did that?,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,47_valeria.allylost.1
+Valeria,Ally lost,They sailed under my colours.,[angrily] They sailed under my colours.,Approved,,F4 Firebrand,1.05,47_valeria.allylost.2
+Valeria,Victory,They broke. Of course they broke.,[triumphant] They broke. Of course they broke.,Approved,,F4 Firebrand,1.05,47_valeria.victory.0
+Valeria,Victory,Sometimes queenie has to come and sort things out.,[smug] Sometimes queenie has to come and sort things out.,Approved,New wording: update CaptainChatter.java to match. Tag changed to suit the line,F4 Firebrand,1.05,47_valeria.victory.1
+Valeria,Victory,Well? Where's my applause?,[triumphant] Well? Where's my applause?,Approved,,F4 Firebrand,1.05,47_valeria.victory.2
 Aurelian,Deploy,"Black Writ, on station. Proceed as planned.","[formally] Black Writ, on station. Proceed as planned.",To review,,M2 Patrician,0.95,48_aurelian.deploy.0
 Aurelian,Deploy,The Baron is present.,[formally] The Baron is present.,To review,,M2 Patrician,0.95,48_aurelian.deploy.1
 Aurelian,Deploy,"Observe the formation, please.","[formally] Observe the formation, please.",To review,,M2 Patrician,0.95,48_aurelian.deploy.2
