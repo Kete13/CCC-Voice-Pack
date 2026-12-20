@@ -25,6 +25,7 @@ These apply to the whole repository. Also read the shared notes in the Second-br
 
 - One change per branch, then a pull request. The maintainer merges, after listening to any new audio.
 - Propose version bumps (`mod_info.json`, `CCC-Voice-Pack.version`, `CHANGELOG.md`); don't apply them silently.
+- `masters/` holds the clean takes; never edit or delete them. The game files in `sounds/ccc_voices/` are made from them by `tools/apply_radio.py` (the damaged-radio effect).
 - After merging audio, run `tools/build_sounds.py` and commit `data/config/sounds.json`.
 - Free-plan audio is for testing only: say so in PRs, and regenerate it on a paid plan before release.
 - Don't claim anything was tested in the game unless it was. Give an in-game check for changes the game will load.

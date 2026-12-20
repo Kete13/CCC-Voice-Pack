@@ -10,5 +10,12 @@
     "filter_preset_id": "cheap_microphone",
     "distance": 0
   },
-  "max_characters_per_run": 6000
+  "max_characters_per_run": 6000,
+  "post_process": {
+    "_comment": "Applied to every master in masters/ to make the game files in sounds/ccc_voices/. Change it and run tools/apply_radio.py to re-process everything without spending credits.",
+    "name": "damaged_radio",
+    "voice_filter": "highpass=f=500,lowpass=f=2600,acompressor=threshold=0.08:ratio=6:attack=3:release=50,asoftclip=type=hard:param=2.5,vibrato=f=0.6:d=0.05",
+    "noise": "anoisesrc=c=brown:a=0.03:r=44100:seed=42,highpass=f=600,lowpass=f=3000",
+    "loudness": "loudnorm=I=-20:TP=-2:LRA=11"
+  }
 }
