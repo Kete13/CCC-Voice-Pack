@@ -7,12 +7,27 @@ Checks (exit code 1 if any fail):
 - every audio file has a row in manifest/lines.csv;
 - every row with audio is Approved (files for lines still under review are reported).
 
-Run: python3 tools/build_sounds.py        (writes sounds.json)
+Also writes data/config/ccc_voice_lengths.json: each clip's length in seconds, which CCC uses to
+let one voice start only when the last has a second or less left.
+
+Run: python3 tools/build_sounds.py        (writes sounds.json and the lengths)
      python3 tools/build_sounds.py --check (only checks; for CI)
 """
-import csv, json, os, sys
+import csv, json, os, struct, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def ogg_seconds(path):
+    """Length of an Ogg Vorbis file: the last page's granule position over the sample rate."""
+    data = open(path, "rb").read()
+    i = data.find(b"\x01vorbis")
+    if i < 0:
+        raise ValueError("not Ogg Vorbis: " + path)
+    rate = struct.unpack_from("<I", data, i + 12)[0]
+    j = data.rfind(b"OggS")
+    granule = struct.unpack_from("<q", data, j + 6)[0]
+    return granule / rate
 
 
 def main():
@@ -20,7 +35,7 @@ def main():
     with open(os.path.join(ROOT, "manifest/lines.csv"), encoding="utf-8") as f:
         rows = {r["Line ID"]: r for r in csv.DictReader(f)}
 
-    sounds, problems, notes = {}, [], []
+    sounds, lengths, problems, notes = {}, {}, [], []
     base = os.path.join(ROOT, "sounds", "ccc_voices")
     for captain in sorted(os.listdir(base)) if os.path.isdir(base) else []:
         folder = os.path.join(base, captain)
@@ -39,6 +54,8 @@ def main():
                 notes.append(f"{line_id} has audio but is '{row['Status']}' in the script")
             sounds[f"ccc_voice_{captain}_{event}_{variant}"] = [
                 {"file": f"sounds/ccc_voices/{captain}/{name}", "pitch": 1.0, "volume": 1.0}]
+            lengths[f"ccc_voice_{captain}_{event}_{variant}"] = round(
+                ogg_seconds(os.path.join(folder, name)), 3)
 
     for n in notes:
         print("note:", n)
@@ -50,6 +67,10 @@ def main():
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(sounds, f, indent=1, sort_keys=True)
+            f.write("\n")
+        # CCC reads clip lengths from here so voices can overlap by at most a second.
+        with open(os.path.join(ROOT, "data", "config", "ccc_voice_lengths.json"), "w", encoding="utf-8") as f:
+            json.dump(lengths, f, indent=1, sort_keys=True)
             f.write("\n")
     return 1 if problems else 0
 
