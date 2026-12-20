@@ -47,7 +47,8 @@ def main():
 
     allowed = {"Approved"} | ({"To review"} if req.get("include_unreviewed") else set())
     wanted = set(req.get("lines") or [])
-    match = (lambda r: r["Line ID"] in wanted) if wanted else (lambda r: r["Line ID"].startswith(req["filter"]))
+    prefixes = tuple(req["filter"]) if isinstance(req.get("filter"), list) else (req.get("filter") or "",)
+    match = (lambda r: r["Line ID"] in wanted) if wanted else (lambda r: r["Line ID"].startswith(prefixes))
     chosen = [r for r in rows if match(r) and r["Status"] in allowed]
     skipped_change = [r for r in rows if match(r) and r["Status"] == "Change"]
     log = [f"# Generation run {req['request_id']}", "",

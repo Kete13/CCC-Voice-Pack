@@ -1,8 +1,14 @@
 {
-  "_comment": "Committing a change to this file starts a generation run. filter matches the start of Line IDs; lines, if given, lists exact Line IDs instead.",
-  "request_id": "005-sable-okonkwo",
-  "filter": "01_sable_okonkwo",
+  "_comment": "Committing a change to this file starts a generation run. filter is a Line ID prefix or a list of them; lines, if given, lists exact Line IDs instead.",
+  "request_id": "006-starter-beatrice-and-regen",
+  "filter": [
+    "60_beatrice_havelock",
+    "01_sable_okonkwo",
+    "06_nyx_serrano",
+    "14_seraphine_marr",
+    "47_valeria"
+  ],
   "include_unreviewed": false,
-  "force": false,
+  "force": true,
   "dry_run": false
 }

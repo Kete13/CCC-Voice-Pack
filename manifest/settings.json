@@ -10,5 +10,5 @@
     "filter_preset_id": "cheap_microphone",
     "distance": 0
   },
-  "max_characters_per_run": 2500
+  "max_characters_per_run": 6000
 }
