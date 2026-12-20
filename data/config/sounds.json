@@ -376,5 +376,194 @@
    "pitch": 1.0,
    "volume": 1.0
   }
+ ],
+ "ccc_voice_47_valeria_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_kill_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_kill_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_kill_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_kill_3": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_kill_4": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_low_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_low_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_low_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_overload_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_overload_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_overload_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_victory_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_victory_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_victory_2": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
  ]
 }
