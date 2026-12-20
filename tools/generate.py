@@ -46,10 +46,12 @@ def main():
         rows = list(csv.DictReader(f))
 
     allowed = {"Approved"} | ({"To review"} if req.get("include_unreviewed") else set())
-    chosen = [r for r in rows if r["Line ID"].startswith(req["filter"]) and r["Status"] in allowed]
-    skipped_change = [r for r in rows if r["Line ID"].startswith(req["filter"]) and r["Status"] == "Change"]
+    wanted = set(req.get("lines") or [])
+    match = (lambda r: r["Line ID"] in wanted) if wanted else (lambda r: r["Line ID"].startswith(req["filter"]))
+    chosen = [r for r in rows if match(r) and r["Status"] in allowed]
+    skipped_change = [r for r in rows if match(r) and r["Status"] == "Change"]
     log = [f"# Generation run {req['request_id']}", "",
-           f"Filter `{req['filter']}`: {len(chosen)} lines to generate, {len(skipped_change)} marked Change and skipped.", ""]
+           (f"Lines {sorted(wanted)}:" if wanted else f"Filter `{req['filter']}`:") + f" {len(chosen)} lines to generate, {len(skipped_change)} marked Change and skipped.", ""]
     problems = []
 
     todo = []

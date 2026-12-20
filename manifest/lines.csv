@@ -165,14 +165,14 @@ Nyx Serrano,Deploy,Try to keep up,[confidently] Try to keep up.,Approved,New wor
 Nyx Serrano,Deploy,Miss me?,[confidently] Miss me?,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.1
 Nyx Serrano,Deploy,Try to keep this off the record.,[confidently] Try to keep this off the record.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.deploy.2
 Nyx Serrano,Deploy,Afterimage reporting.,[confidently] Afterimage reporting.,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.deploy.3
-Nyx Serrano,Kill,Too slow.,[laughs] Too slow.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.0
+Nyx Serrano,Kill,Too slow.,[mocking] Too slow.,Approved,Tag changed: fewer laughs,F5 Quicksilver,1.10,06_nyx_serrano.kill.0
 Nyx Serrano,Kill,You blinked.,[laughs] You blinked.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.1
-Nyx Serrano,Kill,Bye.,[laughs] Bye.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.2
-Nyx Serrano,Kill,Never saw us.,[laughs] Never saw us.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.3
-Nyx Serrano,Kill,Nice try.,[laughs] Nice try.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.kill.4
-Nyx Serrano,Big kill,"Big one down. Hold on, let me enjoy it.","[laughs] Big one down. Hold on, let me enjoy it.",Approved,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.0
+Nyx Serrano,Kill,Bye.,[cheerfully] Bye.,Approved,Tag changed: fewer laughs,F5 Quicksilver,1.10,06_nyx_serrano.kill.2
+Nyx Serrano,Kill,Never saw us.,[smug] Never saw us.,Approved,Tag changed: fewer laughs,F5 Quicksilver,1.10,06_nyx_serrano.kill.3
+Nyx Serrano,Kill,Nice try.,[dismissively] Nice try.,Approved,Tag changed: fewer laughs,F5 Quicksilver,1.10,06_nyx_serrano.kill.4
+Nyx Serrano,Big kill,"Big one down. Hold on, let me enjoy it.","[satisfied] Big one down. Hold on, let me enjoy it.",Approved,Tag changed: fewer laughs,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.0
 Nyx Serrano,Big kill,Can we get a picture?,[laughs] Can we get a picture?,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.1
-Nyx Serrano,Big kill,"Oh, that looked expensive.","[laughs] Oh, that looked expensive.",Approved,,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.2
+Nyx Serrano,Big kill,"Oh, that looked expensive.","[amused] Oh, that looked expensive.",Approved,Tag changed: fewer laughs,F5 Quicksilver,1.10,06_nyx_serrano.bigkill.2
 Nyx Serrano,Hurt,They actually hit me!,[annoyed] They actually hit me!,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.hurt.0
 Nyx Serrano,Hurt,Hey! That was close.,[annoyed] Hey! That was close.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.hurt.1
 Nyx Serrano,Hurt,They actually tracked that?,[annoyed] They actually tracked that?,Approved,Reworded from stealth to speed (was: They can see me?). Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.hurt.2

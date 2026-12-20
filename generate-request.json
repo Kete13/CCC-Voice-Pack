@@ -1,8 +1,16 @@
 {
-  "_comment": "Committing a change to this file starts a generation run. filter matches the start of Line IDs in manifest/lines.csv.",
-  "request_id": "002-nyx-serrano",
+  "_comment": "Committing a change to this file starts a generation run. filter matches the start of Line IDs; lines, if given, lists exact Line IDs instead.",
+  "request_id": "003-nyx-fewer-laughs",
   "filter": "06_nyx_serrano",
+  "lines": [
+    "06_nyx_serrano.bigkill.0",
+    "06_nyx_serrano.bigkill.2",
+    "06_nyx_serrano.kill.0",
+    "06_nyx_serrano.kill.2",
+    "06_nyx_serrano.kill.3",
+    "06_nyx_serrano.kill.4"
+  ],
   "include_unreviewed": false,
-  "force": false,
+  "force": true,
   "dry_run": false
 }
