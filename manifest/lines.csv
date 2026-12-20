@@ -377,33 +377,33 @@ Dr. Elian Vey,Ally lost,Did it predict that too?,[quietly] Did it predict that t
 Dr. Elian Vey,Victory,It has stopped. Thank you.,[evenly] It has stopped. Thank you.,To review,,M4 Boffin,1.05,13_dr_elian_vey.victory.0
 Dr. Elian Vey,Victory,It's quiet again.,[evenly] It's quiet again.,To review,,M4 Boffin,1.05,13_dr_elian_vey.victory.1
 Dr. Elian Vey,Victory,Please disconnect me.,[evenly] Please disconnect me.,To review,,M4 Boffin,1.05,13_dr_elian_vey.victory.2
-Seraphine Marr,Deploy,"Oh, darling. You should have called me sooner.","[grandly] Oh, darling. You should have called me sooner.",To review,,F4 Firebrand,0.95,14_seraphine_marr.deploy.0
-Seraphine Marr,Deploy,"Miss me, darling?","[grandly] Miss me, darling?",To review,,F4 Firebrand,0.95,14_seraphine_marr.deploy.1
-Seraphine Marr,Deploy,Make room for something beautiful.,[grandly] Make room for something beautiful.,To review,,F4 Firebrand,0.95,14_seraphine_marr.deploy.2
-Seraphine Marr,Deploy,"Oh, this looks promising.","[grandly] Oh, this looks promising.",To review,,F4 Firebrand,0.95,14_seraphine_marr.deploy.3
-Seraphine Marr,Kill,An expensive misunderstanding.,[laughs] An expensive misunderstanding.,To review,,F4 Firebrand,0.95,14_seraphine_marr.kill.0
-Seraphine Marr,Kill,How unfortunate.,[laughs] How unfortunate.,To review,,F4 Firebrand,0.95,14_seraphine_marr.kill.1
-Seraphine Marr,Kill,"Thank you, darling.","[laughs] Thank you, darling.",To review,,F4 Firebrand,0.95,14_seraphine_marr.kill.2
-Seraphine Marr,Kill,Lovely.,[laughs] Lovely.,To review,,F4 Firebrand,0.95,14_seraphine_marr.kill.3
-Seraphine Marr,Kill,There goes the resale value.,[laughs] There goes the resale value.,To review,,F4 Firebrand,0.95,14_seraphine_marr.kill.4
-Seraphine Marr,Big kill,And I was rather hoping to keep that one.,[grandly] And I was rather hoping to keep that one.,To review,,F4 Firebrand,0.95,14_seraphine_marr.bigkill.0
-Seraphine Marr,Big kill,Such a waste of good taste.,[grandly] Such a waste of good taste.,To review,,F4 Firebrand,0.95,14_seraphine_marr.bigkill.1
-Seraphine Marr,Big kill,"Oh, that was gorgeous.","[grandly] Oh, that was gorgeous.",To review,,F4 Firebrand,0.95,14_seraphine_marr.bigkill.2
-Seraphine Marr,Hurt,That paint was bespoke.,[indignant] That paint was bespoke.,To review,,F4 Firebrand,0.95,14_seraphine_marr.hurt.0
-Seraphine Marr,Hurt,Mind the upholstery!,[indignant] Mind the upholstery!,To review,,F4 Firebrand,0.95,14_seraphine_marr.hurt.1
-Seraphine Marr,Hurt,Someone's getting bold.,[indignant] Someone's getting bold.,To review,,F4 Firebrand,0.95,14_seraphine_marr.hurt.2
-Seraphine Marr,Low hull,"Get us out of here, darling. Quickly.","[dramatically] Get us out of here, darling. Quickly.",To review,,F4 Firebrand,0.95,14_seraphine_marr.low.0
-Seraphine Marr,Low hull,Find me an exit. Quickly!,[dramatically] Find me an exit. Quickly!,To review,,F4 Firebrand,0.95,14_seraphine_marr.low.1
-Seraphine Marr,Low hull,I'm rather attached to living.,[dramatically] I'm rather attached to living.,To review,,F4 Firebrand,0.95,14_seraphine_marr.low.2
-Seraphine Marr,Overload,"A brief intermission, darlings.","[annoyed] A brief intermission, darlings.",To review,,F4 Firebrand,0.95,14_seraphine_marr.overload.0
-Seraphine Marr,Overload,"A little privacy, please.","[annoyed] A little privacy, please.",To review,,F4 Firebrand,0.95,14_seraphine_marr.overload.1
-Seraphine Marr,Overload,Oh dear. Cover me.,[annoyed] Oh dear. Cover me.,To review,,F4 Firebrand,0.95,14_seraphine_marr.overload.2
-Seraphine Marr,Ally lost,Get their people out. Charge it to me.,[solemnly] Get their people out. Charge it to me.,To review,,F4 Firebrand,0.95,14_seraphine_marr.allylost.0
-Seraphine Marr,Ally lost,I'll pay for the recovery.,[solemnly] I'll pay for the recovery.,To review,,F4 Firebrand,0.95,14_seraphine_marr.allylost.1
-Seraphine Marr,Ally lost,Go back. I'll make room.,[solemnly] Go back. I'll make room.,To review,,F4 Firebrand,0.95,14_seraphine_marr.allylost.2
-Seraphine Marr,Victory,Victory. Someone else is buying the drinks.,[grandly] Victory. Someone else is buying the drinks.,To review,,F4 Firebrand,0.95,14_seraphine_marr.victory.0
-Seraphine Marr,Victory,I believe we're even.,[grandly] I believe we're even.,To review,,F4 Firebrand,0.95,14_seraphine_marr.victory.1
-Seraphine Marr,Victory,Who wants a drink?,[grandly] Who wants a drink?,To review,,F4 Firebrand,0.95,14_seraphine_marr.victory.2
+Seraphine Marr,Deploy,"Oh, darling. You should have called me sooner.","[grandly] Oh, darling. You should have called me sooner.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.deploy.0
+Seraphine Marr,Deploy,"Miss me, darling?","[grandly] Miss me, darling?",Approved,,F4 Firebrand,0.95,14_seraphine_marr.deploy.1
+Seraphine Marr,Deploy,Make room for something beautiful.,[grandly] Make room for something beautiful.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.deploy.2
+Seraphine Marr,Deploy,"Oh, this looks promising.","[grandly] Oh, this looks promising.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.deploy.3
+Seraphine Marr,Kill,How unpleasant.,[disdainfully] How unpleasant.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.kill.0
+Seraphine Marr,Kill,How unfortunate.,[laughs] How unfortunate.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.kill.1
+Seraphine Marr,Kill,"Thank you, darling.","[laughs] Thank you, darling.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.kill.2
+Seraphine Marr,Kill,Lovely.,[laughs] Lovely.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.kill.3
+Seraphine Marr,Kill,"Burn for me, darling.","[laughs] Burn for me, darling.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.kill.4
+Seraphine Marr,Big kill,There goes a girthy one!,[delighted] There goes a girthy one!,Approved,,F4 Firebrand,0.95,14_seraphine_marr.bigkill.0
+Seraphine Marr,Big kill,Such a waste of good taste.,[grandly] Such a waste of good taste.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.bigkill.1
+Seraphine Marr,Big kill,"Oh, that was gorgeous.","[grandly] Oh, that was gorgeous.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.bigkill.2
+Seraphine Marr,Hurt,That paint was bespoke.,[indignant] That paint was bespoke.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.hurt.0
+Seraphine Marr,Hurt,Mind the finishing!,[indignant] Mind the finishing!,Approved,,F4 Firebrand,0.95,14_seraphine_marr.hurt.1
+Seraphine Marr,Hurt,Someone's getting bold.,[indignant] Someone's getting bold.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.hurt.2
+Seraphine Marr,Low hull,"Get us out of here, darling. Quickly.","[dramatically] Get us out of here, darling. Quickly.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.low.0
+Seraphine Marr,Low hull,Find me an exit. Quickly!,[dramatically] Find me an exit. Quickly!,Approved,,F4 Firebrand,0.95,14_seraphine_marr.low.1
+Seraphine Marr,Low hull,I'm rather attached to living.,[dramatically] I'm rather attached to living.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.low.2
+Seraphine Marr,Overload,"A brief intermission, darlings.","[annoyed] A brief intermission, darlings.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.overload.0
+Seraphine Marr,Overload,"A little privacy, please.","[annoyed] A little privacy, please.",Approved,,F4 Firebrand,0.95,14_seraphine_marr.overload.1
+Seraphine Marr,Overload,Oh dear. Cover me.,[annoyed] Oh dear. Cover me.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.overload.2
+Seraphine Marr,Ally lost,Save them darling!,"[urgently] Save them, darling!",Approved,,F4 Firebrand,0.95,14_seraphine_marr.allylost.0
+Seraphine Marr,Ally lost,I'll pay for the recovery.,[solemnly] I'll pay for the recovery.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.allylost.1
+Seraphine Marr,Ally lost,Parting is such sweet sorrow...,[wistfully] Parting is such sweet sorrow...,Approved,,F4 Firebrand,0.95,14_seraphine_marr.allylost.2
+Seraphine Marr,Victory,Who's going to pay for this damage?!,[indignantly] Who's going to pay for this damage?!,Approved,,F4 Firebrand,0.95,14_seraphine_marr.victory.0
+Seraphine Marr,Victory,I believe we're even.,[grandly] I believe we're even.,Approved,,F4 Firebrand,0.95,14_seraphine_marr.victory.1
+Seraphine Marr,Victory,Who wants a drink?,[grandly] Who wants a drink?,Approved,,F4 Firebrand,0.95,14_seraphine_marr.victory.2
 Mara Venn,Deploy,Penitent. Nobody burns today.,[focused] Penitent. Nobody burns today.,To review,,F3 Carer,1.00,15_mara_venn.deploy.0
 Mara Venn,Deploy,Penitent here.,[focused] Penitent here.,To review,,F3 Carer,1.00,15_mara_venn.deploy.1
 Mara Venn,Deploy,Do we know who's down there?,[focused] Do we know who's down there?,To review,,F3 Carer,1.00,15_mara_venn.deploy.2
