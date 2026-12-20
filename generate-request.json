@@ -1,7 +1,7 @@
 {
   "_comment": "Committing a change to this file starts a generation run. filter matches the start of Line IDs in manifest/lines.csv.",
-  "request_id": "001-seraphine-test",
-  "filter": "14_seraphine_marr",
+  "request_id": "002-nyx-serrano",
+  "filter": "06_nyx_serrano",
   "include_unreviewed": false,
   "force": false,
   "dry_run": false
