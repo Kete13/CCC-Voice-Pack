@@ -566,6 +566,195 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_21_mei_arakawa_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_kill_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_kill_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_kill_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_kill_3": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_kill_4": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_low_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_low_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_low_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_overload_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_overload_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_overload_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_victory_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_victory_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_victory_2": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_47_valeria_allylost_0": [
   {
    "file": "sounds/ccc_voices/47_valeria/allylost_0.ogg",
