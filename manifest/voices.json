@@ -1,7 +1,7 @@
 {
   "_comment": "ElevenLabs voice ID for each voice in the manifest's Voice column. Voice IDs are not secret. Leave null until the voice is designed or saved.",
   "F1 Old Guard": null,
-  "F2 Command": null,
+  "F2 Command": "rs6DijhmNGouvGL1ffvz",
   "F3 Carer": null,
   "F4 Firebrand": "3O6Y7oGGQZUBcak1H6Iq",
   "F5 Quicksilver": "36nilM5AqBIEFASau5d5",
