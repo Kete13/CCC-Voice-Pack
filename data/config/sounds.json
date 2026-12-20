@@ -1,4 +1,193 @@
 {
+ "ccc_voice_01_sable_okonkwo_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_kill_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_kill_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_kill_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_kill_3": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_kill_4": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_low_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_low_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_low_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_overload_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_overload_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_overload_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_victory_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_victory_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_victory_2": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_06_nyx_serrano_allylost_0": [
   {
    "file": "sounds/ccc_voices/06_nyx_serrano/allylost_0.ogg",
@@ -562,6 +751,195 @@
  "ccc_voice_47_valeria_victory_2": [
   {
    "file": "sounds/ccc_voices/47_valeria/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_kill_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_kill_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_kill_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_kill_3": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_kill_4": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_low_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_low_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_low_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_overload_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_overload_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_overload_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_victory_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_victory_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_victory_2": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/victory_2.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
