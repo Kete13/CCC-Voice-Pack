@@ -20,4 +20,5 @@ Files are named `sounds/ccc_voices/<index>_<captain>/<event>_<variant>.ogg`, mat
 ## Setup
 
 - Repository secret `ELEVENLABS_API_KEY`: an ElevenLabs API key restricted to Text to Speech, with a credit limit.
+- Licence: code MIT, audio and writing CC BY-NC 4.0 (see [LICENSE.md](LICENSE.md)).
 - Audio made on the ElevenLabs free plan is for testing only: it's non-commercial and needs attribution. Regenerate on a paid plan before release.
