@@ -1,0 +1,44 @@
+# Building the voice pack
+
+The voice pack has no Java and no jar: it is audio files, a sound list and `mod_info.json`. "Building" means generating audio and refreshing the sound list.
+
+## 1. Update the line script
+
+The master is the CCC voice lines sheet on claude.ai. To refresh the copy here:
+
+1. Export the sheet as .xlsx.
+2. `python3 tools/sheet_to_csv.py <export.xlsx> manifest/lines.csv`
+
+The same CSV is copied to CCC as `documentation/voice/CCC_voice_lines.csv`.
+
+To rebuild the script from scratch from CCC's code (this loses review edits, so normally don't):
+
+```sh
+python3 tools/extract.py <CCC>/src/legendaryhulls/CaptainChatter.java manifest/ccc_lines.json
+python3 tools/build_script.py manifest/ccc_lines.json manifest/lines.csv
+```
+
+## 2. Generate audio
+
+1. Put each voice's ElevenLabs ID in `manifest/voices.json`.
+2. Edit `generate-request.json`: a new `request_id`, a `filter` (the start of the Line IDs to make, e.g. `14_seraphine_marr`), `include_unreviewed` (normally false, so only Approved lines), `force` (true remakes files that exist) and `dry_run` (true checks the key and effects and counts characters, without spending credits).
+3. Commit and push it to `main`. That starts the **Generate voice lines** workflow (`.github/workflows/generate.yml`), which needs the `ELEVENLABS_API_KEY` repository secret.
+4. The audio and a log arrive on branch `audio/<request_id>` (`-failed` if something went wrong). Listen, then merge.
+
+Each run is capped by `max_characters_per_run` in `manifest/settings.json`, and by the credit limit on the API key.
+
+## 3. Refresh the sound list
+
+After audio is merged:
+
+```sh
+python3 tools/build_sounds.py
+```
+
+This writes `data/config/sounds.json` (sound id `ccc_voice_<captain>_<event>_<variant>` for every file) and reports files with no line in the script, or for lines not yet Approved. `--check` only checks.
+
+## 4. Release
+
+- Bump `version` in `mod_info.json` and `CCC-Voice-Pack.version`, and add a `CHANGELOG.md` entry.
+- Regenerate any audio made on the ElevenLabs free plan on a paid plan first: free-plan audio is non-commercial and needs attribution.
+- GitHub release with `CCC-Voice-Pack-<version>.zip` (the mod folder: `mod_info.json`, `CCC-Voice-Pack.version`, `data/`, `sounds/`). Version Checker can only read the `.version` file once the repo is public.

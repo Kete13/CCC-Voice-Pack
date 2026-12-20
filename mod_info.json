@@ -1,0 +1,14 @@
+{
+  "id": "ccc_voice_pack",
+  "name": "CCC: Voice Pack",
+  "author": "Kete",
+  "version": "0.1.0",
+  "description": "Optional voice acting for Captains, Crews & Consciousness: spoken combat chatter for the notable captains. Work in progress.",
+  "gameVersion": "0.98.5a-RC8",
+  "dependencies": [
+    {
+      "id": "legendary_hero_hulls",
+      "name": "Captains, Crews & Consciousness"
+    }
+  ]
+}
