@@ -1,0 +1,47 @@
+name: Generate voice lines
+
+# Runs when generate-request.json changes on main, or by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: [generate-request.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Generate
+        id: gen
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/generate.py
+        continue-on-error: true
+
+      - name: Push audio and log to a branch
+        run: |
+          id=$(python3 -c "import json;print(json.load(open('generate-request.json'))['request_id'])")
+          branch="audio/$id"
+          [ "${{ steps.gen.outcome }}" = "success" ] || branch="$branch-failed"
+          git config user.name "voice-pack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add sounds logs
+          git commit -m "Voice lines: $id (${{ steps.gen.outcome }})" || echo "nothing to commit"
+          git push -f origin "$branch"
+
+      - name: Fail if generation failed
+        if: steps.gen.outcome != 'success'
+        run: exit 1
