@@ -566,7 +566,7 @@ Petra Korr,Manticore → Dominator,Ally lost,Get a boat to them.,[quietly] Get a
 Petra Korr,Manticore → Dominator,Victory,Stand down. Good shooting.,[evenly] Stand down. Good shooting.,To review,,F2 Command,1,20_petra_korr.victory.0
 Petra Korr,Manticore → Dominator,Victory,Clear the board.,[evenly] Clear the board.,To review,,F2 Command,1,20_petra_korr.victory.1
 Petra Korr,Manticore → Dominator,Victory,That's enough for today.,[evenly] That's enough for today.,To review,,F2 Command,1,20_petra_korr.victory.2
-Mei Arakawa,Monitor → Eagle,Deploy,Paper Tiger. Make sure we have an exit.,[nervously] Paper Tiger. Please tell me we have an exit.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.deploy.0
+Mei Arakawa,Monitor → Eagle,Deploy,Paper Tiger. Make sure we have an exit.,[nervously] Paper Tiger. Make sure we have an exit.,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.15,21_mei_arakawa.deploy.0
 Mei Arakawa,Monitor → Eagle,Deploy,Okay. Deep breaths.,[nervously] Okay. Deep breaths.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.deploy.1
 Mei Arakawa,Monitor → Eagle,Deploy,"You did say escort, right?","[nervously] You did say escort, right?",Approved,,F5 Quicksilver,1.15,21_mei_arakawa.deploy.2
 Mei Arakawa,Monitor → Eagle,Deploy,I'll just stay over here.,[nervously] I'll just stay over here.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.deploy.3
@@ -577,8 +577,8 @@ Mei Arakawa,Monitor → Eagle,Kill,That was us?,[relieved] That was us?,Approved
 Mei Arakawa,Monitor → Eagle,Kill,One fewer. Okay.,[relieved] One fewer. Okay.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.kill.4
 Mei Arakawa,Monitor → Eagle,Big kill,That was enormous. Are we safe now?,[excited] That was enormous. Are we safe now?,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.bigkill.0
 Mei Arakawa,Monitor → Eagle,Big kill,We did that?,[excited] We did that?,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.bigkill.1
-Mei Arakawa,Monitor → Eagle,Big kill,Please say that was the last one.,[excited] Please say that was the biggest.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.bigkill.2
-Mei Arakawa,Monitor → Eagle,Hurt,It cut straight through my shields!,[panicked] The shields were supposed to stop that.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.hurt.0
+Mei Arakawa,Monitor → Eagle,Big kill,Please say that was the last one.,[nervously] Please say that was the last one.,Approved,New wording: update CaptainChatter.java to match. Tag changed to suit the line,F5 Quicksilver,1.15,21_mei_arakawa.bigkill.2
+Mei Arakawa,Monitor → Eagle,Hurt,It cut straight through my shields!,[panicked] It cut straight through my shields!,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.15,21_mei_arakawa.hurt.0
 Mei Arakawa,Monitor → Eagle,Hurt,I felt that!,[panicked] I felt that!,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.hurt.1
 Mei Arakawa,Monitor → Eagle,Hurt,That's not supposed to happen.,[panicked] That's not supposed to happen.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.hurt.2
 Mei Arakawa,Monitor → Eagle,Low hull,"Not today. Please, not today.","[panicked] Not today. Please, not today.",Approved,,F5 Quicksilver,1.15,21_mei_arakawa.low.0
@@ -590,7 +590,7 @@ Mei Arakawa,Monitor → Eagle,Overload,"Cover me, please!","[nervously] Cover me
 Mei Arakawa,Monitor → Eagle,Ally lost,There were people in there.,[shaken] There were people in there.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.allylost.0
 Mei Arakawa,Monitor → Eagle,Ally lost,Did they get out?,[shaken] Did they get out?,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.allylost.1
 Mei Arakawa,Monitor → Eagle,Ally lost,"We can go back, can't we?","[shaken] We can go back, can't we?",Approved,,F5 Quicksilver,1.15,21_mei_arakawa.allylost.2
-Mei Arakawa,Monitor → Eagle,Victory,Still here.,[relieved] Still here. That counts.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.victory.0
+Mei Arakawa,Monitor → Eagle,Victory,Still here.,[relieved] Still here.,Approved,New wording: update CaptainChatter.java to match,F5 Quicksilver,1.15,21_mei_arakawa.victory.0
 Mei Arakawa,Monitor → Eagle,Victory,Can I breathe now?,[relieved] Can I breathe now?,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.victory.1
 Mei Arakawa,Monitor → Eagle,Victory,Oh thank goodness.,[relieved] Oh thank goodness.,Approved,,F5 Quicksilver,1.15,21_mei_arakawa.victory.2
 Dr. Silas Wren,Hyperion → Aurora,Deploy,Needle. Spatial reference fixed.,[evenly] Needle. Spatial reference fixed.,To review,,M4 Boffin,1.15,22_dr_silas_wren.deploy.0

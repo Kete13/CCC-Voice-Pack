@@ -1,14 +1,8 @@
 {
   "_comment": "Committing a change to this file starts a generation run. filter is a Line ID prefix or a list of them; lines, if given, lists exact Line IDs instead.",
-  "request_id": "006-starter-beatrice-and-regen",
-  "filter": [
-    "60_beatrice_havelock",
-    "01_sable_okonkwo",
-    "06_nyx_serrano",
-    "14_seraphine_marr",
-    "47_valeria"
-  ],
+  "request_id": "007-mei-arakawa",
+  "filter": "21_mei_arakawa",
   "include_unreviewed": false,
-  "force": true,
+  "force": false,
   "dry_run": false
 }
