@@ -35,7 +35,7 @@ After audio is merged:
 python3 tools/build_sounds.py
 ```
 
-This writes `data/config/sounds.json` (sound id `ccc_voice_<captain>_<event>_<variant>` for every file) and reports files with no line in the script, or for lines not yet Approved. `--check` only checks.
+This also writes `data/config/ccc_voice_lengths.json` (each clip's length in seconds, read from the Ogg file), which CCC uses so one voice can start only when the last has a second or less left. This writes `data/config/sounds.json` (sound id `ccc_voice_<captain>_<event>_<variant>` for every file) and reports files with no line in the script, or for lines not yet Approved. `--check` only checks.
 
 ## 4. Release
 
