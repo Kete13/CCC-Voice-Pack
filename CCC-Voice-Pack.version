@@ -1,0 +1,10 @@
+{
+	"masterVersionFile": "https://raw.githubusercontent.com/Kete13/CCC-Voice-Pack/main/CCC-Voice-Pack.version",
+	"modName": "CCC: Voice Pack",
+	"modVersion": {
+		"major": 0,
+		"minor": 1,
+		"patch": 0
+	},
+	"directDownloadURL": "https://github.com/Kete13/CCC-Voice-Pack/releases/latest/download/CCC-Voice-Pack-0.1.0.zip"
+}

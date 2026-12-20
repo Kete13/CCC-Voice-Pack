@@ -11,6 +11,12 @@ Optional voice acting for [Captains, Crews & Consciousness](https://github.com/K
 
 Files are named `sounds/ccc_voices/<index>_<captain>/<event>_<variant>.ogg`, matching each line's Line ID.
 
+## Mod files
+
+- `mod_info.json` (id `ccc_voice_pack`, needs CCC), `CCC-Voice-Pack.version` and `data/config/version/version_files.csv` for Version Checker.
+- `data/config/sounds.json` registers each line as sound `ccc_voice_<captain>_<event>_<variant>`; rebuild it with `tools/build_sounds.py`.
+- Full steps: [tools/BUILD.md](tools/BUILD.md). Rules for agents: [AGENTS.md](AGENTS.md).
+
 ## Setup
 
 - Repository secret `ELEVENLABS_API_KEY`: an ElevenLabs API key restricted to Text to Speech, with a credit limit.

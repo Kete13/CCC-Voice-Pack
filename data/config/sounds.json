@@ -1,0 +1,191 @@
+{
+ "ccc_voice_14_seraphine_marr_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_kill_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_kill_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_kill_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_kill_3": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_kill_4": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_low_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_low_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_low_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_overload_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_overload_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_overload_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_victory_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_victory_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_victory_2": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ]
+}
