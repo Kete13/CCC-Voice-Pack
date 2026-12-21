@@ -23,14 +23,16 @@ jobs:
       - name: Install ffmpeg and espeak-ng
         run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
 
-      - name: Install Kokoro (CPU)
-        run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install "kokoro>=0.9.4" soundfile
-
-      - name: Generate
+      - name: Install Kokoro (CPU) and generate
         id: gen
-        run: python3 tools/kokoro_test.py
+        run: |
+          set -o pipefail
+          mkdir -p kokoro
+          {
+            pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+            pip install "kokoro>=0.9.4" soundfile &&
+            python3 tools/kokoro_test.py
+          } 2>&1 | tail -n 200 > kokoro/run-output.txt
         continue-on-error: true
 
       - name: Push audio to a branch
@@ -41,7 +43,7 @@ jobs:
           git config user.name "voice-pack-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add kokoro || true
+          git add -f kokoro || true
           git commit -m "Kokoro test: $id (${{ steps.gen.outcome }})" || echo "nothing to commit"
           git push -f origin "$branch"
 
