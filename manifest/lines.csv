@@ -107,33 +107,33 @@ Hana Imani,Heron,Ally lost,I want those people found.,[sadly] I want those peopl
 Hana Imani,Heron,Victory,"Flight deck, give me a head count.","[warmly] Flight deck, give me a head count.",To review,,F3 Carer,1,03_hana_imani.victory.0
 Hana Imani,Heron,Victory,You can unstrap now.,[warmly] You can unstrap now.,To review,,F3 Carer,1,03_hana_imani.victory.1
 Hana Imani,Heron,Victory,Thank you for trusting me.,[warmly] Thank you for trusting me.,To review,,F3 Carer,1,03_hana_imani.victory.2
-Lin Qadir,Apogee,Deploy,What have we got this time?,[warmly] What have we got this time?,To review,,M3 Steady Hand,1,04_lin_qadir.deploy.0
-Lin Qadir,Apogee,Deploy,Far Horizon checking in.,[warmly] Far Horizon checking in.,To review,,M3 Steady Hand,1,04_lin_qadir.deploy.1
-Lin Qadir,Apogee,Deploy,Bring the survey feed up.,[warmly] Bring the survey feed up.,To review,,M3 Steady Hand,1,04_lin_qadir.deploy.2
-Lin Qadir,Apogee,Deploy,Let's see what's out here.,[warmly] Let's see what's out here.,To review,,M3 Steady Hand,1,04_lin_qadir.deploy.3
-Lin Qadir,Apogee,Kill,Lost the contact. Confirmed down.,[softly] Lost the contact. Confirmed down.,To review,,M3 Steady Hand,1,04_lin_qadir.kill.0
-Lin Qadir,Apogee,Kill,Mark that spot.,[softly] Mark that spot.,To review,,M3 Steady Hand,1,04_lin_qadir.kill.1
-Lin Qadir,Apogee,Kill,Contact faded.,[softly] Contact faded.,To review,,M3 Steady Hand,1,04_lin_qadir.kill.2
-Lin Qadir,Apogee,Kill,Confirmed gone.,[softly] Confirmed gone.,To review,,M3 Steady Hand,1,04_lin_qadir.kill.3
-Lin Qadir,Apogee,Kill,Another little cross.,[softly] Another little cross.,To review,,M3 Steady Hand,1,04_lin_qadir.kill.4
-Lin Qadir,Apogee,Big kill,Look at the size of that debris field.,[relieved] Look at the size of that debris field.,To review,,M3 Steady Hand,1,04_lin_qadir.bigkill.0
-Lin Qadir,Apogee,Big kill,We'll see that wreck for years.,[relieved] We'll see that wreck for years.,To review,,M3 Steady Hand,1,04_lin_qadir.bigkill.1
-Lin Qadir,Apogee,Big kill,That changed the view.,[relieved] That changed the view.,To review,,M3 Steady Hand,1,04_lin_qadir.bigkill.2
-Lin Qadir,Apogee,Hurt,We'll patch it. We've patched worse.,[concerned] We'll patch it. We've patched worse.,To review,,M3 Steady Hand,1,04_lin_qadir.hurt.0
-Lin Qadir,Apogee,Hurt,Mind the instruments.,[concerned] Mind the instruments.,To review,,M3 Steady Hand,1,04_lin_qadir.hurt.1
-Lin Qadir,Apogee,Hurt,"Well, that's new damage.","[concerned] Well, that's new damage.",To review,,M3 Steady Hand,1,04_lin_qadir.hurt.2
-Lin Qadir,Apogee,Low hull,Not dying here. Not after fourteen years.,[urgently] Not dying here. Not after fourteen years.,To review,,M3 Steady Hand,1,04_lin_qadir.low.0
-Lin Qadir,Apogee,Low hull,Somebody take the logs.,[urgently] Somebody take the logs.,To review,,M3 Steady Hand,1,04_lin_qadir.low.1
-Lin Qadir,Apogee,Low hull,We need a short way home.,[urgently] We need a short way home.,To review,,M3 Steady Hand,1,04_lin_qadir.low.2
-Lin Qadir,Apogee,Overload,Flux overload. Systems recovering.,[worried] Flux overload. Systems recovering.,To review,,M3 Steady Hand,1,04_lin_qadir.overload.0
-Lin Qadir,Apogee,Overload,Readings pinned.,[worried] Readings pinned.,To review,,M3 Steady Hand,1,04_lin_qadir.overload.1
-Lin Qadir,Apogee,Overload,Lost the board. Bear with me.,[worried] Lost the board. Bear with me.,To review,,M3 Steady Hand,1,04_lin_qadir.overload.2
-Lin Qadir,Apogee,Ally lost,We lost a ship. Mark the coordinates.,[sadly] We lost a ship. Mark the coordinates.,To review,,M3 Steady Hand,1,04_lin_qadir.allylost.0
-Lin Qadir,Apogee,Ally lost,Save their last fix.,[sadly] Save their last fix.,To review,,M3 Steady Hand,1,04_lin_qadir.allylost.1
-Lin Qadir,Apogee,Ally lost,Zoom in. Look for lights.,[sadly] Zoom in. Look for lights.,To review,,M3 Steady Hand,1,04_lin_qadir.allylost.2
-Lin Qadir,Apogee,Victory,"Done. Now, where to next?","[warmly] Done. Now, where to next?",To review,,M3 Steady Hand,1,04_lin_qadir.victory.0
-Lin Qadir,Apogee,Victory,Back to the survey.,[warmly] Back to the survey.,To review,,M3 Steady Hand,1,04_lin_qadir.victory.1
-Lin Qadir,Apogee,Victory,Where were we?,[warmly] Where were we?,To review,,M3 Steady Hand,1,04_lin_qadir.victory.2
+Lin Qadir,Apogee,Deploy,What have we got this time?,[warmly] What have we got this time?,Approved,,M3 Steady Hand,1,04_lin_qadir.deploy.0
+Lin Qadir,Apogee,Deploy,Far Horizon checking in.,[warmly] Far Horizon checking in.,Approved,,M3 Steady Hand,1,04_lin_qadir.deploy.1
+Lin Qadir,Apogee,Deploy,Bring the survey feed up.,[warmly] Bring the survey feed up.,Approved,,M3 Steady Hand,1,04_lin_qadir.deploy.2
+Lin Qadir,Apogee,Deploy,Let's see what's out here.,[warmly] Let's see what's out here.,Approved,,M3 Steady Hand,1,04_lin_qadir.deploy.3
+Lin Qadir,Apogee,Kill,Lost the contact. Confirmed down.,[softly] Lost the contact. Confirmed down.,Approved,,M3 Steady Hand,1,04_lin_qadir.kill.0
+Lin Qadir,Apogee,Kill,Mark that spot.,[softly] Mark that spot.,Approved,,M3 Steady Hand,1,04_lin_qadir.kill.1
+Lin Qadir,Apogee,Kill,Contact faded.,[softly] Contact faded.,Approved,,M3 Steady Hand,1,04_lin_qadir.kill.2
+Lin Qadir,Apogee,Kill,Confirmed gone.,[softly] Confirmed gone.,Approved,,M3 Steady Hand,1,04_lin_qadir.kill.3
+Lin Qadir,Apogee,Kill,Another little cross.,[softly] Another little cross.,Approved,,M3 Steady Hand,1,04_lin_qadir.kill.4
+Lin Qadir,Apogee,Big kill,Look at the size of that debris field.,[relieved] Look at the size of that debris field.,Approved,,M3 Steady Hand,1,04_lin_qadir.bigkill.0
+Lin Qadir,Apogee,Big kill,We'll see that wreck for years.,[relieved] We'll see that wreck for years.,Approved,,M3 Steady Hand,1,04_lin_qadir.bigkill.1
+Lin Qadir,Apogee,Big kill,That changed the view.,[relieved] That changed the view.,Approved,,M3 Steady Hand,1,04_lin_qadir.bigkill.2
+Lin Qadir,Apogee,Hurt,We'll patch it. We've patched worse.,[concerned] We'll patch it. We've patched worse.,Approved,,M3 Steady Hand,1,04_lin_qadir.hurt.0
+Lin Qadir,Apogee,Hurt,Mind the instruments.,[concerned] Mind the instruments.,Approved,,M3 Steady Hand,1,04_lin_qadir.hurt.1
+Lin Qadir,Apogee,Hurt,Damage control to the lab please.,[concerned] Damage control to the lab please.,Approved,New wording: update CaptainChatter.java to match,M3 Steady Hand,1,04_lin_qadir.hurt.2
+Lin Qadir,Apogee,Low hull,Not dying here. Not after fourteen years.,[urgently] Not dying here. Not after fourteen years.,Approved,,M3 Steady Hand,1,04_lin_qadir.low.0
+Lin Qadir,Apogee,Low hull,Somebody save the logs.,[urgently] Somebody save the logs.,Approved,New wording: update CaptainChatter.java to match,M3 Steady Hand,1,04_lin_qadir.low.1
+Lin Qadir,Apogee,Low hull,We need a short way home.,[urgently] We need a short way home.,Approved,,M3 Steady Hand,1,04_lin_qadir.low.2
+Lin Qadir,Apogee,Overload,Flux overload. Systems recovering.,[worried] Flux overload. Systems recovering.,Approved,,M3 Steady Hand,1,04_lin_qadir.overload.0
+Lin Qadir,Apogee,Overload,Readings pinned.,[worried] Readings pinned.,Approved,,M3 Steady Hand,1,04_lin_qadir.overload.1
+Lin Qadir,Apogee,Overload,Lost the board. Bear with me.,[worried] Lost the board. Bear with me.,Approved,,M3 Steady Hand,1,04_lin_qadir.overload.2
+Lin Qadir,Apogee,Ally lost,We lost a ship. Mark the coordinates.,[sadly] We lost a ship. Mark the coordinates.,Approved,,M3 Steady Hand,1,04_lin_qadir.allylost.0
+Lin Qadir,Apogee,Ally lost,Save their last fix.,[sadly] Save their last fix.,Approved,,M3 Steady Hand,1,04_lin_qadir.allylost.1
+Lin Qadir,Apogee,Ally lost,Zoom in. Look for lights.,[sadly] Zoom in. Look for lights.,Approved,,M3 Steady Hand,1,04_lin_qadir.allylost.2
+Lin Qadir,Apogee,Victory,"Done. Now, where to next?","[warmly] Done. Now, where to next?",Approved,,M3 Steady Hand,1,04_lin_qadir.victory.0
+Lin Qadir,Apogee,Victory,Back to the survey.,[warmly] Back to the survey.,Approved,,M3 Steady Hand,1,04_lin_qadir.victory.1
+Lin Qadir,Apogee,Victory,Where were we?,[warmly] Where were we?,Approved,,M3 Steady Hand,1,04_lin_qadir.victory.2
 Lucien Valcourt,Conquest,Deploy,"The Crown of Tides takes the field. Stand ready, gentlemen.","[formally] The Crown of Tides takes the field. Stand ready, gentlemen.",To review,,M2 Patrician,0.90,05_lucien_valcourt.deploy.0
 Lucien Valcourt,Conquest,Deploy,"By your leave, Commander.","[formally] By your leave, Commander.",To review,,M2 Patrician,0.90,05_lucien_valcourt.deploy.1
 Lucien Valcourt,Conquest,Deploy,"Gentlemen, a little decorum.","[formally] Gentlemen, a little decorum.",To review,,M2 Patrician,0.90,05_lucien_valcourt.deploy.2
@@ -190,58 +190,58 @@ Nyx Serrano,Medusa → Aurora,Victory,Still officially dead.,[smug] Still offici
 Nyx Serrano,Medusa → Aurora,Victory,Blink and you missed me.,[smug] Blink and you missed me.,Approved,Reworded from stealth to speed (was: You didn't see me). Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.victory.2
 Esme Kade,Wolf → Fury,Deploy,I've got a lead. Follow me in.,[focused] I've got a lead. Follow me in.,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.0
 Esme Kade,Wolf → Fury,Deploy,Bloodhound here. Who are we after?,[focused] Bloodhound here. Who are we after?,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.1
-Esme Kade,Wolf → Fury,Deploy,That's a familiar face.,[focused] That's a familiar face.,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.2
-Esme Kade,Wolf → Fury,Deploy,Let me go first.,[focused] Let me go first.,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.3
-Esme Kade,Wolf → Fury,Kill,Got you.,[coldly] Got you.,To review,,F4 Firebrand,1.05,07_esme_kade.kill.0
-Esme Kade,Wolf → Fury,Kill,Found you.,[coldly] Found you.,To review,,F4 Firebrand,1.05,07_esme_kade.kill.1
-Esme Kade,Wolf → Fury,Kill,That's one.,[coldly] That's one.,To review,,F4 Firebrand,1.05,07_esme_kade.kill.2
-Esme Kade,Wolf → Fury,Kill,"Next name, please.","[coldly] Next name, please.",To review,,F4 Firebrand,1.05,07_esme_kade.kill.3
-Esme Kade,Wolf → Fury,Kill,Stay down.,[coldly] Stay down.,To review,,F4 Firebrand,1.05,07_esme_kade.kill.4
-Esme Kade,Wolf → Fury,Big kill,That's the one I wanted.,[satisfied] That's the one I wanted.,To review,,F4 Firebrand,1.05,07_esme_kade.bigkill.0
-Esme Kade,Wolf → Fury,Big kill,Worth the chase.,[satisfied] Worth the chase.,To review,,F4 Firebrand,1.05,07_esme_kade.bigkill.1
-Esme Kade,Wolf → Fury,Big kill,Save that one for the report.,[satisfied] Save that one for the report.,To review,,F4 Firebrand,1.05,07_esme_kade.bigkill.2
-Esme Kade,Wolf → Fury,Hurt,They bit. I'll bite back.,[tense] They bit. I'll bite back.,To review,,F4 Firebrand,1.05,07_esme_kade.hurt.0
-Esme Kade,Wolf → Fury,Hurt,They've got teeth.,[tense] They've got teeth.,To review,,F4 Firebrand,1.05,07_esme_kade.hurt.1
-Esme Kade,Wolf → Fury,Hurt,Felt that one.,[tense] Felt that one.,To review,,F4 Firebrand,1.05,07_esme_kade.hurt.2
-Esme Kade,Wolf → Fury,Low hull,I'm hurt. Not finished.,[defiant] I'm hurt. Not finished.,To review,,F4 Firebrand,1.05,07_esme_kade.low.0
-Esme Kade,Wolf → Fury,Low hull,I'm in trouble here.,[defiant] I'm in trouble here.,To review,,F4 Firebrand,1.05,07_esme_kade.low.1
-Esme Kade,Wolf → Fury,Low hull,Help me shake them!,[defiant] Help me shake them!,To review,,F4 Firebrand,1.05,07_esme_kade.low.2
-Esme Kade,Wolf → Fury,Overload,"Overloaded. Cover me, quick.","[frustrated] Overloaded. Cover me, quick.",To review,,F4 Firebrand,1.05,07_esme_kade.overload.0
-Esme Kade,Wolf → Fury,Overload,Lost my edge. Cover me.,[frustrated] Lost my edge. Cover me.,To review,,F4 Firebrand,1.05,07_esme_kade.overload.1
-Esme Kade,Wolf → Fury,Overload,I'm stuck out here!,[frustrated] I'm stuck out here!,To review,,F4 Firebrand,1.05,07_esme_kade.overload.2
-Esme Kade,Wolf → Fury,Ally lost,We're one short. Who saw them go down?,[angrily] We're one short. Who saw them go down?,To review,,F4 Firebrand,1.05,07_esme_kade.allylost.0
-Esme Kade,Wolf → Fury,Ally lost,Who got them?,[angrily] Who got them?,To review,,F4 Firebrand,1.05,07_esme_kade.allylost.1
-Esme Kade,Wolf → Fury,Ally lost,Somebody find that crew.,[angrily] Somebody find that crew.,To review,,F4 Firebrand,1.05,07_esme_kade.allylost.2
-Esme Kade,Wolf → Fury,Victory,Hunt's over. We did it.,[satisfied] Hunt's over. We did it.,To review,,F4 Firebrand,1.05,07_esme_kade.victory.0
-Esme Kade,Wolf → Fury,Victory,That's my lot.,[satisfied] That's my lot.,To review,,F4 Firebrand,1.05,07_esme_kade.victory.1
-Esme Kade,Wolf → Fury,Victory,Any outstanding warrants?,[satisfied] Any outstanding warrants?,To review,,F4 Firebrand,1.05,07_esme_kade.victory.2
-Darius Holt,Sunder → Champion,Deploy,Holt here. Send me the names.,[coldly] Holt here. Send me the names.,To review,,M3 Steady Hand,0.95,08_darius_holt.deploy.0
-Darius Holt,Sunder → Champion,Deploy,Send the warrant through.,[coldly] Send the warrant through.,To review,,M3 Steady Hand,0.95,08_darius_holt.deploy.1
-Darius Holt,Sunder → Champion,Deploy,I'm with you.,[coldly] I'm with you.,To review,,M3 Steady Hand,0.95,08_darius_holt.deploy.2
-Darius Holt,Sunder → Champion,Deploy,Headsman standing by.,[coldly] Headsman standing by.,To review,,M3 Steady Hand,0.95,08_darius_holt.deploy.3
-Darius Holt,Sunder → Champion,Kill,Done. Next.,[coldly] Done. Next.,To review,,M3 Steady Hand,0.95,08_darius_holt.kill.0
-Darius Holt,Sunder → Champion,Kill,Confirmed.,[coldly] Confirmed.,To review,,M3 Steady Hand,0.95,08_darius_holt.kill.1
-Darius Holt,Sunder → Champion,Kill,Finished.,[coldly] Finished.,To review,,M3 Steady Hand,0.95,08_darius_holt.kill.2
-Darius Holt,Sunder → Champion,Kill,That's settled.,[coldly] That's settled.,To review,,M3 Steady Hand,0.95,08_darius_holt.kill.3
-Darius Holt,Sunder → Champion,Kill,Mark the time.,[coldly] Mark the time.,To review,,M3 Steady Hand,0.95,08_darius_holt.kill.4
-Darius Holt,Sunder → Champion,Big kill,That one took some doing.,[satisfied] That one took some doing.,To review,,M3 Steady Hand,0.95,08_darius_holt.bigkill.0
-Darius Holt,Sunder → Champion,Big kill,Witnessed and confirmed.,[satisfied] Witnessed and confirmed.,To review,,M3 Steady Hand,0.95,08_darius_holt.bigkill.1
-Darius Holt,Sunder → Champion,Big kill,Long time coming.,[satisfied] Long time coming.,To review,,M3 Steady Hand,0.95,08_darius_holt.bigkill.2
-Darius Holt,Sunder → Champion,Hurt,Hull damage. Carry on.,[coldly] Hull damage. Carry on.,To review,,M3 Steady Hand,0.95,08_darius_holt.hurt.0
-Darius Holt,Sunder → Champion,Hurt,They'll try again.,[coldly] They'll try again.,To review,,M3 Steady Hand,0.95,08_darius_holt.hurt.1
-Darius Holt,Sunder → Champion,Hurt,We can take it.,[coldly] We can take it.,To review,,M3 Steady Hand,0.95,08_darius_holt.hurt.2
-Darius Holt,Sunder → Champion,Low hull,She's going. I need room.,[tense] She's going. I need room.,To review,,M3 Steady Hand,0.95,08_darius_holt.low.0
-Darius Holt,Sunder → Champion,Low hull,I need a clear way out.,[tense] I need a clear way out.,To review,,M3 Steady Hand,0.95,08_darius_holt.low.1
-Darius Holt,Sunder → Champion,Low hull,That's enough. Pull us back.,[tense] That's enough. Pull us back.,To review,,M3 Steady Hand,0.95,08_darius_holt.low.2
-Darius Holt,Sunder → Champion,Overload,Overloaded. Give me cover.,[irritated] Overloaded. Give me cover.,To review,,M3 Steady Hand,0.95,08_darius_holt.overload.0
-Darius Holt,Sunder → Champion,Overload,No shields. Stand by.,[irritated] No shields. Stand by.,To review,,M3 Steady Hand,0.95,08_darius_holt.overload.1
-Darius Holt,Sunder → Champion,Overload,Need a few seconds.,[irritated] Need a few seconds.,To review,,M3 Steady Hand,0.95,08_darius_holt.overload.2
-Darius Holt,Sunder → Champion,Ally lost,One of ours is down.,[flatly] One of ours is down.,To review,,M3 Steady Hand,0.95,08_darius_holt.allylost.0
-Darius Holt,Sunder → Champion,Ally lost,Get their names.,[flatly] Get their names.,To review,,M3 Steady Hand,0.95,08_darius_holt.allylost.1
-Darius Holt,Sunder → Champion,Ally lost,We'll come back for them.,[flatly] We'll come back for them.,To review,,M3 Steady Hand,0.95,08_darius_holt.allylost.2
-Darius Holt,Sunder → Champion,Victory,Case closed. Everyone's paid.,[coldly] Case closed. Everyone's paid.,To review,,M3 Steady Hand,0.95,08_darius_holt.victory.0
-Darius Holt,Sunder → Champion,Victory,File the report.,[coldly] File the report.,To review,,M3 Steady Hand,0.95,08_darius_holt.victory.1
-Darius Holt,Sunder → Champion,Victory,We're done here.,[coldly] We're done here.,To review,,M3 Steady Hand,0.95,08_darius_holt.victory.2
+Esme Kade,Wolf → Fury,Deploy,That's a familiar face.,[focused] That's a familiar face.,Approved,,F4 Firebrand,1.05,07_esme_kade.deploy.2
+Esme Kade,Wolf → Fury,Deploy,Let me go first.,[focused] Let me go first.,Approved,,F4 Firebrand,1.05,07_esme_kade.deploy.3
+Esme Kade,Wolf → Fury,Kill,Got you.,[coldly] Got you.,Approved,,F4 Firebrand,1.05,07_esme_kade.kill.0
+Esme Kade,Wolf → Fury,Kill,Found you.,[coldly] Found you.,Approved,,F4 Firebrand,1.05,07_esme_kade.kill.1
+Esme Kade,Wolf → Fury,Kill,That's one.,[coldly] That's one.,Approved,,F4 Firebrand,1.05,07_esme_kade.kill.2
+Esme Kade,Wolf → Fury,Kill,"Next name, please.","[coldly] Next name, please.",Approved,,F4 Firebrand,1.05,07_esme_kade.kill.3
+Esme Kade,Wolf → Fury,Kill,Stay down.,[coldly] Stay down.,Approved,,F4 Firebrand,1.05,07_esme_kade.kill.4
+Esme Kade,Wolf → Fury,Big kill,That's the one I wanted.,[satisfied] That's the one I wanted.,Approved,,F4 Firebrand,1.05,07_esme_kade.bigkill.0
+Esme Kade,Wolf → Fury,Big kill,Worth the chase.,[satisfied] Worth the chase.,Approved,,F4 Firebrand,1.05,07_esme_kade.bigkill.1
+Esme Kade,Wolf → Fury,Big kill,Save that one for the report.,[satisfied] Save that one for the report.,Approved,,F4 Firebrand,1.05,07_esme_kade.bigkill.2
+Esme Kade,Wolf → Fury,Hurt,They've got bite.,[tense] They've got bite.,Approved,New wording: update CaptainChatter.java to match,F4 Firebrand,1.05,07_esme_kade.hurt.0
+Esme Kade,Wolf → Fury,Hurt,They've got teeth.,[tense] They've got teeth.,Approved,,F4 Firebrand,1.05,07_esme_kade.hurt.1
+Esme Kade,Wolf → Fury,Hurt,Felt that one.,[tense] Felt that one.,Approved,,F4 Firebrand,1.05,07_esme_kade.hurt.2
+Esme Kade,Wolf → Fury,Low hull,I'm hurt. Not finished.,[defiant] I'm hurt. Not finished.,Approved,,F4 Firebrand,1.05,07_esme_kade.low.0
+Esme Kade,Wolf → Fury,Low hull,I'm in trouble here.,[defiant] I'm in trouble here.,Approved,,F4 Firebrand,1.05,07_esme_kade.low.1
+Esme Kade,Wolf → Fury,Low hull,Help me shake them!,[defiant] Help me shake them!,Approved,,F4 Firebrand,1.05,07_esme_kade.low.2
+Esme Kade,Wolf → Fury,Overload,"Overloaded. Cover me, quick.","[frustrated] Overloaded. Cover me, quick.",Approved,,F4 Firebrand,1.05,07_esme_kade.overload.0
+Esme Kade,Wolf → Fury,Overload,Lost my edge. Cover me.,[frustrated] Lost my edge. Cover me.,Approved,,F4 Firebrand,1.05,07_esme_kade.overload.1
+Esme Kade,Wolf → Fury,Overload,I'm stuck out here!,[frustrated] I'm stuck out here!,Approved,,F4 Firebrand,1.05,07_esme_kade.overload.2
+Esme Kade,Wolf → Fury,Ally lost,We're one short. Who saw them go down?,[angrily] We're one short. Who saw them go down?,Approved,,F4 Firebrand,1.05,07_esme_kade.allylost.0
+Esme Kade,Wolf → Fury,Ally lost,Who got them?,[angrily] Who got them?,Approved,,F4 Firebrand,1.05,07_esme_kade.allylost.1
+Esme Kade,Wolf → Fury,Ally lost,Somebody find that crew.,[angrily] Somebody find that crew.,Approved,,F4 Firebrand,1.05,07_esme_kade.allylost.2
+Esme Kade,Wolf → Fury,Victory,Hunt's over. We did it.,[satisfied] Hunt's over. We did it.,Approved,,F4 Firebrand,1.05,07_esme_kade.victory.0
+Esme Kade,Wolf → Fury,Victory,That's my lot.,[satisfied] That's my lot.,Approved,,F4 Firebrand,1.05,07_esme_kade.victory.1
+Esme Kade,Wolf → Fury,Victory,Any outstanding warrants?,[satisfied] Any outstanding warrants?,Approved,,F4 Firebrand,1.05,07_esme_kade.victory.2
+Darius Holt,Sunder → Champion,Deploy,Holt here. Send me the names.,[coldly] Holt here. Send me the names.,Approved,,M3 Steady Hand,0.95,08_darius_holt.deploy.0
+Darius Holt,Sunder → Champion,Deploy,Send the warrant through.,[coldly] Send the warrant through.,Approved,,M3 Steady Hand,0.95,08_darius_holt.deploy.1
+Darius Holt,Sunder → Champion,Deploy,I'm with you.,[coldly] I'm with you.,Approved,,M3 Steady Hand,0.95,08_darius_holt.deploy.2
+Darius Holt,Sunder → Champion,Deploy,Headsman standing by.,[coldly] Headsman standing by.,Approved,,M3 Steady Hand,0.95,08_darius_holt.deploy.3
+Darius Holt,Sunder → Champion,Kill,Done. Next.,[coldly] Done. Next.,Approved,,M3 Steady Hand,0.95,08_darius_holt.kill.0
+Darius Holt,Sunder → Champion,Kill,Confirmed.,[coldly] Confirmed.,Approved,,M3 Steady Hand,0.95,08_darius_holt.kill.1
+Darius Holt,Sunder → Champion,Kill,Finished.,[coldly] Finished.,Approved,,M3 Steady Hand,0.95,08_darius_holt.kill.2
+Darius Holt,Sunder → Champion,Kill,That's settled.,[coldly] That's settled.,Approved,,M3 Steady Hand,0.95,08_darius_holt.kill.3
+Darius Holt,Sunder → Champion,Kill,Mark the time.,[coldly] Mark the time.,Approved,,M3 Steady Hand,0.95,08_darius_holt.kill.4
+Darius Holt,Sunder → Champion,Big kill,That one took some doing.,[satisfied] That one took some doing.,Approved,,M3 Steady Hand,0.95,08_darius_holt.bigkill.0
+Darius Holt,Sunder → Champion,Big kill,Witnessed and confirmed.,[satisfied] Witnessed and confirmed.,Approved,,M3 Steady Hand,0.95,08_darius_holt.bigkill.1
+Darius Holt,Sunder → Champion,Big kill,Long time coming.,[satisfied] Long time coming.,Approved,,M3 Steady Hand,0.95,08_darius_holt.bigkill.2
+Darius Holt,Sunder → Champion,Hurt,Hull damage. Carry on.,[coldly] Hull damage. Carry on.,Approved,,M3 Steady Hand,0.95,08_darius_holt.hurt.0
+Darius Holt,Sunder → Champion,Hurt,They'll try again.,[coldly] They'll try again.,Approved,,M3 Steady Hand,0.95,08_darius_holt.hurt.1
+Darius Holt,Sunder → Champion,Hurt,We can take it.,[coldly] We can take it.,Approved,,M3 Steady Hand,0.95,08_darius_holt.hurt.2
+Darius Holt,Sunder → Champion,Low hull,She's going. I need room.,[tense] She's going. I need room.,Approved,,M3 Steady Hand,0.95,08_darius_holt.low.0
+Darius Holt,Sunder → Champion,Low hull,I need a clear way out.,[tense] I need a clear way out.,Approved,,M3 Steady Hand,0.95,08_darius_holt.low.1
+Darius Holt,Sunder → Champion,Low hull,That's enough. Pull us back.,[tense] That's enough. Pull us back.,Approved,,M3 Steady Hand,0.95,08_darius_holt.low.2
+Darius Holt,Sunder → Champion,Overload,Overloaded. Give me cover.,[irritated] Overloaded. Give me cover.,Approved,,M3 Steady Hand,0.95,08_darius_holt.overload.0
+Darius Holt,Sunder → Champion,Overload,No shields. Stand by.,[irritated] No shields. Stand by.,Approved,,M3 Steady Hand,0.95,08_darius_holt.overload.1
+Darius Holt,Sunder → Champion,Overload,Need a few seconds.,[irritated] Need a few seconds.,Approved,,M3 Steady Hand,0.95,08_darius_holt.overload.2
+Darius Holt,Sunder → Champion,Ally lost,One of ours is down.,[flatly] One of ours is down.,Approved,,M3 Steady Hand,0.95,08_darius_holt.allylost.0
+Darius Holt,Sunder → Champion,Ally lost,Get their names.,[flatly] Get their names.,Approved,,M3 Steady Hand,0.95,08_darius_holt.allylost.1
+Darius Holt,Sunder → Champion,Ally lost,We'll come back for them.,[flatly] We'll come back for them.,Approved,,M3 Steady Hand,0.95,08_darius_holt.allylost.2
+Darius Holt,Sunder → Champion,Victory,Case closed. Everyone's paid.,[coldly] Case closed. Everyone's paid.,Approved,,M3 Steady Hand,0.95,08_darius_holt.victory.0
+Darius Holt,Sunder → Champion,Victory,File the report.,[coldly] File the report.,Approved,,M3 Steady Hand,0.95,08_darius_holt.victory.1
+Darius Holt,Sunder → Champion,Victory,We're done here.,[coldly] We're done here.,Approved,,M3 Steady Hand,0.95,08_darius_holt.victory.2
 Sevrin Vale,Doom,Deploy,Vale. Where are they?,[calmly] Vale. Where are they?,To review,,M3 Steady Hand,0.90,09_sevrin_vale.deploy.0
 Sevrin Vale,Doom,Deploy,Do you hear that too?,[calmly] Do you hear that too?,To review,,M3 Steady Hand,0.90,09_sevrin_vale.deploy.1
 Sevrin Vale,Doom,Deploy,Dead Reckoning here.,[calmly] Dead Reckoning here.,To review,,M3 Steady Hand,0.90,09_sevrin_vale.deploy.2
