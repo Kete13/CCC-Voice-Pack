@@ -41,6 +41,20 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_01_sable_okonkwo_death_0": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_01_sable_okonkwo_death_1": [
+  {
+   "file": "sounds/ccc_voices/01_sable_okonkwo/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_01_sable_okonkwo_deploy_0": [
   {
    "file": "sounds/ccc_voices/01_sable_okonkwo/deploy_0.ogg",
@@ -226,6 +240,20 @@
  "ccc_voice_04_lin_qadir_bigkill_2": [
   {
    "file": "sounds/ccc_voices/04_lin_qadir/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_04_lin_qadir_death_0": [
+  {
+   "file": "sounds/ccc_voices/04_lin_qadir/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_04_lin_qadir_death_1": [
+  {
+   "file": "sounds/ccc_voices/04_lin_qadir/death_1.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -419,6 +447,20 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_06_nyx_serrano_death_0": [
+  {
+   "file": "sounds/ccc_voices/06_nyx_serrano/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_06_nyx_serrano_death_1": [
+  {
+   "file": "sounds/ccc_voices/06_nyx_serrano/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_06_nyx_serrano_deploy_0": [
   {
    "file": "sounds/ccc_voices/06_nyx_serrano/deploy_0.ogg",
@@ -604,6 +646,20 @@
  "ccc_voice_07_esme_kade_bigkill_2": [
   {
    "file": "sounds/ccc_voices/07_esme_kade/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_07_esme_kade_death_0": [
+  {
+   "file": "sounds/ccc_voices/07_esme_kade/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_07_esme_kade_death_1": [
+  {
+   "file": "sounds/ccc_voices/07_esme_kade/death_1.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -797,6 +853,20 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_08_darius_holt_death_0": [
+  {
+   "file": "sounds/ccc_voices/08_darius_holt/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_08_darius_holt_death_1": [
+  {
+   "file": "sounds/ccc_voices/08_darius_holt/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_08_darius_holt_deploy_0": [
   {
    "file": "sounds/ccc_voices/08_darius_holt/deploy_0.ogg",
@@ -982,6 +1052,20 @@
  "ccc_voice_14_seraphine_marr_bigkill_2": [
   {
    "file": "sounds/ccc_voices/14_seraphine_marr/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_death_0": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_14_seraphine_marr_death_1": [
+  {
+   "file": "sounds/ccc_voices/14_seraphine_marr/death_1.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -1175,6 +1259,20 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_21_mei_arakawa_death_0": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_21_mei_arakawa_death_1": [
+  {
+   "file": "sounds/ccc_voices/21_mei_arakawa/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_21_mei_arakawa_deploy_0": [
   {
    "file": "sounds/ccc_voices/21_mei_arakawa/deploy_0.ogg",
@@ -1360,6 +1458,20 @@
  "ccc_voice_47_valeria_bigkill_2": [
   {
    "file": "sounds/ccc_voices/47_valeria/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_death_0": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_47_valeria_death_1": [
+  {
+   "file": "sounds/ccc_voices/47_valeria/death_1.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -1553,6 +1665,20 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_48_aurelian_death_0": [
+  {
+   "file": "sounds/ccc_voices/48_aurelian/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_48_aurelian_death_1": [
+  {
+   "file": "sounds/ccc_voices/48_aurelian/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_48_aurelian_deploy_0": [
   {
    "file": "sounds/ccc_voices/48_aurelian/deploy_0.ogg",
@@ -1742,6 +1868,20 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_60_beatrice_havelock_death_0": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_60_beatrice_havelock_death_1": [
+  {
+   "file": "sounds/ccc_voices/60_beatrice_havelock/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_60_beatrice_havelock_deploy_0": [
   {
    "file": "sounds/ccc_voices/60_beatrice_havelock/deploy_0.ogg",
@@ -1927,6 +2067,20 @@
  "ccc_voice_61_rafael_montoya_bigkill_2": [
   {
    "file": "sounds/ccc_voices/61_rafael_montoya/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_61_rafael_montoya_death_0": [
+  {
+   "file": "sounds/ccc_voices/61_rafael_montoya/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_61_rafael_montoya_death_1": [
+  {
+   "file": "sounds/ccc_voices/61_rafael_montoya/death_1.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
