@@ -1,0 +1,8 @@
+{
+  "_comment": "Android filters for AI personality voices, applied with ffmpeg to Kokoro output (24 kHz). 'android' is light (lowered pitch, metallic flange, short echo); 'synthetic' is heavier (48 Hz amplitude buzz, comb echo, bit crush). The _radio versions also get the damaged-radio effect from settings.json, as in game.",
+  "model": "hexgrad/Kokoro-82M",
+  "filters": {
+    "android": "asetrate=22560,aresample=24000,atempo=1.0638,flanger=delay=1.5:depth=1:regen=55:speed=0.15,aecho=0.8:0.6:7:0.3,acrusher=bits=10:mode=log:mix=0.2,highpass=f=110,lowpass=f=7500,loudnorm=I=-20:TP=-2:LRA=11",
+    "synthetic": "aeval='val(0)*(0.55+0.45*sin(2*PI*48*t))',aecho=0.8:0.85:3|6:0.5|0.3,flanger=delay=1:depth=2:regen=70:speed=0.3,acrusher=bits=8:mode=log:mix=0.35,highpass=f=150,lowpass=f=6500,loudnorm=I=-20:TP=-2:LRA=11"
+  }
+}

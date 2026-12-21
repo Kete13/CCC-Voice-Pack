@@ -1,0 +1,50 @@
+name: Kokoro test (free)
+
+# Runs when kokoro-request.json changes on main, or by hand from the Actions tab. Uses no ElevenLabs credits.
+on:
+  push:
+    branches: [main]
+    paths: [kokoro-request.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kokoro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and espeak-ng
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+
+      - name: Install Kokoro (CPU)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "kokoro>=0.9.4" soundfile
+
+      - name: Generate
+        id: gen
+        run: python3 tools/kokoro_test.py
+        continue-on-error: true
+
+      - name: Push audio to a branch
+        run: |
+          id=$(python3 -c "import json;print(json.load(open('kokoro-request.json'))['request_id'])")
+          branch="audio/kokoro-$id"
+          [ "${{ steps.gen.outcome }}" = "success" ] || branch="$branch-failed"
+          git config user.name "voice-pack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add kokoro || true
+          git commit -m "Kokoro test: $id (${{ steps.gen.outcome }})" || echo "nothing to commit"
+          git push -f origin "$branch"
+
+      - name: Fail if generation failed
+        if: steps.gen.outcome != 'success'
+        run: exit 1
