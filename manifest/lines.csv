@@ -188,8 +188,8 @@ Nyx Serrano,Medusa → Aurora,Ally lost,Check for pods!,[urgently] Check for pod
 Nyx Serrano,Medusa → Aurora,Victory,Done. They never saw it coming.,[smug] Done. They never saw it coming.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.victory.0
 Nyx Serrano,Medusa → Aurora,Victory,Still officially dead.,[smug] Still officially dead.,Approved,,F5 Quicksilver,1.10,06_nyx_serrano.victory.1
 Nyx Serrano,Medusa → Aurora,Victory,Blink and you missed me.,[smug] Blink and you missed me.,Approved,Reworded from stealth to speed (was: You didn't see me). Update CaptainChatter.java to match,F5 Quicksilver,1.10,06_nyx_serrano.victory.2
-Esme Kade,Wolf → Fury,Deploy,I've got a lead. Follow me in.,[focused] I've got a lead. Follow me in.,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.0
-Esme Kade,Wolf → Fury,Deploy,Bloodhound here. Who are we after?,[focused] Bloodhound here. Who are we after?,To review,,F4 Firebrand,1.05,07_esme_kade.deploy.1
+Esme Kade,Wolf → Fury,Deploy,I've got a lead. Follow me in.,[focused] I've got a lead. Follow me in.,Approved,,F4 Firebrand,1.05,07_esme_kade.deploy.0
+Esme Kade,Wolf → Fury,Deploy,Bloodhound here. Who are we after?,[focused] Bloodhound here. Who are we after?,Approved,,F4 Firebrand,1.05,07_esme_kade.deploy.1
 Esme Kade,Wolf → Fury,Deploy,That's a familiar face.,[focused] That's a familiar face.,Approved,,F4 Firebrand,1.05,07_esme_kade.deploy.2
 Esme Kade,Wolf → Fury,Deploy,Let me go first.,[focused] Let me go first.,Approved,,F4 Firebrand,1.05,07_esme_kade.deploy.3
 Esme Kade,Wolf → Fury,Kill,Got you.,[coldly] Got you.,Approved,,F4 Firebrand,1.05,07_esme_kade.kill.0
