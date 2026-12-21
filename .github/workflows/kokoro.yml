@@ -29,8 +29,9 @@ jobs:
           set -o pipefail
           mkdir -p kokoro
           {
-            pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+            pip install "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu &&
             pip install "kokoro>=0.9.4" soundfile &&
+            { pip uninstall -y spacy-curated-transformers curated-transformers || true; } &&
             python3 tools/kokoro_test.py
           } 2>&1 | tail -n 200 > kokoro/run-output.txt
         continue-on-error: true
