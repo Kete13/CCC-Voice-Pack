@@ -1,10 +1,9 @@
 {
   "_comment": "Committing a change to this file starts a generation run. filter is a Line ID prefix or a list of them; lines, if given, lists exact Line IDs instead.",
-  "request_id": "008-lin-esme-darius",
-  "filter": [
-    "04_lin_qadir",
-    "07_esme_kade",
-    "08_darius_holt"
+  "request_id": "009-esme-deploy",
+  "lines": [
+    "07_esme_kade.deploy.0",
+    "07_esme_kade.deploy.1"
   ],
   "include_unreviewed": false,
   "force": false,
