@@ -16,6 +16,11 @@
     "name": "damaged_radio",
     "voice_filter": "highpass=f=500,lowpass=f=2600,acompressor=threshold=0.08:ratio=6:attack=3:release=50,asoftclip=type=hard:param=2.5,vibrato=f=0.6:d=0.05",
     "noise": "anoisesrc=c=brown:a=0.03:r=44100:seed=42,highpass=f=600,lowpass=f=3000",
-    "loudness": "loudnorm=I=-20:TP=-2:LRA=11"
+    "loudness": "loudnorm=I=-20:TP=-2:LRA=11",
+    "death_tail": {
+      "_comment": "Death lines only: trim_end seconds are cut from the end of the speech, then the signal dies in this static burst.",
+      "trim_end": 0.12,
+      "static": "anoisesrc=c=white:a=0.35:d=0.45:r=44100,highpass=f=700,lowpass=f=3800,acrusher=bits=6:mode=log:aa=1,afade=t=out:st=0.1:d=0.35,aformat=sample_rates=44100:channel_layouts=mono"
+    }
   }
 }
