@@ -1295,33 +1295,33 @@ Valeria,Enforcer → Dominator → Retribution → Invictus,Ally lost,They saile
 Valeria,Enforcer → Dominator → Retribution → Invictus,Victory,They broke. Of course they broke.,[triumphant] They broke. Of course they broke.,Approved,,F4 Firebrand,1.05,47_valeria.victory.0
 Valeria,Enforcer → Dominator → Retribution → Invictus,Victory,Sometimes queenie has to come and sort things out.,[smug] Sometimes queenie has to come and sort things out.,Approved,New wording: update CaptainChatter.java to match. Tag changed to suit the line,F4 Firebrand,1.05,47_valeria.victory.1
 Valeria,Enforcer → Dominator → Retribution → Invictus,Victory,Well? Where's my applause?,[triumphant] Well? Where's my applause?,Approved,,F4 Firebrand,1.05,47_valeria.victory.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,"Black Writ, on station. Proceed as planned.","[formally] Black Writ, on station. Proceed as planned.",To review,,M2 Patrician,0.95,48_aurelian.deploy.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,The Baron is present.,[formally] The Baron is present.,To review,,M2 Patrician,0.95,48_aurelian.deploy.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,"Observe the formation, please.","[formally] Observe the formation, please.",To review,,M2 Patrician,0.95,48_aurelian.deploy.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,You may proceed. I'll supervise.,[formally] You may proceed. I'll supervise.,To review,,M2 Patrician,0.95,48_aurelian.deploy.3
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Target removed. As planned.,[satisfied] Target removed. As planned.,To review,,M2 Patrician,0.95,48_aurelian.kill.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Just so.,[satisfied] Just so.,To review,,M2 Patrician,0.95,48_aurelian.kill.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,A predictable result.,[satisfied] A predictable result.,To review,,M2 Patrician,0.95,48_aurelian.kill.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Do carry on.,[satisfied] Do carry on.,To review,,M2 Patrician,0.95,48_aurelian.kill.3
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Precisely.,[satisfied] Precisely.,To review,,M2 Patrician,0.95,48_aurelian.kill.4
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Big kill,Large contact eliminated. The plan holds.,[smugly] Large contact eliminated. The plan holds.,To review,,M2 Patrician,0.95,48_aurelian.bigkill.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Big kill,A most satisfactory outcome.,[smugly] A most satisfactory outcome.,To review,,M2 Patrician,0.95,48_aurelian.bigkill.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Big kill,That was the difficult part.,[smugly] That was the difficult part.,To review,,M2 Patrician,0.95,48_aurelian.bigkill.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Hurt,Armour holding. Adjust and continue.,[indignantly] Armour holding. Adjust and continue.,To review,,M2 Patrician,0.95,48_aurelian.hurt.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Hurt,Within tolerances.,[indignantly] Within tolerances.,To review,,M2 Patrician,0.95,48_aurelian.hurt.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Hurt,A trifle inconvenient.,[indignantly] A trifle inconvenient.,To review,,M2 Patrician,0.95,48_aurelian.hurt.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Low hull,Withdrawing to a stronger position. That is not a retreat.,[nervously] Withdrawing to a stronger position. That is not a retreat.,To review,,M2 Patrician,0.95,48_aurelian.low.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Low hull,"A dignified withdrawal, please!","[nervously] A dignified withdrawal, please!",To review,,M2 Patrician,0.95,48_aurelian.low.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Low hull,I require assistance. Immediately.,[nervously] I require assistance. Immediately.,To review,,M2 Patrician,0.95,48_aurelian.low.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Overload,Overloaded. That was not in the plan.,[indignantly] Overloaded. That was not in the plan.,To review,,M2 Patrician,0.95,48_aurelian.overload.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Overload,Take my place for a moment.,[indignantly] Take my place for a moment.,To review,,M2 Patrician,0.95,48_aurelian.overload.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Overload,"Some cover, if you please.","[indignantly] Some cover, if you please.",To review,,M2 Patrician,0.95,48_aurelian.overload.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Ally lost,A vassal lost. I take that personally.,[solemnly] A vassal lost. I take that personally.,To review,,M2 Patrician,0.95,48_aurelian.allylost.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Ally lost,A personal loss.,[solemnly] A personal loss.,To review,,M2 Patrician,0.95,48_aurelian.allylost.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Ally lost,I shall see to their families.,[solemnly] I shall see to their families.,To review,,M2 Patrician,0.95,48_aurelian.allylost.2
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Victory,"Victory, on schedule. Note the time.","[smugly] Victory, on schedule. Note the time.",To review,,M2 Patrician,0.95,48_aurelian.victory.0
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Victory,Exactly as planned.,[smugly] Exactly as planned.,To review,,M2 Patrician,0.95,48_aurelian.victory.1
-Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Victory,"Note the time, please.","[smugly] Note the time, please.",To review,,M2 Patrician,0.95,48_aurelian.victory.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,"Black Writ, on station. Proceed as planned.","[formally] Black Writ, on station. Proceed as planned.",Approved,,M2 Patrician,0.95,48_aurelian.deploy.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,The Baron is present.,[formally] The Baron is present.,Approved,,M2 Patrician,0.95,48_aurelian.deploy.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,"Observe the formation, please.","[formally] Observe the formation, please.",Approved,,M2 Patrician,0.95,48_aurelian.deploy.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Deploy,You may proceed. I'll supervise.,[formally] You may proceed. I'll supervise.,Approved,,M2 Patrician,0.95,48_aurelian.deploy.3
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Target removed. As planned.,[satisfied] Target removed. As planned.,Approved,,M2 Patrician,0.95,48_aurelian.kill.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Just so.,[satisfied] Just so.,Approved,,M2 Patrician,0.95,48_aurelian.kill.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,A predictable result.,[satisfied] A predictable result.,Approved,,M2 Patrician,0.95,48_aurelian.kill.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Do carry on.,[satisfied] Do carry on.,Approved,,M2 Patrician,0.95,48_aurelian.kill.3
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Kill,Precisely.,[satisfied] Precisely.,Approved,,M2 Patrician,0.95,48_aurelian.kill.4
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Big kill,Large contact eliminated. The plan holds.,[smugly] Large contact eliminated. The plan holds.,Approved,,M2 Patrician,0.95,48_aurelian.bigkill.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Big kill,A most satisfactory outcome.,[smugly] A most satisfactory outcome.,Approved,,M2 Patrician,0.95,48_aurelian.bigkill.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Big kill,That was the difficult part.,[smugly] That was the difficult part.,Approved,,M2 Patrician,0.95,48_aurelian.bigkill.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Hurt,Armour holding. Adjust and continue.,[indignantly] Armour holding. Adjust and continue.,Approved,,M2 Patrician,0.95,48_aurelian.hurt.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Hurt,Within tolerances.,[indignantly] Within tolerances.,Approved,,M2 Patrician,0.95,48_aurelian.hurt.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Hurt,A trifle inconvenient.,[indignantly] A trifle inconvenient.,Approved,,M2 Patrician,0.95,48_aurelian.hurt.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Low hull,Withdrawing to a stronger position. That is not a retreat.,[nervously] Withdrawing to a stronger position. That is not a retreat.,Approved,,M2 Patrician,0.95,48_aurelian.low.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Low hull,"A dignified withdrawal, please!","[nervously] A dignified withdrawal, please!",Approved,,M2 Patrician,0.95,48_aurelian.low.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Low hull,I require assistance. Immediately.,[nervously] I require assistance. Immediately.,Approved,,M2 Patrician,0.95,48_aurelian.low.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Overload,Overloaded. That was not in the plan.,[indignantly] Overloaded. That was not in the plan.,Approved,,M2 Patrician,0.95,48_aurelian.overload.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Overload,Take my place for a moment.,[indignantly] Take my place for a moment.,Approved,,M2 Patrician,0.95,48_aurelian.overload.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Overload,"Some cover, if you please.","[indignantly] Some cover, if you please.",Approved,,M2 Patrician,0.95,48_aurelian.overload.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Ally lost,A vassal lost. I take that personally.,[solemnly] A vassal lost. I take that personally.,Approved,,M2 Patrician,0.95,48_aurelian.allylost.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Ally lost,A personal loss.,[solemnly] A personal loss.,Approved,,M2 Patrician,0.95,48_aurelian.allylost.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Ally lost,I shall see to their families.,[solemnly] I shall see to their families.,Approved,,M2 Patrician,0.95,48_aurelian.allylost.2
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Victory,"Victory, on schedule.","[smugly] Victory, on schedule.",Approved,,M2 Patrician,0.95,48_aurelian.victory.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Victory,Exactly as planned.,[smugly] Exactly as planned.,Approved,,M2 Patrician,0.95,48_aurelian.victory.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Victory,"Note the time, please.","[smugly] Note the time, please.",Approved,,M2 Patrician,0.95,48_aurelian.victory.2
 The Ninth Throne,Invictus,Deploy,Court is in session.,[formally] Court is in session.,To review,,M2 Patrician (Aurelian),0.95,49_the_ninth_throne.deploy.0
 The Ninth Throne,Invictus,Deploy,The Ninth Throne takes the field.,[commanding] The Ninth Throne takes the field.,To review,,F4 Firebrand (Valeria),1.05,49_the_ninth_throne.deploy.1
 The Ninth Throne,Invictus,Deploy,You have our attention.,[formally] You have our attention.,To review,,M2 Patrician (Aurelian),0.95,49_the_ninth_throne.deploy.2
@@ -1646,33 +1646,33 @@ Beatrice Havelock,Brawler → Hammerhead → Eradicator,Ally lost,See to their s
 Beatrice Havelock,Brawler → Hammerhead → Eradicator,Victory,The matter is closed.,[proudly] The matter is closed.,Approved,,F2 Command,0.95,60_beatrice_havelock.victory.0
 Beatrice Havelock,Brawler → Hammerhead → Eradicator,Victory,Honour satisfied.,[proudly] Honour satisfied.,Approved,,F2 Command,0.95,60_beatrice_havelock.victory.1
 Beatrice Havelock,Brawler → Hammerhead → Eradicator,Victory,My compliments to the field.,[proudly] My compliments to the field.,Approved,,F2 Command,0.95,60_beatrice_havelock.victory.2
-Rafael Montoya,Wolf → Sunder → Champion,Deploy,"Open Mic, live in three, two, one.","[grandly] Open Mic, live in three, two, one.",To review,,L5 Library (Montoya),1,61_rafael_montoya.deploy.0
-Rafael Montoya,Wolf → Sunder → Champion,Deploy,You're on the air!,[grandly] You're on the air!,To review,,L5 Library (Montoya),1,61_rafael_montoya.deploy.1
-Rafael Montoya,Wolf → Sunder → Champion,Deploy,"Folks, have I got a show for you.","[grandly] Folks, have I got a show for you.",To review,,L5 Library (Montoya),1,61_rafael_montoya.deploy.2
-Rafael Montoya,Wolf → Sunder → Champion,Deploy,Are we live? Good.,[grandly] Are we live? Good.,To review,,L5 Library (Montoya),1,61_rafael_montoya.deploy.3
-Rafael Montoya,Wolf → Sunder → Champion,Kill,Cut to commercial.,[laughs] Cut to commercial.,To review,,L5 Library (Montoya),1,61_rafael_montoya.kill.0
-Rafael Montoya,Wolf → Sunder → Champion,Kill,That's a wrap!,[theatrically] That's a wrap!,To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.1
-Rafael Montoya,Wolf → Sunder → Champion,Kill,You heard it here first!,[grandly] You heard it here first!,To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.2
-Rafael Montoya,Wolf → Sunder → Champion,Kill,"Goodnight, folks!","[smug] Goodnight, folks!",To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.3
-Rafael Montoya,Wolf → Sunder → Champion,Kill,And they're out!,[theatrically] And they're out!,To review,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.4
-Rafael Montoya,Wolf → Sunder → Champion,Big kill,That's a headline.,[grandly] That's a headline.,To review,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.0
-Rafael Montoya,Wolf → Sunder → Champion,Big kill,There's your headline!,[grandly] There's your headline!,To review,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.1
-Rafael Montoya,Wolf → Sunder → Champion,Big kill,Tell me we recorded that!,[grandly] Tell me we recorded that!,To review,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.2
-Rafael Montoya,Wolf → Sunder → Champion,Hurt,Technical difficulties. Stand by.,[indignant] Technical difficulties. Stand by.,To review,,L5 Library (Montoya),1,61_rafael_montoya.hurt.0
-Rafael Montoya,Wolf → Sunder → Champion,Hurt,Still broadcasting!,[indignant] Still broadcasting!,To review,,L5 Library (Montoya),1,61_rafael_montoya.hurt.1
-Rafael Montoya,Wolf → Sunder → Champion,Hurt,Did you hear that at home?,[indignant] Did you hear that at home?,To review,,L5 Library (Montoya),1,61_rafael_montoya.hurt.2
-Rafael Montoya,Wolf → Sunder → Champion,Low hull,"Going off the air, folks. Cover me.","[dramatically] Going off the air, folks. Cover me.",To review,,L5 Library (Montoya),1,61_rafael_montoya.low.0
-Rafael Montoya,Wolf → Sunder → Champion,Low hull,I'm losing the show here!,[dramatically] I'm losing the show here!,To review,,L5 Library (Montoya),1,61_rafael_montoya.low.1
-Rafael Montoya,Wolf → Sunder → Champion,Low hull,Get us out! We're still live!,[dramatically] Get us out! We're still live!,To review,,L5 Library (Montoya),1,61_rafael_montoya.low.2
-Rafael Montoya,Wolf → Sunder → Champion,Overload,Overloaded. Please hold.,[annoyed] Overloaded. Please hold.,To review,,L5 Library (Montoya),1,61_rafael_montoya.overload.0
-Rafael Montoya,Wolf → Sunder → Champion,Overload,"Technical difficulties, folks.","[annoyed] Technical difficulties, folks.",To review,,L5 Library (Montoya),1,61_rafael_montoya.overload.1
-Rafael Montoya,Wolf → Sunder → Champion,Overload,We've lost the lights!,[annoyed] We've lost the lights!,To review,,L5 Library (Montoya),1,61_rafael_montoya.overload.2
-Rafael Montoya,Wolf → Sunder → Champion,Ally lost,Cut the feed. That's one of ours.,[solemnly] Cut the feed. That's one of ours.,To review,,L5 Library (Montoya),1,61_rafael_montoya.allylost.0
-Rafael Montoya,Wolf → Sunder → Champion,Ally lost,Stop recording. Who was that?,[solemnly] Stop recording. Who was that?,To review,,L5 Library (Montoya),1,61_rafael_montoya.allylost.1
-Rafael Montoya,Wolf → Sunder → Champion,Ally lost,Somebody get them help. Now.,[solemnly] Somebody get them help. Now.,To review,,L5 Library (Montoya),1,61_rafael_montoya.allylost.2
-Rafael Montoya,Wolf → Sunder → Champion,Victory,That's the show. Thanks for listening.,[grandly] That's the show. Thanks for listening.,To review,,L5 Library (Montoya),1,61_rafael_montoya.victory.0
-Rafael Montoya,Wolf → Sunder → Champion,Victory,Stay tuned.,[grandly] Stay tuned.,To review,,L5 Library (Montoya),1,61_rafael_montoya.victory.1
-Rafael Montoya,Wolf → Sunder → Champion,Victory,And we're clear.,[grandly] And we're clear.,To review,,L5 Library (Montoya),1,61_rafael_montoya.victory.2
+Rafael Montoya,Wolf → Sunder → Champion,Deploy,"Open Mic, live in three, two, one.","[grandly] Open Mic, live in three, two, one.",Approved,,L5 Library (Montoya),1,61_rafael_montoya.deploy.0
+Rafael Montoya,Wolf → Sunder → Champion,Deploy,You're on the air!,[grandly] You're on the air!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.deploy.1
+Rafael Montoya,Wolf → Sunder → Champion,Deploy,"Folks, have I got a show for you.","[grandly] Folks, have I got a show for you.",Approved,,L5 Library (Montoya),1,61_rafael_montoya.deploy.2
+Rafael Montoya,Wolf → Sunder → Champion,Deploy,Are we live? Good.,[grandly] Are we live? Good.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.deploy.3
+Rafael Montoya,Wolf → Sunder → Champion,Kill,Cut to commercial.,[laughs] Cut to commercial.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.kill.0
+Rafael Montoya,Wolf → Sunder → Champion,Kill,That's a wrap!,[theatrically] That's a wrap!,Approved,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.1
+Rafael Montoya,Wolf → Sunder → Champion,Kill,You heard it here first!,[grandly] You heard it here first!,Approved,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.2
+Rafael Montoya,Wolf → Sunder → Champion,Kill,"Goodnight, folks!","[smug] Goodnight, folks!",Approved,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.3
+Rafael Montoya,Wolf → Sunder → Champion,Kill,And they're out!,[theatrically] And they're out!,Approved,Tag changed: fewer laughs,L5 Library (Montoya),1,61_rafael_montoya.kill.4
+Rafael Montoya,Wolf → Sunder → Champion,Big kill,That's a headline.,[grandly] That's a headline.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.0
+Rafael Montoya,Wolf → Sunder → Champion,Big kill,There's your headline!,[grandly] There's your headline!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.1
+Rafael Montoya,Wolf → Sunder → Champion,Big kill,Tell me we recorded that!,[grandly] Tell me we recorded that!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.bigkill.2
+Rafael Montoya,Wolf → Sunder → Champion,Hurt,Technical difficulties. Stand by.,[indignant] Technical difficulties. Stand by.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.hurt.0
+Rafael Montoya,Wolf → Sunder → Champion,Hurt,Still broadcasting!,[indignant] Still broadcasting!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.hurt.1
+Rafael Montoya,Wolf → Sunder → Champion,Hurt,Did you hear that at home?,[indignant] Did you hear that at home?,Approved,,L5 Library (Montoya),1,61_rafael_montoya.hurt.2
+Rafael Montoya,Wolf → Sunder → Champion,Low hull,"Going off the air, folks. Cover me.","[dramatically] Going off the air, folks. Cover me.",Approved,,L5 Library (Montoya),1,61_rafael_montoya.low.0
+Rafael Montoya,Wolf → Sunder → Champion,Low hull,I'm losing the show here!,[dramatically] I'm losing the show here!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.low.1
+Rafael Montoya,Wolf → Sunder → Champion,Low hull,Get us out! We're still live!,[dramatically] Get us out! We're still live!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.low.2
+Rafael Montoya,Wolf → Sunder → Champion,Overload,Overloaded. Please hold.,[annoyed] Overloaded. Please hold.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.overload.0
+Rafael Montoya,Wolf → Sunder → Champion,Overload,"Technical difficulties, folks.","[annoyed] Technical difficulties, folks.",Approved,,L5 Library (Montoya),1,61_rafael_montoya.overload.1
+Rafael Montoya,Wolf → Sunder → Champion,Overload,We've lost the lights!,[annoyed] We've lost the lights!,Approved,,L5 Library (Montoya),1,61_rafael_montoya.overload.2
+Rafael Montoya,Wolf → Sunder → Champion,Ally lost,Cut the feed. That's one of ours.,[solemnly] Cut the feed. That's one of ours.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.allylost.0
+Rafael Montoya,Wolf → Sunder → Champion,Ally lost,Stop recording. Who was that?,[solemnly] Stop recording. Who was that?,Approved,,L5 Library (Montoya),1,61_rafael_montoya.allylost.1
+Rafael Montoya,Wolf → Sunder → Champion,Ally lost,Somebody get them help. Now.,[solemnly] Somebody get them help. Now.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.allylost.2
+Rafael Montoya,Wolf → Sunder → Champion,Victory,That's the show. Thanks for listening.,[grandly] That's the show. Thanks for listening.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.victory.0
+Rafael Montoya,Wolf → Sunder → Champion,Victory,Stay tuned.,[grandly] Stay tuned.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.victory.1
+Rafael Montoya,Wolf → Sunder → Champion,Victory,And we're clear.,[grandly] And we're clear.,Approved,,L5 Library (Montoya),1,61_rafael_montoya.victory.2
 Edith Farrow,Vigilance → Manticore,Deploy,Give me a minute. I know one of those names.,[dryly] Give me a minute. I know one of those names.,To review,,F1 Old Guard,0.90,62_edith_farrow.deploy.0
 Edith Farrow,Vigilance → Manticore,Deploy,Farrow here. I'll wait.,[dryly] Farrow here. I'll wait.,To review,,F1 Old Guard,0.90,62_edith_farrow.deploy.1
 Edith Farrow,Vigilance → Manticore,Deploy,Bring up the file.,[dryly] Bring up the file.,To review,,F1 Old Guard,0.90,62_edith_farrow.deploy.2
