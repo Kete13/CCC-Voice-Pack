@@ -2,6 +2,8 @@
 
 ## 0.1.0 (unreleased)
 
+- Death lines: two per captain (126 in the sheet, to review), said when a captain's ship is destroyed. Their audio is cut off and ends in a static burst (`death_tail`). Needs CCC with the death chatter event.
+
 - Repository set up: voice line script (`manifest/lines.csv`), voice IDs, generation settings and the GitHub Actions pipeline that generates lines with ElevenLabs.
 - First test audio: Seraphine Marr's 27 combat chatter lines (F4 Firebrand voice). Free-plan audio, for testing only.
 - Damaged-radio effect on every line (`tools/apply_radio.py`); clean takes kept in `masters/`.

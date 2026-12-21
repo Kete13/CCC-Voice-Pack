@@ -297,6 +297,10 @@
 "Let's see who needs a lift.",
 "You did well today.",
 "All right. Who needs us?"
+],
+[
+"Tell them I held the—",
+"The files are in my—"
 ]
 ],
 [
@@ -342,6 +346,10 @@
 "Silence. Finally.",
 "The net's clear.",
 "Let me hear that last transmission again."
+],
+[
+"Should've stayed in the dark—",
+"I can hear it go—"
 ]
 ],
 [
@@ -387,6 +395,10 @@
 "Profit, for once.",
 "Call it a day.",
 "Drinks are on me. One round."
+],
+[
+"Put it on my acc—",
+"Close the ledger, I—"
 ]
 ],
 [
@@ -432,6 +444,10 @@
 "Flight deck, give me a head count.",
 "You can unstrap now.",
 "Thank you for trusting me."
+],
+[
+"Launch everything! Launch—",
+"Did they all get o—"
 ]
 ],
 [
@@ -456,11 +472,11 @@
 [
 "We'll patch it. We've patched worse.",
 "Mind the instruments.",
-"Well, that's new damage."
+"Damage control to the lab please."
 ],
 [
 "Not dying here. Not after fourteen years.",
-"Somebody take the logs.",
+"Somebody save the logs.",
 "We need a short way home."
 ],
 [
@@ -477,6 +493,10 @@
 "Done. Now, where to next?",
 "Back to the survey.",
 "Where were we?"
+],
+[
+"Fourteen years and I never—",
+"Save the lo—"
 ]
 ],
 [
@@ -522,14 +542,18 @@
 "Victory, and with honour intact.",
 "You have my thanks.",
 "A splendid showing, all of you."
+],
+[
+"A Valcourt does not—",
+"Tell my house I—"
 ]
 ],
 [
 [
-"Still getting me on your screens? Good.",
+"Try to keep up",
 "Miss me?",
 "Try to keep this off the record.",
-"Afterimage. Just passing through."
+"Afterimage reporting."
 ],
 [
 "Too slow.",
@@ -544,29 +568,33 @@
 "Oh, that looked expensive."
 ],
 [
-"They actually hit me. Rude.",
+"They actually hit me!",
 "Hey! That was close.",
-"They can see me?"
+"They actually tracked that?"
 ],
 [
-"I'm hit bad. Get me out of sight.",
-"I need to disappear. Now.",
+"I'm hit bad. Get me out of here!",
+"I need to jump clear. Now.",
 "I'm not dying twice."
 ],
 [
-"Overloaded, I'm exposed. Move.",
-"Bad time to be visible.",
+"Overloaded, I'm exposed!",
+"Bad time to be standing still.",
 "Cover me. Quick!"
 ],
 [
 "Who just dropped off my scope?",
 "Wait, who vanished?",
-"Check for pods. I'll wait."
+"Check for pods!"
 ],
 [
 "Done. They never saw it coming.",
 "Still officially dead.",
-"You didn't see me."
+"Blink and you missed me."
+],
+[
+"Too slow. I was too—",
+"Jumping cl—"
 ]
 ],
 [
@@ -589,7 +617,7 @@
 "Save that one for the report."
 ],
 [
-"They bit. I'll bite back.",
+"They've got bite.",
 "They've got teeth.",
 "Felt that one."
 ],
@@ -612,6 +640,10 @@
 "Hunt's over. We did it.",
 "That's my lot.",
 "Any outstanding warrants?"
+],
+[
+"I almost had th—",
+"Follow the trail, it—"
 ]
 ],
 [
@@ -657,6 +689,10 @@
 "Case closed. Everyone's paid.",
 "File the report.",
 "We're done here."
+],
+[
+"Send them my—",
+"The sentence stands, I—"
 ]
 ],
 [
@@ -702,6 +738,10 @@
 "No. It's still out there.",
 "Keep looking.",
 "Wait. There's another sound."
+],
+[
+"It's here. It's inside th—",
+"I see it n—"
 ]
 ],
 [
@@ -747,6 +787,10 @@
 "You can let them out of the shelters now.",
 "Open the doors slowly.",
 "Tell them it's over."
+],
+[
+"Is everyone below? Is ev—",
+"Keep them safe, keep—"
 ]
 ],
 [
@@ -792,6 +836,10 @@
 "Somebody go and check the seals.",
 "Check the inventory.",
 "Is that all? Oh, good."
+],
+[
+"Forget the cargo, just—",
+"Worth every cred—"
 ]
 ],
 [
@@ -837,6 +885,10 @@
 "A battle worth fighting, at last.",
 "Stand down by divisions.",
 "My compliments to the crews."
+],
+[
+"Hold the line. Hold—",
+"Get my people of—"
 ]
 ],
 [
@@ -882,6 +934,10 @@
 "It has stopped. Thank you.",
 "It's quiet again.",
 "Please disconnect me."
+],
+[
+"It's not listening any m—",
+"I never gave it perm—"
 ]
 ],
 [
@@ -927,6 +983,10 @@
 "Who's going to pay for this damage?!",
 "I believe we're even.",
 "Who wants a drink?"
+],
+[
+"Oh, darling, I don't think I—",
+"Save me a dr—"
 ]
 ],
 [
@@ -972,6 +1032,10 @@
 "Count them. Every life we saved.",
 "Count the living first.",
 "Can we go down and help?"
+],
+[
+"Nobody burns tod—",
+"Forgive m—"
 ]
 ],
 [
@@ -1017,6 +1081,10 @@
 "Any word from home?",
 "Send word to my family.",
 "We live to search another day."
+],
+[
+"Not again. Not another—",
+"Tell my family I—"
 ]
 ],
 [
@@ -1062,6 +1130,10 @@
 "Start with the quiet ones. Check every pod.",
 "Triage teams, you're up.",
 "Bring me the casualty list."
+],
+[
+"Get the patients to the pod—",
+"Pressure's gone, I—"
 ]
 ],
 [
@@ -1107,6 +1179,10 @@
 "Still alive. Terrible habit of mine.",
 "Beat the odds again.",
 "Who's collecting?"
+],
+[
+"Third time's the char—",
+"Ha. Here we go agai—"
 ]
 ],
 [
@@ -1152,6 +1228,10 @@
 "Did anyone get a reading on that?",
 "Keep those readings.",
 "I want to try that again."
+],
+[
+"Ah. That capacitor was not st—",
+"Note for next time: d—"
 ]
 ],
 [
@@ -1197,11 +1277,15 @@
 "Stand down. Good shooting.",
 "Clear the board.",
 "That's enough for today."
+],
+[
+"One more shot. Just one m—",
+"Range confirmed, fir—"
 ]
 ],
 [
 [
-"Paper Tiger. Please tell me we have an exit.",
+"Paper Tiger. Make sure we have an exit.",
 "Okay. Deep breaths.",
 "You did say escort, right?",
 "I'll just stay over here."
@@ -1216,10 +1300,10 @@
 [
 "That was enormous. Are we safe now?",
 "We did that?",
-"Please say that was the biggest."
+"Please say that was the last one."
 ],
 [
-"The shields were supposed to stop that.",
+"It cut straight through my shields!",
 "I felt that!",
 "That's not supposed to happen."
 ],
@@ -1239,9 +1323,13 @@
 "We can go back, can't we?"
 ],
 [
-"Still here. That counts.",
+"Still here.",
 "Can I breathe now?",
 "Oh thank goodness."
+],
+[
+"I just wanted to go h—",
+"Please, not tod—"
 ]
 ],
 [
@@ -1287,6 +1375,10 @@
 "Run it back. Did we get a match?",
 "Compare the two traces.",
 "Show me the missing interval."
+],
+[
+"Spatial reference l—",
+"We're coming ap—"
 ]
 ],
 [
@@ -1332,6 +1424,10 @@
 "Well, she got us through it.",
 "I owe her a coat of paint.",
 "Let's see what needs fixing."
+],
+[
+"Easy, girl. Eas—",
+"Should've bolted that d—"
 ]
 ],
 [
@@ -1377,6 +1473,10 @@
 "Stop the recording. We are alive.",
 "Play it back for me.",
 "We lived through that one."
+],
+[
+"Keep recording. Keep rec—",
+"Remember the na—"
 ]
 ],
 [
@@ -1422,6 +1522,10 @@
 "Check the pods. I'm looking for someone.",
 "Let me see the survivors.",
 "We're still missing names."
+],
+[
+"I haven't found th—",
+"Not finished with y—"
 ]
 ],
 [
@@ -1467,6 +1571,10 @@
 "Good work. Check every wreck.",
 "Now the work starts.",
 "Listen for tapping."
+],
+[
+"The seam's gone. The s—",
+"Bring them h—"
 ]
 ],
 [
@@ -1512,6 +1620,10 @@
 "Dead air. Keep it that way.",
 "Go dark.",
 "Change our signature again."
+],
+[
+"Quietus, going dar—",
+"Break contact, br—"
 ]
 ],
 [
@@ -1557,6 +1669,10 @@
 "Mercy survives. That is enough.",
 "Tend to the living.",
 "We are spared another day."
+],
+[
+"I have not given leave t—",
+"Stand between them and—"
 ]
 ],
 [
@@ -1602,6 +1718,10 @@
 "The account remains open.",
 "Our business here is concluded.",
 "A pleasure, Commander."
+],
+[
+"This is most undign—",
+"Account for my peo—"
 ]
 ],
 [
@@ -1647,6 +1767,10 @@
 "Wipe the logs. We're leaving.",
 "Clear our tracks.",
 "They'll know it was me."
+],
+[
+"Signal lo—",
+"Redact th—"
 ]
 ],
 [
@@ -1692,6 +1816,10 @@
 "Notice served.",
 "You can thank me later.",
 "Who kept score?"
+],
+[
+"Okay, that's a final not—",
+"Big help would've been gr—"
 ]
 ],
 [
@@ -1737,6 +1865,10 @@
 "Sound off. Who's still out there?",
 "Report by section.",
 "All right. Bring them in."
+],
+[
+"Everyone comes ho—",
+"The line st—"
 ]
 ],
 [
@@ -1782,6 +1914,10 @@
 "Last Bastion standing by for relief.",
 "Standing by, Commander.",
 "Request permission to stand down."
+],
+[
+"Requesting reli—",
+"Take my posit—"
 ]
 ],
 [
@@ -1827,6 +1963,10 @@
 "Bring the last wing in.",
 "Count them in.",
 "Deck's open. Come home."
+],
+[
+"Wave them off! Wave—",
+"Pilots, don't come b—"
 ]
 ],
 [
@@ -1872,6 +2012,10 @@
 "Nothing to declare.",
 "Smooth as you please.",
 "Just another routine crossing."
+],
+[
+"Out of chan—",
+"I'll explain la—"
 ]
 ],
 [
@@ -1917,6 +2061,10 @@
 "Inspection concluded.",
 "Papers still good.",
 "We're through."
+],
+[
+"If they ask, I was never h—",
+"Time to le—"
 ]
 ],
 [
@@ -1962,6 +2110,10 @@
 "Still here. Still fast.",
 "Can we do that again?",
 "Who's racing me home?"
+],
+[
+"There was ro—",
+"Watch th—"
 ]
 ],
 [
@@ -2007,6 +2159,10 @@
 "Count everyone twice before we leave.",
 "Check the stores again.",
 "Everybody sign back in."
+],
+[
+"Check the stra—",
+"Use the reser—"
 ]
 ],
 [
@@ -2052,6 +2208,10 @@
 "Are we still two?",
 "I can hear myself again.",
 "We're both here."
+],
+[
+"Echo, are you still th—",
+"Don't let me disapp—"
 ]
 ],
 [
@@ -2097,6 +2257,10 @@
 "Two voices remain.",
 "She is still here.",
 "We remain distinct."
+],
+[
+"Connection lo— lo— lost. Selene, I—",
+"Do not close the conn—"
 ]
 ],
 [
@@ -2142,6 +2306,10 @@
 "Count heads before we count the credits.",
 "Everybody check in.",
 "All right. Gather round."
+],
+[
+"Crows, scat—",
+"Not a funer—"
 ]
 ],
 [
@@ -2187,6 +2355,10 @@
 "Who's buying?",
 "Tell me you saw that.",
 "That's more like it."
+],
+[
+"I saw an open—",
+"Carrion going d—"
 ]
 ],
 [
@@ -2232,6 +2404,10 @@
 "Nothing left on their channel.",
 "All channels clear.",
 "Switching back to fleet net."
+],
+[
+"Raven, channel clos—",
+"Raven down, Rav—"
 ]
 ],
 [
@@ -2277,6 +2453,10 @@
 "All that trouble, and we are still here.",
 "We did it!",
 "Did you see how close that was?"
+],
+[
+"Can someone come get m—",
+"I went first, I—"
 ]
 ],
 [
@@ -2322,6 +2502,10 @@
 "Check every pod. Then we leave.",
 "Everybody in? Good.",
 "I'll take one last look."
+],
+[
+"Outer screen's br—",
+"Magpie, losing the scr—"
 ]
 ],
 [
@@ -2367,11 +2551,15 @@
 "The chart holds. Good.",
 "Back on course.",
 "Log the passage."
+],
+[
+"Not lost again. Not ag—",
+"Mind the dead st—"
 ]
 ],
 [
 [
-"Serpent's Kiss, on the hunt. Try to keep up.",
+"Serpent's Kiss, on the hunt!",
 "Raise my colours!",
 "Oh, look at them all!",
 "Your queen is here. Try to keep up."
@@ -2381,37 +2569,41 @@
 "Next!",
 "Down you go.",
 "Oh, lovely.",
-"There's a lesson."
+"Now there's a lesson."
 ],
 [
-"A big one. Put it in the chronicles.",
+"A big one. Put that in the chronicles.",
 "What a magnificent sight!",
-"I want that painted!"
+"I'm going to commission a painting"
 ],
 [
 "A little blood. Queens bleed too.",
-"Queens bleed too.",
+"My blue blood is all over the console",
 "They'll pay for that."
 ],
 [
-"Still flying. Crowns are earned the hard way.",
-"I haven't had my crown yet!",
+"Still flying.",
+"They haven't bested me yet!",
 "Hold together, you beautiful thing!"
 ],
 [
 "Overloaded. Worth it.",
-"Worth it. Cover me!",
+"Cover me!",
 "I regret nothing!"
 ],
 [
-"A loyal ship, gone. Someone answers for that.",
-"Who did that? Give me a name.",
+"A loyal ship, gone.",
+"Who did that?",
 "They sailed under my colours."
 ],
 [
 "They broke. Of course they broke.",
-"Somebody fetch me a throne.",
+"Sometimes queenie has to come and sort things out.",
 "Well? Where's my applause?"
+],
+[
+"Not bested, just—",
+"Serpent's Kiss, going d—"
 ]
 ],
 [
@@ -2454,9 +2646,13 @@
 "I shall see to their families."
 ],
 [
-"Victory, on schedule. Note the time.",
+"Victory, on schedule.",
 "Exactly as planned.",
 "Note the time, please."
+],
+[
+"This was not in the pl—",
+"A dignified withdr—"
 ]
 ],
 [
@@ -2502,6 +2698,10 @@
 "The realm is secure. For today.",
 "Our first unanimous decision.",
 "The realm endures."
+],
+[
+"Court is adjour—",
+"Together, to the en—"
 ]
 ],
 [
@@ -2547,6 +2747,10 @@
 "Over. Somebody tell Jack I counted more kills.",
 "That's how it's done.",
 "I make that a win."
+],
+[
+"Tell Jack I counted m—",
+"Keep shoot—"
 ]
 ],
 [
@@ -2592,6 +2796,10 @@
 "Victory. Jill will say she counted more kills. She didn't.",
 "Let's go home in one piece.",
 "All right. Tools out."
+],
+[
+"Tell Jill she didn't co—",
+"Brace it, bra—"
 ]
 ],
 [
@@ -2637,6 +2845,10 @@
 "Clear. Check every compartment before we stand down.",
 "Check every compartment.",
 "Count again. Include the sealed decks."
+],
+[
+"There are still people in th—",
+"Do not v—"
 ]
 ],
 [
@@ -2682,6 +2894,10 @@
 "Can I stand down now?",
 "Quiet again. Good.",
 "Wake me if anything changes."
+],
+[
+"Third Watch, relieved of—",
+"Go. I'll ho—"
 ]
 ],
 [
@@ -2727,6 +2943,10 @@
 "Something is listening. Stay quiet.",
 "Don't transmit.",
 "I can still hear something."
+],
+[
+"Listen for my bea—",
+"Can you still hear m—"
 ]
 ],
 [
@@ -2772,6 +2992,10 @@
 "Lane's clear. Count heads.",
 "Keep moving till we're clear.",
 "All through? Good."
+],
+[
+"I knew three ways o—",
+"Boxed i—"
 ]
 ],
 [
@@ -2817,6 +3041,10 @@
 "Nobody left behind. Not today.",
 "Count them again.",
 "I'll wait for the last one."
+],
+[
+"I'm not leaving y—",
+"Stay with the slow—"
 ]
 ],
 [
@@ -2862,6 +3090,10 @@
 "Can I go now?",
 "Still sealed. Good.",
 "I need to make a delivery."
+],
+[
+"Return to sen—",
+"Checking the exi—"
 ]
 ],
 [
@@ -2907,6 +3139,10 @@
 "Survey complete. Results intact.",
 "Back up everything.",
 "We have enough for a paper."
+],
+[
+"Transmit the res—",
+"Data incomp—"
 ]
 ],
 [
@@ -2952,11 +3188,15 @@
 "Nobody is for sale.",
 "My people come first.",
 "We're free to go."
+],
+[
+"My ship, my ter—",
+"Get my crew cl—"
 ]
 ],
 [
 [
-"Satisfaction, on the field. Name your terms.",
+"So it begins.",
 "By your leave.",
 "Shall we begin?",
 "I trust they've been warned."
@@ -2997,6 +3237,10 @@
 "The matter is closed.",
 "Honour satisfied.",
 "My compliments to the field."
+],
+[
+"I did not yi—",
+"A worthy oppon—"
 ]
 ],
 [
@@ -3042,6 +3286,10 @@
 "That's the show. Thanks for listening.",
 "Stay tuned.",
 "And we're clear."
+],
+[
+"We're going off the ai—",
+"That's the sh—"
 ]
 ],
 [
@@ -3087,6 +3335,10 @@
 "Evidence secured.",
 "Check everything twice.",
 "That closes the file."
+],
+[
+"I know that na—",
+"Take the files and g—"
 ]
 ]
 ]

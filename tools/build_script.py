@@ -6,9 +6,9 @@ voice pack can match audio to lines by their text.
 """
 import csv, json, re, sys
 
-EVENTS = ["deploy", "kill", "bigkill", "hurt", "low", "overload", "allylost", "victory"]
+EVENTS = ["deploy", "kill", "bigkill", "hurt", "low", "overload", "allylost", "victory", "death"]
 EVENT_LABEL = {"deploy": "Deploy", "kill": "Kill", "bigkill": "Big kill", "hurt": "Hurt",
-               "low": "Low hull", "overload": "Overload", "allylost": "Ally lost", "victory": "Victory"}
+               "low": "Low hull", "overload": "Overload", "allylost": "Ally lost", "victory": "Victory", "death": "Death"}
 
 # Register -> audio tag per event (empty = no tag). Order follows EVENTS.
 R = {
@@ -38,6 +38,9 @@ R = {
  "command":    ["firmly", "flatly", "firmly", "urgently", "urgently", "tense", "quietly", "quietly"],
  "hesitant":   ["hesitantly", "quietly", "relieved", "nervously", "strained", "sighs", "sadly", "quietly"],
 }
+# Death lines reuse each register's low-hull tag.
+for _tags in R.values():
+    _tags.append(_tags[4])
 
 # index: (voice, register, speed). Voice IDs: F1-F5 and M1-M5 designed, L1-L5 Library.
 CAST = {

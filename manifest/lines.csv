@@ -1700,3 +1700,129 @@ Edith Farrow,Vigilance → Manticore,Ally lost,Start a list of the missing.,[qui
 Edith Farrow,Vigilance → Manticore,Victory,Evidence secured.,[dryly] Evidence secured.,To review,,F1 Old Guard,0.90,62_edith_farrow.victory.0
 Edith Farrow,Vigilance → Manticore,Victory,Check everything twice.,[dryly] Check everything twice.,To review,,F1 Old Guard,0.90,62_edith_farrow.victory.1
 Edith Farrow,Vigilance → Manticore,Victory,That closes the file.,[dryly] That closes the file.,To review,,F1 Old Guard,0.90,62_edith_farrow.victory.2
+Irena Voss,Onslaught,Death,Tell them I held the—,[urgently] Tell them I held the—,To review,New death line,F1 Old Guard,0.95,00_irena_voss.death.0
+Irena Voss,Onslaught,Death,The files are in my—,[urgently] The files are in my—,To review,New death line,F1 Old Guard,0.95,00_irena_voss.death.1
+Sable Okonkwo,Omen → Medusa → Aurora,Death,Should've stayed in the dark—,[tense] Should've stayed in the dark—,To review,New death line,F5 Quicksilver,0.90,01_sable_okonkwo.death.0
+Sable Okonkwo,Omen → Medusa → Aurora,Death,I can hear it go—,[tense] I can hear it go—,To review,New death line,F5 Quicksilver,0.90,01_sable_okonkwo.death.1
+Mateo Rook,Hammerhead → Eagle,Death,Put it on my acc—,[strained] Put it on my acc—,To review,New death line,M1 Grafter,1,02_mateo_rook.death.0
+Mateo Rook,Hammerhead → Eagle,Death,"Close the ledger, I—","[strained] Close the ledger, I—",To review,New death line,M1 Grafter,1,02_mateo_rook.death.1
+Hana Imani,Heron,Death,Launch everything! Launch—,[urgently] Launch everything! Launch—,To review,New death line,F3 Carer,1,03_hana_imani.death.0
+Hana Imani,Heron,Death,Did they all get o—,[urgently] Did they all get o—,To review,New death line,F3 Carer,1,03_hana_imani.death.1
+Lin Qadir,Apogee,Death,Fourteen years and I never—,[urgently] Fourteen years and I never—,To review,New death line,M3 Steady Hand,1,04_lin_qadir.death.0
+Lin Qadir,Apogee,Death,Save the lo—,[urgently] Save the lo—,To review,New death line,M3 Steady Hand,1,04_lin_qadir.death.1
+Lucien Valcourt,Conquest,Death,A Valcourt does not—,[gravely] A Valcourt does not—,To review,New death line,M2 Patrician,0.90,05_lucien_valcourt.death.0
+Lucien Valcourt,Conquest,Death,Tell my house I—,[gravely] Tell my house I—,To review,New death line,M2 Patrician,0.90,05_lucien_valcourt.death.1
+Nyx Serrano,Medusa → Aurora,Death,Too slow. I was too—,[urgently] Too slow. I was too—,To review,New death line,F5 Quicksilver,1.10,06_nyx_serrano.death.0
+Nyx Serrano,Medusa → Aurora,Death,Jumping cl—,[urgently] Jumping cl—,To review,New death line,F5 Quicksilver,1.10,06_nyx_serrano.death.1
+Esme Kade,Wolf → Fury,Death,I almost had th—,[defiant] I almost had th—,To review,New death line,F4 Firebrand,1.05,07_esme_kade.death.0
+Esme Kade,Wolf → Fury,Death,"Follow the trail, it—","[defiant] Follow the trail, it—",To review,New death line,F4 Firebrand,1.05,07_esme_kade.death.1
+Darius Holt,Sunder → Champion,Death,Send them my—,[tense] Send them my—,To review,New death line,M3 Steady Hand,0.95,08_darius_holt.death.0
+Darius Holt,Sunder → Champion,Death,"The sentence stands, I—","[tense] The sentence stands, I—",To review,New death line,M3 Steady Hand,0.95,08_darius_holt.death.1
+Sevrin Vale,Doom,Death,It's here. It's inside th—,[strained] It's here. It's inside th—,To review,New death line,M3 Steady Hand,0.90,09_sevrin_vale.death.0
+Sevrin Vale,Doom,Death,I see it n—,[strained] I see it n—,To review,New death line,M3 Steady Hand,0.90,09_sevrin_vale.death.1
+Amara Sayegh,Astral,Death,Is everyone below? Is ev—,[urgently] Is everyone below? Is ev—,To review,New death line,F3 Carer,0.95,10_amara_sayegh.death.0
+Amara Sayegh,Astral,Death,"Keep them safe, keep—","[urgently] Keep them safe, keep—",To review,New death line,F3 Carer,0.95,10_amara_sayegh.death.1
+Basilio Quill,Atlas,Death,"Forget the cargo, just—","[nervously] Forget the cargo, just—",To review,New death line,M5 Rogue,1,11_basilio_quill.death.0
+Basilio Quill,Atlas,Death,Worth every cred—,[nervously] Worth every cred—,To review,New death line,M5 Rogue,1,11_basilio_quill.death.1
+Admiral Cassian Thorne,Dominator,Death,Hold the line. Hold—,[gravely] Hold the line. Hold—,To review,New death line,M2 Patrician,0.95,12_admiral_cassian_thorne.death.0
+Admiral Cassian Thorne,Dominator,Death,Get my people of—,[gravely] Get my people of—,To review,New death line,M2 Patrician,0.95,12_admiral_cassian_thorne.death.1
+Dr. Elian Vey,Paragon,Death,It's not listening any m—,[tense] It's not listening any m—,To review,New death line,M4 Boffin,1.05,13_dr_elian_vey.death.0
+Dr. Elian Vey,Paragon,Death,I never gave it perm—,[tense] I never gave it perm—,To review,New death line,M4 Boffin,1.05,13_dr_elian_vey.death.1
+Seraphine Marr,Odyssey,Death,"Oh, darling, I don't think I—","[dramatically] Oh, darling, I don't think I—",To review,New death line,F4 Firebrand,0.95,14_seraphine_marr.death.0
+Seraphine Marr,Odyssey,Death,Save me a dr—,[dramatically] Save me a dr—,To review,New death line,F4 Firebrand,0.95,14_seraphine_marr.death.1
+Mara Venn,Retribution,Death,Nobody burns tod—,[defiant] Nobody burns tod—,To review,New death line,F3 Carer,1,15_mara_venn.death.0
+Mara Venn,Retribution,Death,Forgive m—,[defiant] Forgive m—,To review,New death line,F3 Carer,1,15_mara_venn.death.1
+Elias Corven,Executor,Death,Not again. Not another—,[gravely] Not again. Not another—,To review,New death line,M2 Patrician,0.95,16_elias_corven.death.0
+Elias Corven,Executor,Death,Tell my family I—,[gravely] Tell my family I—,To review,New death line,M2 Patrician,0.95,16_elias_corven.death.1
+Dr. Nadiya Sol,Legion,Death,Get the patients to the pod—,[urgently] Get the patients to the pod—,To review,New death line,F3 Carer,0.90,17_dr_nadiya_sol.death.0
+Dr. Nadiya Sol,Legion,Death,"Pressure's gone, I—","[urgently] Pressure's gone, I—",To review,New death line,F3 Carer,0.90,17_dr_nadiya_sol.death.1
+Juno Rask,Afflictor → Harbinger → Doom,Death,Third time's the char—,[strained] Third time's the char—,To review,New death line,F4 Firebrand,1.05,18_juno_rask.death.0
+Juno Rask,Afflictor → Harbinger → Doom,Death,Ha. Here we go agai—,[strained] Ha. Here we go agai—,To review,New death line,F4 Firebrand,1.05,18_juno_rask.death.1
+Elias Finch,Tempest → Fury,Death,Ah. That capacitor was not st—,[urgently] Ah. That capacitor was not st—,To review,New death line,M4 Boffin,1.10,19_elias_finch.death.0
+Elias Finch,Tempest → Fury,Death,Note for next time: d—,[urgently] Note for next time: d—,To review,New death line,M4 Boffin,1.10,19_elias_finch.death.1
+Petra Korr,Manticore → Dominator,Death,One more shot. Just one m—,[tense] One more shot. Just one m—,To review,New death line,F2 Command,1,20_petra_korr.death.0
+Petra Korr,Manticore → Dominator,Death,"Range confirmed, fir—","[tense] Range confirmed, fir—",To review,New death line,F2 Command,1,20_petra_korr.death.1
+Mei Arakawa,Monitor → Eagle,Death,I just wanted to go h—,[panicked] I just wanted to go h—,To review,New death line,F5 Quicksilver,1.15,21_mei_arakawa.death.0
+Mei Arakawa,Monitor → Eagle,Death,"Please, not tod—","[panicked] Please, not tod—",To review,New death line,F5 Quicksilver,1.15,21_mei_arakawa.death.1
+Dr. Silas Wren,Hyperion → Aurora,Death,Spatial reference l—,[tense] Spatial reference l—,To review,New death line,M4 Boffin,1.15,22_dr_silas_wren.death.0
+Dr. Silas Wren,Hyperion → Aurora,Death,We're coming ap—,[tense] We're coming ap—,To review,New death line,M4 Boffin,1.15,22_dr_silas_wren.death.1
+Orin Black,Enforcer,Death,"Easy, girl. Eas—","[strained] Easy, girl. Eas—",To review,New death line,M1 Grafter,1,23_orin_black.death.0
+Orin Black,Enforcer,Death,Should've bolted that d—,[strained] Should've bolted that d—,To review,New death line,M1 Grafter,1,23_orin_black.death.1
+Dr. Ivo Reznik,Harbinger → Doom,Death,Keep recording. Keep rec—,[strained] Keep recording. Keep rec—,To review,New death line,M4 Boffin,0.90,24_dr_ivo_reznik.death.0
+Dr. Ivo Reznik,Harbinger → Doom,Death,Remember the na—,[strained] Remember the na—,To review,New death line,M4 Boffin,0.90,24_dr_ivo_reznik.death.1
+Zora Flint,Eradicator,Death,I haven't found th—,[defiant] I haven't found th—,To review,New death line,F4 Firebrand,1.05,25_zora_flint.death.0
+Zora Flint,Eradicator,Death,Not finished with y—,[defiant] Not finished with y—,To review,New death line,F4 Firebrand,1.05,25_zora_flint.death.1
+Balthazar Pike,Venture,Death,The seam's gone. The s—,[strained] The seam's gone. The s—,To review,New death line,M1 Grafter,1,26_balthazar_pike.death.0
+Balthazar Pike,Venture,Death,Bring them h—,[strained] Bring them h—,To review,New death line,M1 Grafter,1,26_balthazar_pike.death.1
+Commander Tamsin Dacre,Shrike → Fury,Death,"Quietus, going dar—","[tense] Quietus, going dar—",To review,New death line,F2 Command,1.05,27_commander_tamsin_dacre.death.0
+Commander Tamsin Dacre,Shrike → Fury,Death,"Break contact, br—","[tense] Break contact, br—",To review,New death line,F2 Command,1.05,27_commander_tamsin_dacre.death.1
+Sister Ysabet,Vanguard → Enforcer → Dominator,Death,I have not given leave t—,[fervently] I have not given leave t—,To review,New death line,F3 Carer,0.95,28_sister_ysabet.death.0
+Sister Ysabet,Vanguard → Enforcer → Dominator,Death,Stand between them and—,[fervently] Stand between them and—,To review,New death line,F3 Carer,0.95,28_sister_ysabet.death.1
+Octavian Rehn,Fury → Odyssey,Death,This is most undign—,[tense] This is most undign—,To review,New death line,M2 Patrician,0.95,29_octavian_rehn.death.0
+Octavian Rehn,Fury → Odyssey,Death,Account for my peo—,[tense] Account for my peo—,To review,New death line,M2 Patrician,0.95,29_octavian_rehn.death.1
+Ilya Chen,Scarab → Medusa → Fury,Death,Signal lo—,[tense] Signal lo—,To review,New death line,F5 Quicksilver,1.10,30_ilya_chen.death.0
+Ilya Chen,Scarab → Medusa → Fury,Death,Redact th—,[tense] Redact th—,To review,New death line,F5 Quicksilver,1.10,30_ilya_chen.death.1
+Dax Mercer,Brawler → Hammerhead → Eagle,Death,"Okay, that's a final not—","[tense] Okay, that's a final not—",To review,New death line,M5 Rogue,1,31_dax_mercer.death.0
+Dax Mercer,Brawler → Hammerhead → Eagle,Death,Big help would've been gr—,[tense] Big help would've been gr—,To review,New death line,M5 Rogue,1,31_dax_mercer.death.1
+Admiral Roland Harker,Mora → Legion,Death,Everyone comes ho—,[gravely] Everyone comes ho—,To review,New death line,L3 Library (Harker),0.85,32_admiral_roland_harker.death.0
+Admiral Roland Harker,Mora → Legion,Death,The line st—,[gravely] The line st—,To review,New death line,L3 Library (Harker),0.85,32_admiral_roland_harker.death.1
+Lieutenant Branka Drazic,Centurion → Enforcer → Dominator,Death,Requesting reli—,[defiant] Requesting reli—,To review,New death line,F2 Command,1.05,33_lieutenant_branka_drazic.death.0
+Lieutenant Branka Drazic,Centurion → Enforcer → Dominator,Death,Take my posit—,[defiant] Take my posit—,To review,New death line,F2 Command,1.05,33_lieutenant_branka_drazic.death.1
+Commander Gideon Shaw,Condor → Heron,Death,Wave them off! Wave—,[strained] Wave them off! Wave—,To review,New death line,M3 Steady Hand,0.95,34_commander_gideon_shaw.death.0
+Commander Gideon Shaw,Condor → Heron,Death,"Pilots, don't come b—","[strained] Pilots, don't come b—",To review,New death line,M3 Steady Hand,0.95,34_commander_gideon_shaw.death.1
+Captain Rhea Vance,Falcon → Conquest,Death,Out of chan—,[strained] Out of chan—,To review,New death line,F1 Old Guard,1,35_captain_rhea_vance.death.0
+Captain Rhea Vance,Falcon → Conquest,Death,I'll explain la—,[strained] I'll explain la—,To review,New death line,F1 Old Guard,1,35_captain_rhea_vance.death.1
+Tomas Greaves,Mule → Venture,Death,"If they ask, I was never h—","[tense] If they ask, I was never h—",To review,New death line,M1 Grafter,1,36_tomas_greaves.death.0
+Tomas Greaves,Mule → Venture,Death,Time to le—,[tense] Time to le—,To review,New death line,M1 Grafter,1,36_tomas_greaves.death.1
+Jett Halden,Kite → Falcon,Death,There was ro—,[urgently] There was ro—,To review,New death line,L2 Library (Jett),1.15,37_jett_halden.death.0
+Jett Halden,Kite → Falcon,Death,Watch th—,[urgently] Watch th—,To review,New death line,L2 Library (Jett),1.15,37_jett_halden.death.1
+Mavis Tolland,Buffalo → Colossus,Death,Check the stra—,[worried] Check the stra—,To review,New death line,F1 Old Guard,1.05,38_mavis_tolland.death.0
+Mavis Tolland,Buffalo → Colossus,Death,Use the reser—,[worried] Use the reser—,To review,New death line,F1 Old Guard,1.05,38_mavis_tolland.death.1
+Dr. Selene Arct,Aurora → Odyssey,Death,"Echo, are you still th—","[strained] Echo, are you still th—",To review,New death line,F3 Carer,0.90,39_dr_selene_arct.death.0
+Dr. Selene Arct,Aurora → Odyssey,Death,Don't let me disapp—,[strained] Don't let me disapp—,To review,New death line,F3 Carer,0.90,39_dr_selene_arct.death.1
+Unit ECHO-7,Manticore → Eagle,Death,"Connection lo— lo— lost. Selene, I—","[tense] Connection lo— lo— lost. Selene, I—",To review,New death line,L4 Library (ECHO-7),0.95,40_unit_echo_7.death.0
+Unit ECHO-7,Manticore → Eagle,Death,Do not close the conn—,[tense] Do not close the conn—,To review,New death line,L4 Library (ECHO-7),0.95,40_unit_echo_7.death.1
+Corvin Rook,Eagle → Conquest,Death,"Crows, scat—","[strained] Crows, scat—",To review,New death line,M3 Steady Hand,0.90,41_corvin_rook.death.0
+Corvin Rook,Eagle → Conquest,Death,Not a funer—,[strained] Not a funer—,To review,New death line,M3 Steady Hand,0.90,41_corvin_rook.death.1
+Vesper Kade,Wolf → Fury,Death,I saw an open—,[tense] I saw an open—,To review,New death line,F4 Firebrand,1,42_vesper_kade.death.0
+Vesper Kade,Wolf → Fury,Death,Carrion going d—,[tense] Carrion going d—,To review,New death line,F4 Firebrand,1,42_vesper_kade.death.1
+Silas Venn,Wolf → Falcon,Death,"Raven, channel clos—","[strained] Raven, channel clos—",To review,New death line,M3 Steady Hand,0.90,43_silas_venn.death.0
+Silas Venn,Wolf → Falcon,Death,"Raven down, Rav—","[strained] Raven down, Rav—",To review,New death line,M3 Steady Hand,0.90,43_silas_venn.death.1
+Mira Quill,Wolf → Fury,Death,Can someone come get m—,[nervously] Can someone come get m—,To review,New death line,F5 Quicksilver,1.05,44_mira_quill.death.0
+Mira Quill,Wolf → Fury,Death,"I went first, I—","[nervously] I went first, I—",To review,New death line,F5 Quicksilver,1.05,44_mira_quill.death.1
+Tamsin Grey,Wolf → Falcon,Death,Outer screen's br—,[strained] Outer screen's br—,To review,New death line,F2 Command,0.95,45_tamsin_grey.death.0
+Tamsin Grey,Wolf → Falcon,Death,"Magpie, losing the scr—","[strained] Magpie, losing the scr—",To review,New death line,F2 Command,0.95,45_tamsin_grey.death.1
+Elian Voss,Apogee,Death,Not lost again. Not ag—,[strained] Not lost again. Not ag—,To review,New death line,F1 Old Guard,0.90,46_elian_voss.death.0
+Elian Voss,Apogee,Death,Mind the dead st—,[strained] Mind the dead st—,To review,New death line,F1 Old Guard,0.90,46_elian_voss.death.1
+Valeria,Enforcer → Dominator → Retribution → Invictus,Death,"Not bested, just—","[defiant] Not bested, just—",To review,New death line,F4 Firebrand,1.05,47_valeria.death.0
+Valeria,Enforcer → Dominator → Retribution → Invictus,Death,"Serpent's Kiss, going d—","[defiant] Serpent's Kiss, going d—",To review,New death line,F4 Firebrand,1.05,47_valeria.death.1
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Death,This was not in the pl—,[nervously] This was not in the pl—,To review,New death line,M2 Patrician,0.95,48_aurelian.death.0
+Aurelian,Hammerhead → Eagle → Onslaught → Invictus,Death,A dignified withdr—,[nervously] A dignified withdr—,To review,New death line,M2 Patrician,0.95,48_aurelian.death.1
+The Ninth Throne,Invictus,Death,Court is adjour—,[defiant] Court is adjour—,To review,New death line,F4 Firebrand (Valeria),1.05,49_the_ninth_throne.death.0
+The Ninth Throne,Invictus,Death,"Together, to the en—","[defiant] Together, to the en—",To review,New death line,F4 Firebrand (Valeria),1.05,49_the_ninth_throne.death.1
+Jill,Retribution,Death,Tell Jack I counted m—,[defiant] Tell Jack I counted m—,To review,New death line,F4 Firebrand,1.05,50_jill.death.0
+Jill,Retribution,Death,Keep shoot—,[defiant] Keep shoot—,To review,New death line,F4 Firebrand,1.05,50_jill.death.1
+Jack,Onslaught,Death,Tell Jill she didn't co—,[strained] Tell Jill she didn't co—,To review,New death line,M1 Grafter,1,51_jack.death.0
+Jack,Onslaught,Death,"Brace it, bra—","[strained] Brace it, bra—",To review,New death line,M1 Grafter,1,51_jack.death.1
+Ilyra Sable,Onslaught (Severed),Death,There are still people in th—,[urgently] There are still people in th—,To review,New death line,F2 Command,1,52_ilyra_sable.death.0
+Ilyra Sable,Onslaught (Severed),Death,Do not v—,[urgently] Do not v—,To review,New death line,F2 Command,1,52_ilyra_sable.death.1
+Anouk Bisset,Centurion → Enforcer,Death,"Third Watch, relieved of—","[strained] Third Watch, relieved of—",To review,New death line,F1 Old Guard,0.90,53_anouk_bisset.death.0
+Anouk Bisset,Centurion → Enforcer,Death,Go. I'll ho—,[strained] Go. I'll ho—,To review,New death line,F1 Old Guard,0.90,53_anouk_bisset.death.1
+Oswald Nkrumah,Shade → Harbinger,Death,Listen for my bea—,[strained] Listen for my bea—,To review,New death line,M3 Steady Hand,0.90,54_oswald_nkrumah.death.0
+Oswald Nkrumah,Shade → Harbinger,Death,Can you still hear m—,[strained] Can you still hear m—,To review,New death line,M3 Steady Hand,0.90,54_oswald_nkrumah.death.1
+Leonie Sokolov,Kite → Shrike,Death,I knew three ways o—,[tense] I knew three ways o—,To review,New death line,F5 Quicksilver,1.10,55_leonie_sokolov.death.0
+Leonie Sokolov,Kite → Shrike,Death,Boxed i—,[tense] Boxed i—,To review,New death line,F5 Quicksilver,1.10,55_leonie_sokolov.death.1
+Bridget Penrose,Enforcer → Dominator → Onslaught,Death,I'm not leaving y—,[urgently] I'm not leaving y—,To review,New death line,F3 Carer,1,56_bridget_penrose.death.0
+Bridget Penrose,Enforcer → Dominator → Onslaught,Death,Stay with the slow—,[urgently] Stay with the slow—,To review,New death line,F3 Carer,1,56_bridget_penrose.death.1
+Felix Dumas,Wolf → Medusa,Death,Return to sen—,[worried] Return to sen—,To review,New death line,M5 Rogue,1.10,57_felix_dumas.death.0
+Felix Dumas,Wolf → Medusa,Death,Checking the exi—,[worried] Checking the exi—,To review,New death line,M5 Rogue,1.10,57_felix_dumas.death.1
+Dr Priya Deshmukh,Lasher → Sunder,Death,Transmit the res—,[tense] Transmit the res—,To review,New death line,F2 Command,1.05,58_dr_priya_deshmukh.death.0
+Dr Priya Deshmukh,Lasher → Sunder,Death,Data incomp—,[tense] Data incomp—,To review,New death line,F2 Command,1.05,58_dr_priya_deshmukh.death.1
+Oksana Belov,Condor → Heron,Death,"My ship, my ter—","[urgently] My ship, my ter—",To review,New death line,F1 Old Guard,1,59_oksana_belov.death.0
+Oksana Belov,Condor → Heron,Death,Get my crew cl—,[urgently] Get my crew cl—,To review,New death line,F1 Old Guard,1,59_oksana_belov.death.1
+Beatrice Havelock,Brawler → Hammerhead → Eradicator,Death,I did not yi—,[gravely] I did not yi—,To review,New death line,F2 Command,0.95,60_beatrice_havelock.death.0
+Beatrice Havelock,Brawler → Hammerhead → Eradicator,Death,A worthy oppon—,[gravely] A worthy oppon—,To review,New death line,F2 Command,0.95,60_beatrice_havelock.death.1
+Rafael Montoya,Wolf → Sunder → Champion,Death,We're going off the ai—,[dramatically] We're going off the ai—,To review,New death line,L5 Library (Montoya),1,61_rafael_montoya.death.0
+Rafael Montoya,Wolf → Sunder → Champion,Death,That's the sh—,[dramatically] That's the sh—,To review,New death line,L5 Library (Montoya),1,61_rafael_montoya.death.1
+Edith Farrow,Vigilance → Manticore,Death,I know that na—,[strained] I know that na—,To review,New death line,F1 Old Guard,0.90,62_edith_farrow.death.0
+Edith Farrow,Vigilance → Manticore,Death,Take the files and g—,[strained] Take the files and g—,To review,New death line,F1 Old Guard,0.90,62_edith_farrow.death.1
