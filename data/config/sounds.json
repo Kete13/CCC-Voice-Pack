@@ -7510,6 +7510,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_40_unit_echo_7_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_death_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_death_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_kill_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_kill_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_kill_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_kill_3": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_kill_4": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_low_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_low_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_low_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_overload_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_overload_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_overload_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_victory_0": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_victory_1": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_40_unit_echo_7_victory_2": [
+  {
+   "file": "sounds/ccc_voices/40_unit_echo_7/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_41_corvin_rook_allylost_0": [
   {
    "file": "sounds/ccc_voices/41_corvin_rook/allylost_0.ogg",
