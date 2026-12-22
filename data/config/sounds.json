@@ -4465,6 +4465,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_28_sister_ysabet_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_death_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_death_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_kill_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_kill_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_kill_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_kill_3": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_kill_4": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_low_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_low_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_low_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_overload_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_overload_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_overload_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_victory_0": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_victory_1": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_28_sister_ysabet_victory_2": [
+  {
+   "file": "sounds/ccc_voices/28_sister_ysabet/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_29_octavian_rehn_allylost_0": [
   {
    "file": "sounds/ccc_voices/29_octavian_rehn/allylost_0.ogg",
