@@ -608,6 +608,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_03_hana_imani_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_death_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_death_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_kill_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_kill_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_kill_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_kill_3": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_kill_4": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_low_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_low_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_low_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_overload_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_overload_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_overload_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_victory_0": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_victory_1": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_03_hana_imani_victory_2": [
+  {
+   "file": "sounds/ccc_voices/03_hana_imani/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_04_lin_qadir_allylost_0": [
   {
    "file": "sounds/ccc_voices/04_lin_qadir/allylost_0.ogg",
