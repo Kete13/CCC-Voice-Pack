@@ -4871,6 +4871,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_34_commander_gideon_shaw_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_death_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_death_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_kill_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_kill_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_kill_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_kill_3": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_kill_4": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_low_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_low_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_low_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_overload_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_overload_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_overload_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_victory_0": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_victory_1": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_34_commander_gideon_shaw_victory_2": [
+  {
+   "file": "sounds/ccc_voices/34_commander_gideon_shaw/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_35_captain_rhea_vance_allylost_0": [
   {
    "file": "sounds/ccc_voices/35_captain_rhea_vance/allylost_0.ogg",
