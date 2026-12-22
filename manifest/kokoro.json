@@ -9,7 +9,30 @@
     "human_synthetic": "flanger=delay=1.5:depth=1:regen=40:speed=0.12,aecho=0.8:0.5:6:0.25,highpass=f=100,lowpass=f=8000,loudnorm=I=-20:TP=-2:LRA=11",
     "robotic": "aeval='val(0)*(0.55+0.45*sin(2*PI*48*t))',aecho=0.8:0.85:3|6:0.5|0.3,flanger=delay=1:depth=2:regen=70:speed=0.3,acrusher=bits=8:mode=log:mix=0.35,highpass=f=150,lowpass=f=6500,loudnorm=I=-20:TP=-2:LRA=11",
     "animalistic": "asetrate=19680,aresample=24000,atempo=1.2195,tremolo=f=28:d=0.35,acrusher=bits=9:mode=log:mix=0.25,aecho=0.7:0.5:12:0.3,highpass=f=60,lowpass=f=6000,loudnorm=I=-20:TP=-2:LRA=11",
-    "other": "asplit=3[a][b][c];[a]asetrate=16800,aresample=24000,atempo=1.4286,volume=0.8[lo];[b]asetrate=27600,aresample=24000,atempo=0.8696,volume=0.35[hi];[lo][hi][c]amix=inputs=3:normalize=0,aecho=0.8:0.7:60|120:0.35|0.2,flanger=delay=3:depth=3:speed=0.1,highpass=f=80,lowpass=f=7000,loudnorm=I=-20:TP=-2:LRA=11"
+    "other": "asplit=3[a][b][c];[a]asetrate=16800,aresample=24000,atempo=1.4286,volume=0.8[lo];[b]asetrate=27600,aresample=24000,atempo=0.8696,volume=0.35[hi];[lo][hi][c]amix=inputs=3:normalize=0,aecho=0.8:0.7:60|120:0.35|0.2,flanger=delay=3:depth=3:speed=0.1,highpass=f=80,lowpass=f=7000,loudnorm=I=-20:TP=-2:LRA=11",
+    "other_dark": "asplit=2[a][b];[a]asetrate=12000,aresample=24000,atempo=2.0,volume=0.9[lo];[b]asetrate=21600,aresample=24000,atempo=1.1111[main];[lo][main]amix=inputs=2:normalize=0,aecho=0.8:0.75:70|150:0.4|0.25,highpass=f=50,lowpass=f=5500,loudnorm=I=-20:TP=-2:LRA=11",
+    "other_dread": "asplit=2[a][b];[a]asetrate=12000,aresample=24000,atempo=2.0,volume=1.0[lo];[b]asetrate=20400,aresample=24000,atempo=1.1765,tremolo=f=6:d=0.25[main];[lo][main]amix=inputs=2:normalize=0,asoftclip=type=tanh:param=1.5,aecho=0.8:0.8:45|100|180:0.35|0.25|0.15,highpass=f=45,lowpass=f=5000,loudnorm=I=-20:TP=-2:LRA=11",
+    "other_layered": "asplit=3[a][b][c];[a]asetrate=12000,aresample=24000,atempo=2.0,volume=0.9[lo];[b]asetrate=27600,aresample=24000,atempo=0.8696,volume=0.15[hi];[c]asetrate=21600,aresample=24000,atempo=1.1111[main];[lo][hi][main]amix=inputs=3:normalize=0,asoftclip=type=tanh:param=1.2,aecho=0.8:0.7:60|120:0.35|0.2,flanger=delay=3:depth=3:speed=0.1,highpass=f=50,lowpass=f=6000,loudnorm=I=-20:TP=-2:LRA=11"
   },
-  "_comment_looks": "Effect per AI look. human_synthetic is for the female and male looks: a light metallic shimmer and short echo, no pitch change. robotic: 48 Hz buzz, comb echo, bit crush. animalistic: pitch down about 18% at the same speed, a fast tremolo growl, mild crush. other: the voice layered with copies a fifth lower and higher, long echo and slow flange."
+  "_comment_looks": "Effect per AI look. human_synthetic is for the female and male looks: a light metallic shimmer and short echo, no pitch change. robotic: 48 Hz buzz, comb echo, bit crush. animalistic: pitch down about 18% at the same speed, a fast tremolo growl, mild crush. other: the voice layered with copies a fifth lower and higher, long echo and slow flange.",
+  "chosen": {
+    "_comment": "Voice picked for each AI look (2026-12-22). Female, male, robotic and animalistic approved, may still be tweaked; other still being chosen.",
+    "female": {
+      "voice": "bf_emma",
+      "effect": "human_synthetic"
+    },
+    "male": {
+      "voice": "bm_daniel",
+      "effect": "human_synthetic"
+    },
+    "robotic": {
+      "voice": "bm_lewis",
+      "effect": "robotic"
+    },
+    "animalistic": {
+      "voice": "bm_george",
+      "effect": "animalistic"
+    },
+    "other": null
+  }
 }

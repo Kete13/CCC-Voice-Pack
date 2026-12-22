@@ -1,82 +1,37 @@
 {
   "_comment": "Committing a change to this file starts a free Kokoro test run (no ElevenLabs credits). voices: each voice with every filter; takes: one voice per AI look with that look's effect.",
-  "request_id": "k004-look-candidates",
+  "request_id": "k005-other-darker",
   "text": "Contact. Pressing the attack. Find the weakest, and break it.",
   "takes": [
     {
-      "look": "female",
-      "voice": "bf_emma",
-      "effect": "human_synthetic"
-    },
-    {
-      "look": "female",
-      "voice": "af_nicole",
-      "effect": "human_synthetic"
-    },
-    {
-      "look": "female",
-      "voice": "af_sky",
-      "effect": "human_synthetic"
-    },
-    {
-      "look": "male",
-      "voice": "bm_daniel",
-      "effect": "human_synthetic"
-    },
-    {
-      "look": "male",
-      "voice": "bm_george",
-      "effect": "human_synthetic"
-    },
-    {
-      "look": "male",
+      "look": "other_dark",
       "voice": "am_onyx",
-      "effect": "human_synthetic"
+      "effect": "other_dark"
     },
     {
-      "look": "robotic",
-      "voice": "af_alloy",
-      "effect": "robotic"
+      "look": "other_dread",
+      "voice": "am_onyx",
+      "effect": "other_dread"
     },
     {
-      "look": "robotic",
-      "voice": "am_echo",
-      "effect": "robotic"
+      "look": "other_layered",
+      "voice": "am_onyx",
+      "effect": "other_layered"
     },
     {
-      "look": "robotic",
-      "voice": "bm_lewis",
-      "effect": "robotic"
-    },
-    {
-      "look": "animalistic",
-      "voice": "am_fenrir",
-      "effect": "animalistic"
-    },
-    {
-      "look": "animalistic",
-      "voice": "bm_george",
-      "effect": "animalistic"
-    },
-    {
-      "look": "animalistic",
-      "voice": "af_kore",
-      "effect": "animalistic"
-    },
-    {
-      "look": "other",
-      "voice": "af_aoede",
-      "effect": "other"
-    },
-    {
-      "look": "other",
-      "voice": "am_puck",
-      "effect": "other"
-    },
-    {
-      "look": "other",
+      "look": "other_dark",
       "voice": "bm_fable",
-      "effect": "other"
+      "effect": "other_dark"
+    },
+    {
+      "look": "other_dread",
+      "voice": "bm_fable",
+      "effect": "other_dread"
+    },
+    {
+      "look": "other_layered",
+      "voice": "bm_fable",
+      "effect": "other_layered"
     }
   ]
 }
