@@ -1,7 +1,9 @@
 """Free test run of Kokoro (open source, Apache 2.0) for the AI personality voices.
 
-Reads kokoro-request.json, has each voice say the text, and writes to kokoro/<request_id>/:
-  <voice>_clean.ogg, <voice>_<filter>.ogg and <voice>_<filter>_radio.ogg for every filter in manifest/kokoro.json.
+Reads kokoro-request.json and writes to kokoro/<request_id>/. Two forms:
+  "voices": [...]  each voice says the text: <voice>_clean.ogg, <voice>_<filter>.ogg, <voice>_<filter>_radio.ogg
+                   for every filter in manifest/kokoro.json "filters".
+  "takes": [{"look", "voice", "effect"}]  each take: <look>_<voice>.ogg with that "looks" effect, plus _radio.
 Runs in GitHub Actions (.github/workflows/kokoro.yml); needs kokoro, soundfile, espeak-ng and ffmpeg.
 """
 import json, os, subprocess, sys
@@ -29,7 +31,27 @@ def main():
     os.makedirs(out, exist_ok=True)
     log = [f"# Kokoro test {req['request_id']}", "", f"Text: {req['text']}", ""]
     pipelines = {}
-    for voice in req["voices"]:
+    looks = json.load(open(os.path.join(ROOT, "manifest/kokoro.json"))).get("looks", {})
+
+    def speak(voice):
+        lang = voice[0]  # a = American English, b = British English
+        pipe = pipelines.setdefault(lang, KPipeline(lang_code=lang))
+        audio = np.concatenate([np.asarray(a) for _, _, a in pipe(req["text"], voice=voice)])
+        wav = os.path.join(out, f"{voice}.wav")
+        if not os.path.exists(wav):
+            sf.write(wav, audio, 24000)
+        return wav, len(audio) / 24000
+
+    for take in req.get("takes", []):
+        wav, secs = speak(take["voice"])
+        dest = os.path.join(out, f"{take['look']}_{take['voice']}.ogg")
+        ogg(wav, dest, looks[take["effect"]])
+        apply_radio.process(dest, dest[:-4] + "_radio.ogg", radio)
+        log.append(f"- {take['look']}: {take['voice']} with {take['effect']}, {secs:.2f} s (+ radio)")
+    for f in os.listdir(out):
+        if f.endswith(".wav") and req.get("takes"):
+            os.remove(os.path.join(out, f))
+    for voice in req.get("voices", []):
         lang = voice[0]  # a = American English, b = British English
         pipe = pipelines.setdefault(lang, KPipeline(lang_code=lang))
         audio = np.concatenate([np.asarray(a) for _, _, a in pipe(req["text"], voice=voice)])
