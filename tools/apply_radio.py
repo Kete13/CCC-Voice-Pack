@@ -23,12 +23,12 @@ def process(src, dest, pp):
     """Death lines (death_<n>.ogg) also get the "death_tail": the last moment of speech is cut off and the
     signal dies in a burst of static, so the line ends mid-word however the voice delivered it."""
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    graph = (f"[0]{pp['voice_filter']}[v];{pp['noise']}[n];"
+    graph = (f"[0]aformat=sample_fmts=fltp,{pp['voice_filter']}[v];{pp['noise']}[n];"
              f"[v][n]amix=inputs=2:duration=first:normalize=0,{pp['loudness']}[out]")
     tail = pp.get("death_tail")
     if tail and os.path.basename(dest).startswith("death_"):
         end = max(0.3, duration(src) - tail["trim_end"])
-        graph = (f"[0]atrim=end={end:.3f},{pp['voice_filter']}[v];{pp['noise']}[n];"
+        graph = (f"[0]aformat=sample_fmts=fltp,atrim=end={end:.3f},{pp['voice_filter']}[v];{pp['noise']}[n];"
                  f"[v][n]amix=inputs=2:duration=first:normalize=0,{pp['loudness']}[speech];"
                  f"{tail['static']}[st];[speech][st]concat=n=2:v=0:a=1[out]")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-filter_complex", graph,
