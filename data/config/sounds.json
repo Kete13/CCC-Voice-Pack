@@ -3247,6 +3247,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_27_commander_tamsin_dacre_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_death_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_death_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_kill_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_kill_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_kill_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_kill_3": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_kill_4": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_low_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_low_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_low_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_overload_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_overload_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_overload_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_victory_0": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_victory_1": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_27_commander_tamsin_dacre_victory_2": [
+  {
+   "file": "sounds/ccc_voices/27_commander_tamsin_dacre/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_29_octavian_rehn_allylost_0": [
   {
    "file": "sounds/ccc_voices/29_octavian_rehn/allylost_0.ogg",
