@@ -3044,6 +3044,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_39_dr_selene_arct_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_death_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_death_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_kill_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_kill_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_kill_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_kill_3": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_kill_4": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_low_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_low_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_low_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_overload_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_overload_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_overload_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_victory_0": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_victory_1": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_39_dr_selene_arct_victory_2": [
+  {
+   "file": "sounds/ccc_voices/39_dr_selene_arct/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_44_mira_quill_allylost_0": [
   {
    "file": "sounds/ccc_voices/44_mira_quill/allylost_0.ogg",
