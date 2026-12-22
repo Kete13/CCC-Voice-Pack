@@ -202,6 +202,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_02_mateo_rook_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_death_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_death_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_kill_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_kill_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_kill_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_kill_3": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_kill_4": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_low_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_low_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_low_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_overload_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_overload_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_overload_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_victory_0": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_victory_1": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_02_mateo_rook_victory_2": [
+  {
+   "file": "sounds/ccc_voices/02_mateo_rook/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_04_lin_qadir_allylost_0": [
   {
    "file": "sounds/ccc_voices/04_lin_qadir/allylost_0.ogg",
