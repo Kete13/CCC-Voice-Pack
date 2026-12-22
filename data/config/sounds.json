@@ -3653,6 +3653,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_18_juno_rask_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_death_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_death_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_kill_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_kill_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_kill_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_kill_3": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_kill_4": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_low_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_low_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_low_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_overload_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_overload_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_overload_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_victory_0": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_victory_1": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_18_juno_rask_victory_2": [
+  {
+   "file": "sounds/ccc_voices/18_juno_rask/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_19_elias_finch_allylost_0": [
   {
    "file": "sounds/ccc_voices/19_elias_finch/allylost_0.ogg",
