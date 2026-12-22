@@ -3653,6 +3653,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_30_ilya_chen_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_death_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_death_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_kill_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_kill_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_kill_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_kill_3": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_kill_4": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_low_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_low_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_low_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_overload_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_overload_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_overload_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_victory_0": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_victory_1": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_30_ilya_chen_victory_2": [
+  {
+   "file": "sounds/ccc_voices/30_ilya_chen/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_33_lieutenant_branka_drazic_allylost_0": [
   {
    "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/allylost_0.ogg",
