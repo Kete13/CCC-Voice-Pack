@@ -3247,6 +3247,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_42_vesper_kade_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_death_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_death_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_kill_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_kill_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_kill_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_kill_3": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_kill_4": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_low_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_low_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_low_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_overload_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_overload_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_overload_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_victory_0": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_victory_1": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_42_vesper_kade_victory_2": [
+  {
+   "file": "sounds/ccc_voices/42_vesper_kade/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_44_mira_quill_allylost_0": [
   {
    "file": "sounds/ccc_voices/44_mira_quill/allylost_0.ogg",
