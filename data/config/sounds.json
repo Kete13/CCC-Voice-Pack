@@ -3653,6 +3653,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_33_lieutenant_branka_drazic_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_death_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_death_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_kill_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_kill_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_kill_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_kill_3": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_kill_4": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_low_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_low_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_low_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_overload_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_overload_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_overload_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_victory_0": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_victory_1": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_33_lieutenant_branka_drazic_victory_2": [
+  {
+   "file": "sounds/ccc_voices/33_lieutenant_branka_drazic/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_35_captain_rhea_vance_allylost_0": [
   {
    "file": "sounds/ccc_voices/35_captain_rhea_vance/allylost_0.ogg",
