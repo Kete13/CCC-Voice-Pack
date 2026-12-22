@@ -811,6 +811,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_05_lucien_valcourt_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_death_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_death_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_kill_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_kill_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_kill_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_kill_3": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_kill_4": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_low_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_low_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_low_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_overload_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_overload_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_overload_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_victory_0": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_victory_1": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_05_lucien_valcourt_victory_2": [
+  {
+   "file": "sounds/ccc_voices/05_lucien_valcourt/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_06_nyx_serrano_allylost_0": [
   {
    "file": "sounds/ccc_voices/06_nyx_serrano/allylost_0.ogg",
