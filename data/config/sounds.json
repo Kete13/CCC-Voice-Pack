@@ -8322,6 +8322,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_54_oswald_nkrumah_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_death_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_death_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_kill_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_kill_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_kill_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_kill_3": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_kill_4": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_low_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_low_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_low_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_overload_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_overload_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_overload_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_victory_0": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_victory_1": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_54_oswald_nkrumah_victory_2": [
+  {
+   "file": "sounds/ccc_voices/54_oswald_nkrumah/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_55_leonie_sokolov_allylost_0": [
   {
    "file": "sounds/ccc_voices/55_leonie_sokolov/allylost_0.ogg",
