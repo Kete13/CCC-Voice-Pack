@@ -16,7 +16,7 @@
   },
   "_comment_looks": "Effect per AI look. human_synthetic is for the female and male looks: a light metallic shimmer and short echo, no pitch change. robotic: 48 Hz buzz, comb echo, bit crush. animalistic: pitch down about 18% at the same speed, a fast tremolo growl, mild crush. other: the voice layered with copies a fifth lower and higher, long echo and slow flange.",
   "chosen": {
-    "_comment": "Voice picked for each AI look (2026-12-22). Female, male, robotic and animalistic approved, may still be tweaked; other still being chosen.",
+    "_comment": "Voice picked for each AI look (2026-12-22). All five approved; female, male, robotic and animalistic may still be tweaked.",
     "female": {
       "voice": "bf_emma",
       "effect": "human_synthetic"
@@ -33,6 +33,9 @@
       "voice": "bm_george",
       "effect": "animalistic"
     },
-    "other": null
+    "other": {
+      "voice": "bm_fable",
+      "effect": "other_layered"
+    }
   }
 }
