@@ -6901,6 +6901,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_37_jett_halden_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_death_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_death_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_kill_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_kill_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_kill_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_kill_3": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_kill_4": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_low_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_low_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_low_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_overload_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_overload_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_overload_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_victory_0": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_victory_1": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_37_jett_halden_victory_2": [
+  {
+   "file": "sounds/ccc_voices/37_jett_halden/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_39_dr_selene_arct_allylost_0": [
   {
    "file": "sounds/ccc_voices/39_dr_selene_arct/allylost_0.ogg",
