@@ -2232,6 +2232,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_25_zora_flint_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_death_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_death_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_kill_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_kill_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_kill_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_kill_3": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_kill_4": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_low_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_low_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_low_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_overload_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_overload_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_overload_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_victory_0": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_victory_1": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_25_zora_flint_victory_2": [
+  {
+   "file": "sounds/ccc_voices/25_zora_flint/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_35_captain_rhea_vance_allylost_0": [
   {
    "file": "sounds/ccc_voices/35_captain_rhea_vance/allylost_0.ogg",
