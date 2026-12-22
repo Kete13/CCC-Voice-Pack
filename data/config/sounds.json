@@ -3653,6 +3653,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_43_silas_venn_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_death_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_death_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_kill_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_kill_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_kill_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_kill_3": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_kill_4": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_low_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_low_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_low_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_overload_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_overload_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_overload_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_victory_0": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_victory_1": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_43_silas_venn_victory_2": [
+  {
+   "file": "sounds/ccc_voices/43_silas_venn/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_44_mira_quill_allylost_0": [
   {
    "file": "sounds/ccc_voices/44_mira_quill/allylost_0.ogg",
