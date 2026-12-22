@@ -3044,6 +3044,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_59_oksana_belov_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_death_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_death_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_kill_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_kill_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_kill_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_kill_3": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_kill_4": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_low_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_low_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_low_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_overload_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_overload_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_overload_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_victory_0": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_victory_1": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_59_oksana_belov_victory_2": [
+  {
+   "file": "sounds/ccc_voices/59_oksana_belov/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_60_beatrice_havelock_allylost_0": [
   {
    "file": "sounds/ccc_voices/60_beatrice_havelock/allylost_0.ogg",
