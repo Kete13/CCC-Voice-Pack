@@ -2435,6 +2435,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_62_edith_farrow_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_death_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_death_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_kill_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_kill_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_kill_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_kill_3": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_kill_4": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_low_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_low_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_low_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_overload_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_overload_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_overload_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_victory_0": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_victory_1": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_62_edith_farrow_victory_2": [
+  {
+   "file": "sounds/ccc_voices/62_edith_farrow/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_animalistic_aggressive_ally_lost_0": [
   {
    "file": "sounds/ccc_voices/ai/animalistic/aggressive/ally_lost_0.ogg",
