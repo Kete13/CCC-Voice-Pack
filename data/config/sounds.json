@@ -3247,6 +3247,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_26_balthazar_pike_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_death_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_death_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_kill_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_kill_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_kill_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_kill_3": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_kill_4": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_low_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_low_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_low_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_overload_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_overload_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_overload_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_victory_0": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_victory_1": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_26_balthazar_pike_victory_2": [
+  {
+   "file": "sounds/ccc_voices/26_balthazar_pike/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_27_commander_tamsin_dacre_allylost_0": [
   {
    "file": "sounds/ccc_voices/27_commander_tamsin_dacre/allylost_0.ogg",
