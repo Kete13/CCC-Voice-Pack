@@ -2841,6 +2841,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_49_the_ninth_throne_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_death_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_death_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_kill_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_kill_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_kill_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_kill_3": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_kill_4": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_low_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_low_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_low_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_overload_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_overload_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_overload_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_victory_0": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_victory_1": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_49_the_ninth_throne_victory_2": [
+  {
+   "file": "sounds/ccc_voices/49_the_ninth_throne/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_53_anouk_bisset_allylost_0": [
   {
    "file": "sounds/ccc_voices/53_anouk_bisset/allylost_0.ogg",
