@@ -1623,6 +1623,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_24_dr_ivo_reznik_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_death_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_death_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_kill_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_kill_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_kill_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_kill_3": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_kill_4": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_low_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_low_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_low_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_overload_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_overload_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_overload_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_victory_0": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_victory_1": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_24_dr_ivo_reznik_victory_2": [
+  {
+   "file": "sounds/ccc_voices/24_dr_ivo_reznik/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_35_captain_rhea_vance_allylost_0": [
   {
    "file": "sounds/ccc_voices/35_captain_rhea_vance/allylost_0.ogg",
