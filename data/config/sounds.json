@@ -2029,6 +2029,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_10_amara_sayegh_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_death_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_death_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_kill_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_kill_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_kill_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_kill_3": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_kill_4": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_low_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_low_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_low_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_overload_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_overload_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_overload_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_victory_0": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_victory_1": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_10_amara_sayegh_victory_2": [
+  {
+   "file": "sounds/ccc_voices/10_amara_sayegh/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_11_basilio_quill_allylost_0": [
   {
    "file": "sounds/ccc_voices/11_basilio_quill/allylost_0.ogg",
