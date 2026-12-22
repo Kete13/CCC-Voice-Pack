@@ -1014,6 +1014,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_09_sevrin_vale_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_death_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_death_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_kill_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_kill_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_kill_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_kill_3": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_kill_4": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_low_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_low_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_low_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_overload_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_overload_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_overload_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_victory_0": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_victory_1": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_09_sevrin_vale_victory_2": [
+  {
+   "file": "sounds/ccc_voices/09_sevrin_vale/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_14_seraphine_marr_allylost_0": [
   {
    "file": "sounds/ccc_voices/14_seraphine_marr/allylost_0.ogg",
