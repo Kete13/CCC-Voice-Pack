@@ -5480,6 +5480,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_31_dax_mercer_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_death_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_death_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_kill_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_kill_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_kill_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_kill_3": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_kill_4": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_low_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_low_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_low_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_overload_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_overload_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_overload_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_victory_0": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_victory_1": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_31_dax_mercer_victory_2": [
+  {
+   "file": "sounds/ccc_voices/31_dax_mercer/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_32_admiral_roland_harker_allylost_0": [
   {
    "file": "sounds/ccc_voices/32_admiral_roland_harker/allylost_0.ogg",
