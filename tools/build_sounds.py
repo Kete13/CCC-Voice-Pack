@@ -57,9 +57,32 @@ def main():
             lengths[f"ccc_voice_{captain}_{event}_{variant}"] = round(
                 ogg_seconds(os.path.join(folder, name)), 3)
 
+    # AI personality lines: sounds/ccc_voices/ai/<look>/<set>/<trigger>_<n>.ogg (tools/kokoro_ai.py).
+    ai_ids = set()
+    ai = json.load(open(os.path.join(ROOT, "manifest/ai_lines.json"), encoding="utf-8"))
+    for name, v in ai["voices"].items():
+        for trigger, texts in v["banks"].items():
+            ai_ids |= {f"{name}/{trigger}_{i}" for i in range(len(texts))}
+    for trait, v in ai["traits"].items():
+        for trigger, texts in v["quirks"].items():
+            ai_ids |= {f"quirk_{trait}/{trigger}_{i}" for i in range(len(texts))}
+    abase = os.path.join(base, "ai")
+    for look in sorted(os.listdir(abase)) if os.path.isdir(abase) else []:
+        for s in sorted(os.listdir(os.path.join(abase, look))):
+            folder = os.path.join(abase, look, s)
+            for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+                if not name.endswith(".ogg"):
+                    continue
+                if f"{s}/{name[:-4]}" not in ai_ids:
+                    problems.append(f"ai/{look}/{s}/{name} is not a line in manifest/ai_lines.json")
+                    continue
+                sid = f"ccc_voice_ai_{look}_{s}_{name[:-4]}"
+                sounds[sid] = [{"file": f"sounds/ccc_voices/ai/{look}/{s}/{name}", "pitch": 1.0, "volume": 1.0}]
+                lengths[sid] = round(ogg_seconds(os.path.join(folder, name)), 3)
+
     mbase = os.path.join(ROOT, "masters")
     for captain in sorted(os.listdir(mbase)) if os.path.isdir(mbase) else []:
-        if not os.path.isdir(os.path.join(mbase, captain)):
+        if captain == "ai" or not os.path.isdir(os.path.join(mbase, captain)):
             continue
         for name in os.listdir(os.path.join(mbase, captain)):
             if name.endswith(".ogg") and not os.path.exists(os.path.join(base, captain, name)):

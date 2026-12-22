@@ -25,6 +25,9 @@ def ogg(src, dest, af=None):
 
 def main():
     req = json.load(open(os.path.join(ROOT, "kokoro-request.json")))
+    if req.get("ai_lines"):
+        import kokoro_ai
+        return kokoro_ai.main()
     filters = json.load(open(os.path.join(ROOT, "manifest/kokoro.json")))["filters"]
     radio = json.load(open(os.path.join(ROOT, "manifest/settings.json")))["post_process"]
     out = os.path.join(ROOT, "kokoro", req["request_id"])

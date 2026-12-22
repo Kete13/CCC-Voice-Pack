@@ -1,4 +1,4 @@
-name: Kokoro test (free)
+name: Kokoro (free)
 
 # Runs when kokoro-request.json changes on main, or by hand from the Actions tab. Uses no ElevenLabs credits.
 on:
@@ -44,7 +44,7 @@ jobs:
           git config user.name "voice-pack-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add -f kokoro || true
+          git add -f kokoro masters sounds logs data 2>/dev/null || true
           git commit -m "Kokoro test: $id (${{ steps.gen.outcome }})" || echo "nothing to commit"
           git push -f origin "$branch"
 

@@ -1,37 +1,6 @@
 {
-  "_comment": "Committing a change to this file starts a free Kokoro test run (no ElevenLabs credits). voices: each voice with every filter; takes: one voice per AI look with that look's effect.",
-  "request_id": "k005-other-darker",
-  "text": "Contact. Pressing the attack. Find the weakest, and break it.",
-  "takes": [
-    {
-      "look": "other_dark",
-      "voice": "am_onyx",
-      "effect": "other_dark"
-    },
-    {
-      "look": "other_dread",
-      "voice": "am_onyx",
-      "effect": "other_dread"
-    },
-    {
-      "look": "other_layered",
-      "voice": "am_onyx",
-      "effect": "other_layered"
-    },
-    {
-      "look": "other_dark",
-      "voice": "bm_fable",
-      "effect": "other_dark"
-    },
-    {
-      "look": "other_dread",
-      "voice": "bm_fable",
-      "effect": "other_dread"
-    },
-    {
-      "look": "other_layered",
-      "voice": "bm_fable",
-      "effect": "other_layered"
-    }
-  ]
+  "_comment": "Committing a change to this file starts a free Kokoro run (no ElevenLabs credits). ai_lines: every AI personality line in every look's chosen voice (tools/kokoro_ai.py). voices or takes: test runs (tools/kokoro_test.py).",
+  "request_id": "k006-ai-lines",
+  "ai_lines": true,
+  "force": false
 }

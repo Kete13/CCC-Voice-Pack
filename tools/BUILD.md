@@ -48,3 +48,11 @@ This also writes `data/config/ccc_voice_lengths.json` (each clip's length in sec
 - Bump `version` in `mod_info.json` and `CCC-Voice-Pack.version`, and add a `CHANGELOG.md` entry.
 - Regenerate any audio made on the ElevenLabs free plan on a paid plan first: free-plan audio is non-commercial and needs attribution.
 - GitHub release with `CCC-Voice-Pack-<version>.zip` (the mod folder: `mod_info.json`, `CCC-Voice-Pack.version`, `data/`, `sounds/`; leave out `masters/`, `manifest/`, `tools/` and `logs/`). Version Checker can only read the `.version` file once the repo is public.
+
+## AI personality voices (Kokoro, free)
+
+AI core lines come from `manifest/ai_lines.json`, a copy of CCC's `data/config/kete_ai_voices.json` (copy it again when CCC's lines change). Each look has one Kokoro voice and effect, `chosen` in `manifest/kokoro.json`.
+
+1. Set `kokoro-request.json` to `{"request_id": "<new id>", "ai_lines": true}` (add `"force": true` to remake existing takes, `"looks": [...]` for some looks only) and push it to main. The Kokoro workflow makes `masters/ai/<look>/<set>/<trigger>_<n>.ogg` (clean) and `sounds/ccc_voices/ai/...` (look effect, then damaged radio) and pushes them to `audio/kokoro-<id>`.
+2. To change an effect only: edit `manifest/kokoro.json`, then run `python3 tools/kokoro_ai.py --process-only` locally (needs ffmpeg, not Kokoro).
+3. Run `python3 tools/build_sounds.py`: AI sounds are `ccc_voice_ai_<look>_<set>_<trigger>_<n>`.

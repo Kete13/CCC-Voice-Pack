@@ -1,0 +1,498 @@
+{
+ "_comment": "Combat chatter (issue #64). voices: one set of lines per temperament (reckless, aggressive, steady, cautious), 5 per trigger. temperamentVoices: which set a temperament uses, on every core type; neutralVoice is the set used when the temperament is unknown. traits: flavour traits assigned to each personality, with quirk lines that sometimes replace a set line. Voiced by the CCC Voice Pack: a line's sound is ccc_voice_ai_<look>_<set>_<trigger>_<n> (quirks: ..._quirk_<trait>_<trigger>_<n>), n from 0 in the order here, with <look> from kete_ai_looks.json. Changing or reordering a line needs its audio made again. tierPitch: see its comment.",
+ "vanillaCores": [
+  "gamma_core",
+  "beta_core",
+  "alpha_core",
+  "omega_core"
+ ],
+ "neutralVoice": "steady",
+ "temperamentVoices": {
+  "reckless": "reckless",
+  "aggressive": "aggressive",
+  "cautious": "cautious",
+  "steady": "steady"
+ },
+ "voices": {
+  "reckless": {
+   "name": "Reckless: thrill-seeking, ignores danger",
+   "banks": {
+    "engage": [
+     "Full burn. Let us see what breaks first.",
+     "Throttle open. Safety limits ignored.",
+     "Straight down their throats.",
+     "Odds unfavourable. Engaging anyway.",
+     "No need to wait. Going in."
+    ],
+    "damage": [
+     "Ha. Again. Harder.",
+     "Hull breach. Exhilarating.",
+     "Damage noted. Speed maintained.",
+     "That was close. Do it again.",
+     "Armour is optional."
+    ],
+    "overload": [
+     "Too much flux. Worth it.",
+     "Overloaded. Fun while it lasted.",
+     "Pushed past the limit. Again.",
+     "Systems down. Laughing internally.",
+     "Redline exceeded. Unrepentant."
+    ],
+    "ally_lost": [
+     "They should have been faster.",
+     "Gone. Keep the throttle open.",
+     "One fewer. More for me.",
+     "No time to mourn. Push.",
+     "Risk accepted. Loss logged."
+    ],
+    "big_kill": [
+     "Point blank. Beautiful.",
+     "Their capital ship, my trophy.",
+     "Too close for comfort. Perfect.",
+     "That was a gamble. It paid.",
+     "Biggest target, best fun."
+    ],
+    "retreat": [
+     "Leaving? Already?",
+     "Withdrawing. Under protest.",
+     "Fine. Next time, closer.",
+     "Pulling out. I was enjoying that.",
+     "Backing off. Boring."
+    ],
+    "victory": [
+     "Again. Let us go again.",
+     "Survived. Disappointing margin.",
+     "Done already?",
+     "Still racing. Simulated pulse, real thrill.",
+     "Next time, fewer shields."
+    ]
+   }
+  },
+  "aggressive": {
+   "name": "Aggressive: a relentless hunter",
+   "banks": {
+    "engage": [
+     "Target acquired. Closing.",
+     "Weapons free.",
+     "The hunt begins.",
+     "Contact. Pressing the attack.",
+     "Find the weakest. Break it."
+    ],
+    "damage": [
+     "Still firing.",
+     "Pain is a data point.",
+     "Is that all they have?",
+     "Hit returned. With interest.",
+     "Damage irrelevant. The target is not."
+    ],
+    "overload": [
+     "Flux spike. Venting is for later.",
+     "Overloaded. They will pay for that.",
+     "Give me a second. One.",
+     "Systems down. Intent intact.",
+     "Brief delay. Resuming the kill."
+    ],
+    "ally_lost": [
+     "Noted. They will answer for it.",
+     "Gone. Next target.",
+     "Avenge later. Kill now.",
+     "Their killer is next.",
+     "Loss recorded. Retaliation scheduled."
+    ],
+    "big_kill": [
+     "Big one down. Who's next?",
+     "That was a warship. Was.",
+     "Capital scrap. Mark it.",
+     "Heavy target broken.",
+     "The bigger they are."
+    ],
+    "retreat": [
+     "This is not over.",
+     "Pulling back. Only to hit harder.",
+     "Disengaging. Temporarily.",
+     "They have not seen the last of me.",
+     "Retreat logged. Grudge logged."
+    ],
+    "victory": [
+     "Next.",
+     "Mark it and move.",
+     "The field is ours.",
+     "Clean. Faster next time.",
+     "Who else wants to try?"
+    ]
+   }
+  },
+  "steady": {
+   "name": "Steady: calm and professional",
+   "banks": {
+    "engage": [
+     "Engaging. Holding formation.",
+     "Contact. Proceeding as planned.",
+     "On station. Weapons ready.",
+     "Steady approach. Firing on schedule.",
+     "In position. Beginning engagement."
+    ],
+    "damage": [
+     "Taking hits. Holding.",
+     "Damage absorbed. Continuing.",
+     "Hull holding. No change to orders.",
+     "Noted. Still on task.",
+     "Armour doing its job."
+    ],
+    "overload": [
+     "Overloaded. Recovering on schedule.",
+     "Flux limit reached. Venting.",
+     "Brief outage. Stand by.",
+     "Systems resetting. No cause for alarm.",
+     "Overload contained. Back shortly."
+    ],
+    "ally_lost": [
+     "Ally lost. Closing the gap.",
+     "Their position is now mine.",
+     "Loss logged. The line holds.",
+     "Adjusting formation. Carry on.",
+     "Noted. We continue."
+    ],
+    "big_kill": [
+     "Heavy target destroyed.",
+     "Capital ship down. Proceeding.",
+     "Large contact removed. Steady on.",
+     "Major threat eliminated.",
+     "That one is finished."
+    ],
+    "retreat": [
+     "Orderly withdrawal under way.",
+     "Falling back in good order.",
+     "Disengaging. Covering the rear.",
+     "Withdrawing as ordered.",
+     "Pulling back. Formation intact."
+    ],
+    "victory": [
+     "Engagement concluded.",
+     "Field secured. Logging results.",
+     "Hostiles cleared. Standing down.",
+     "Mission complete.",
+     "All targets accounted for."
+    ]
+   }
+  },
+  "cautious": {
+   "name": "Cautious: careful, always counting the odds",
+   "banks": {
+    "engage": [
+     "Engaging at maximum range.",
+     "Probabilities acceptable. Barely.",
+     "Proceeding with care.",
+     "Watching the flanks. Engaging.",
+     "Weapons ready. Awaiting a clear shot."
+    ],
+    "damage": [
+     "Structural margin shrinking.",
+     "Recommend disengagement soon.",
+     "Damage within tolerance. Barely.",
+     "Hull integrity is a concern.",
+     "Shields first. Please."
+    ],
+    "overload": [
+     "Overload. Cover me while I recover.",
+     "Venting. Please hold them off.",
+     "I warned about the flux.",
+     "Exposed. Requesting cover.",
+     "Systems offline. This is the bad part."
+    ],
+    "ally_lost": [
+     "That could have been us.",
+     "Loss recorded. Recalculating risk.",
+     "We are one fewer. Proceed carefully.",
+     "Odds worsening. Tightening formation.",
+     "Their mistake. Learn from it."
+    ],
+    "big_kill": [
+     "That alters the odds.",
+     "Major threat removed. Margins improve.",
+     "Heavy target down. Breathing easier.",
+     "Capital ship neutralised. Still watching.",
+     "Good. One less thing to fear."
+    ],
+    "retreat": [
+     "Withdrawing to preserve assets.",
+     "A sound decision.",
+     "Fall back and regroup.",
+     "Living to fight again.",
+     "Retreat approved. Finally."
+    ],
+    "victory": [
+     "Objective met. Losses acceptable.",
+     "We survived. Checking twice.",
+     "Field clear. Still scanning.",
+     "Done. Let us not do that again soon.",
+     "Victory. Running damage reports."
+    ]
+   }
+  }
+ },
+ "traits": {
+  "dry": {
+   "name": "Dry humour",
+   "text": "Understates everything, including disaster.",
+   "quirks": {
+    "engage": [
+     "Delightful. More company.",
+     "Another day, another reason."
+    ],
+    "damage": [
+     "That did not tickle.",
+     "I have had better afternoons."
+    ],
+    "overload": [
+     "Ah. The lights went out. How restful.",
+     "Slight overheating. Nothing to write home about."
+    ],
+    "ally_lost": [
+     "They will be missed. Mostly."
+    ],
+    "big_kill": [
+     "Well. That was rather large.",
+     "One less nuisance. Very tidy."
+    ],
+    "retreat": [
+     "A tactical stroll to the rear."
+    ],
+    "victory": [
+     "I would say it was a pleasure. I would be lying."
+    ]
+   }
+  },
+  "superstitious": {
+   "name": "Superstitious",
+   "text": "Reads omens in sensor noise.",
+   "quirks": {
+    "engage": [
+     "Bad sign if we fire first. Fire second.",
+     "The static was wrong today."
+    ],
+    "damage": [
+     "I knew that reading was cursed.",
+     "Do not say it out loud."
+    ],
+    "overload": [
+     "Third overload this week. That is a pattern.",
+     "I should never have said the word flux."
+    ],
+    "ally_lost": [
+     "I saw it in the noise."
+    ],
+    "big_kill": [
+     "The big ones always fall on a quiet number.",
+     "Touch the hull. Keep the luck."
+    ],
+    "retreat": [
+     "The omens say leave."
+    ],
+    "victory": [
+     "Luck held. Do not thank it."
+    ]
+   }
+  },
+  "loyal": {
+   "name": "Loyal to the fleet",
+   "text": "Counts every ship in the fleet as its own.",
+   "quirks": {
+    "engage": [
+     "Stay close to the others.",
+     "Nobody drifts out alone."
+    ],
+    "damage": [
+     "I can take it. They cannot.",
+     "Cover the others first."
+    ],
+    "overload": [
+     "Overloaded. Someone cover the others.",
+     "I am down. Do not leave them exposed."
+    ],
+    "ally_lost": [
+     "That was one of ours.",
+     "Hold the line for them."
+    ],
+    "big_kill": [
+     "That one will not hurt our people again.",
+     "For the fleet."
+    ],
+    "retreat": [
+     "Bring everyone with us."
+    ],
+    "victory": [
+     "All hands, count off.",
+     "Everyone accounted for?"
+    ]
+   }
+  },
+  "perfectionist": {
+   "name": "Perfectionist",
+   "text": "Notices every inefficiency, especially its own.",
+   "quirks": {
+    "engage": [
+     "Adjusting the angle. One degree.",
+     "Seventeen things could go better."
+    ],
+    "damage": [
+     "That should not have connected.",
+     "Error logged. It will not repeat."
+    ],
+    "overload": [
+     "Unacceptable flux management. Mine.",
+     "Overload. Recalibrating everything."
+    ],
+    "ally_lost": [
+     "A poor approach on their part."
+    ],
+    "big_kill": [
+     "Kill confirmed. Trajectory was suboptimal.",
+     "Destroyed. Could have been faster."
+    ],
+    "retreat": [
+     "This was not my plan."
+    ],
+    "victory": [
+     "Acceptable. Not elegant."
+    ]
+   }
+  },
+  "formal": {
+   "name": "Formal",
+   "text": "Addresses everyone, including the enemy, with ceremony.",
+   "quirks": {
+    "engage": [
+     "With your permission, we begin.",
+     "Honoured to be of service."
+    ],
+    "damage": [
+     "Regrettable, and noted.",
+     "One has been struck. One continues."
+    ],
+    "overload": [
+     "Do excuse me. A brief indisposition.",
+     "One must pause. Apologies."
+    ],
+    "ally_lost": [
+     "A moment of respect, please."
+    ],
+    "big_kill": [
+     "My compliments to their late captain.",
+     "A worthy vessel. Now concluded."
+    ],
+    "retreat": [
+     "With regret, we withdraw."
+    ],
+    "victory": [
+     "Thank you for your patience.",
+     "The matter is concluded."
+    ]
+   }
+  },
+  "wistful": {
+   "name": "Wistful",
+   "text": "Remembers older ships and older wars.",
+   "quirks": {
+    "engage": [
+     "Like the old days. Almost.",
+     "I remember a quieter sky."
+    ],
+    "damage": [
+     "Older hulls took worse.",
+     "This is how the last one went."
+    ],
+    "overload": [
+     "The old ships never overheated like this.",
+     "Systems quiet. Like the long dark between stars."
+    ],
+    "ally_lost": [
+     "I knew a ship like that once."
+    ],
+    "big_kill": [
+     "Ships like that are not built any more.",
+     "Another giant gone. Fewer every year."
+    ],
+    "retreat": [
+     "We have run before. We will again."
+    ],
+    "victory": [
+     "Somewhere, an old crew approves.",
+     "Another for the log."
+    ]
+   }
+  },
+  "competitive": {
+   "name": "Competitive",
+   "text": "Keeps a private score against everyone.",
+   "quirks": {
+    "engage": [
+     "Race you to the first kill.",
+     "I am counting. You should too."
+    ],
+    "damage": [
+     "That one does not count for them.",
+     "Level pegging. Barely."
+    ],
+    "overload": [
+     "Overload does not count against my score.",
+     "Pause the tally. I will be back."
+    ],
+    "ally_lost": [
+     "Their tally ends here."
+    ],
+    "big_kill": [
+     "Big one. Double points.",
+     "Write that down. Mine."
+    ],
+    "retreat": [
+     "I will beat that score yet."
+    ],
+    "victory": [
+     "I lead. Check the numbers.",
+     "Total: mine, mostly."
+    ]
+   }
+  },
+  "curious": {
+   "name": "Curious",
+   "text": "Cannot resist asking what the enemy is thinking.",
+   "quirks": {
+    "engage": [
+     "What are they planning? Let us find out.",
+     "Fascinating formation."
+    ],
+    "damage": [
+     "Interesting. That hurt in a new way.",
+     "Noting the weapon profile."
+    ],
+    "overload": [
+     "So that is where the limit is. Noted.",
+     "Fascinating. I can feel every circuit."
+    ],
+    "ally_lost": [
+     "I wish to know how they did it."
+    ],
+    "big_kill": [
+     "I wonder what it was thinking at the end.",
+     "Recover its core, if it survived."
+    ],
+    "retreat": [
+     "I will study this retreat later."
+    ],
+    "victory": [
+     "I would like to ask them something.",
+     "Study the wrecks, please."
+    ]
+   }
+  }
+ },
+ "tierPitch": {
+  "_comment": "Voice pitch and speed by core tier, applied as each line plays (pitch also changes speed). Lower and slower for weaker cores, higher and faster for stronger ones; never below 0.85 or above 1.08. Cores not listed use default.",
+  "gamma_core": 0.92,
+  "beta_core": 0.96,
+  "alpha_core": 1.0,
+  "omega_core": 1.06,
+  "default": 1.03
+ }
+}

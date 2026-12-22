@@ -2,6 +2,8 @@
 
 ## 0.1.0 (unreleased)
 
+- AI personality voices: 234 lines (four temperament sets and eight traits' quirks) in five looks (female, male, robotic, animalistic, other), made with Kokoro and the damaged-radio effect. Needs CCC with AI chatter voicing (CCC PR #258).
+
 - Death lines: two per captain (126 in the sheet, to review), said when a captain's ship is destroyed. Their audio is cut off and ends in a static burst (`death_tail`). Needs CCC with the death chatter event.
 
 - Repository set up: voice line script (`manifest/lines.csv`), voice IDs, generation settings and the GitHub Actions pipeline that generates lines with ElevenLabs.
