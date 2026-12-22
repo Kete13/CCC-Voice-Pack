@@ -458,33 +458,33 @@ Elias Corven,Executor,Ally lost,We shall carry their names.,[solemnly] We shall 
 Elias Corven,Executor,Victory,Any word from home?,[proudly] Any word from home?,To review,,M2 Patrician,0.95,16_elias_corven.victory.0
 Elias Corven,Executor,Victory,Send word to my family.,[proudly] Send word to my family.,To review,,M2 Patrician,0.95,16_elias_corven.victory.1
 Elias Corven,Executor,Victory,We live to search another day.,[proudly] We live to search another day.,To review,,M2 Patrician,0.95,16_elias_corven.victory.2
-Dr. Nadiya Sol,Legion,Deploy,"Carrion Saint. Recovery crews, stand by.","[warmly] Carrion Saint. Recovery crews, stand by.",To review,,F3 Carer,0.90,17_dr_nadiya_sol.deploy.0
-Dr. Nadiya Sol,Legion,Deploy,Make up the spare beds.,[warmly] Make up the spare beds.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.deploy.1
-Dr. Nadiya Sol,Legion,Deploy,Doctor Sol on duty.,[warmly] Doctor Sol on duty.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.deploy.2
-Dr. Nadiya Sol,Legion,Deploy,Keep the medical channel open.,[warmly] Keep the medical channel open.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.deploy.3
-Dr. Nadiya Sol,Legion,Kill,Mark the escape pods.,[softly] Mark the escape pods.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.kill.0
-Dr. Nadiya Sol,Legion,Kill,Check for pods.,[softly] Check for pods.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.kill.1
-Dr. Nadiya Sol,Legion,Kill,Watch for suits.,[softly] Watch for suits.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.kill.2
-Dr. Nadiya Sol,Legion,Kill,Wreck marked.,[softly] Wreck marked.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.kill.3
-Dr. Nadiya Sol,Legion,Kill,Any movement?,[softly] Any movement?,To review,,F3 Carer,0.90,17_dr_nadiya_sol.kill.4
-Dr. Nadiya Sol,Legion,Big kill,Plenty of salvage. Find the living first.,[relieved] Plenty of salvage. Find the living first.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.bigkill.0
-Dr. Nadiya Sol,Legion,Big kill,Search that one twice.,[relieved] Search that one twice.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.bigkill.1
-Dr. Nadiya Sol,Legion,Big kill,We'll need more beds.,[relieved] We'll need more beds.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.bigkill.2
-Dr. Nadiya Sol,Legion,Hurt,Patch team to the breach.,[concerned] Patch team to the breach.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.hurt.0
-Dr. Nadiya Sol,Legion,Hurt,Injuries? Report.,[concerned] Injuries? Report.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.hurt.1
-Dr. Nadiya Sol,Legion,Hurt,Keep the ward sealed.,[concerned] Keep the ward sealed.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.hurt.2
-Dr. Nadiya Sol,Legion,Low hull,We're losing pressure. Move the patients.,[urgently] We're losing pressure. Move the patients.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.low.0
-Dr. Nadiya Sol,Legion,Low hull,Move the patients. Now!,[urgently] Move the patients. Now!,To review,,F3 Carer,0.90,17_dr_nadiya_sol.low.1
-Dr. Nadiya Sol,Legion,Low hull,Who can take our critical cases?,[urgently] Who can take our critical cases?,To review,,F3 Carer,0.90,17_dr_nadiya_sol.low.2
-Dr. Nadiya Sol,Legion,Overload,We're on reserve power. Check life support.,[worried] We're on reserve power. Check life support.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.overload.0
-Dr. Nadiya Sol,Legion,Overload,Keep the monitors running.,[worried] Keep the monitors running.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.overload.1
-Dr. Nadiya Sol,Legion,Overload,Backup power to the ward.,[worried] Backup power to the ward.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.overload.2
-Dr. Nadiya Sol,Legion,Ally lost,There may be survivors. Look again.,[sadly] There may be survivors. Look again.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.allylost.0
-Dr. Nadiya Sol,Legion,Ally lost,Find the breathing ones.,[sadly] Find the breathing ones.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.allylost.1
-Dr. Nadiya Sol,Legion,Ally lost,Send a medic with them.,[sadly] Send a medic with them.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.allylost.2
-Dr. Nadiya Sol,Legion,Victory,Start with the quiet ones. Check every pod.,[warmly] Start with the quiet ones. Check every pod.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.victory.0
-Dr. Nadiya Sol,Legion,Victory,"Triage teams, you're up.","[warmly] Triage teams, you're up.",To review,,F3 Carer,0.90,17_dr_nadiya_sol.victory.1
-Dr. Nadiya Sol,Legion,Victory,Bring me the casualty list.,[warmly] Bring me the casualty list.,To review,,F3 Carer,0.90,17_dr_nadiya_sol.victory.2
+Dr. Nadiya Sol,Legion,Deploy,"Carrion Saint. Recovery crews, stand by.","[warmly] Carrion Saint. Recovery crews, stand by.",To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.deploy.0
+Dr. Nadiya Sol,Legion,Deploy,Make up the spare beds.,[warmly] Make up the spare beds.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.deploy.1
+Dr. Nadiya Sol,Legion,Deploy,Doctor Sol on duty.,[warmly] Doctor Sol on duty.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.deploy.2
+Dr. Nadiya Sol,Legion,Deploy,Keep the medical channel open.,[warmly] Keep the medical channel open.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.deploy.3
+Dr. Nadiya Sol,Legion,Kill,Mark the escape pods.,[softly] Mark the escape pods.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.kill.0
+Dr. Nadiya Sol,Legion,Kill,Check for pods.,[softly] Check for pods.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.kill.1
+Dr. Nadiya Sol,Legion,Kill,Watch for suits.,[softly] Watch for suits.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.kill.2
+Dr. Nadiya Sol,Legion,Kill,Wreck marked.,[softly] Wreck marked.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.kill.3
+Dr. Nadiya Sol,Legion,Kill,Any movement?,[softly] Any movement?,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.kill.4
+Dr. Nadiya Sol,Legion,Big kill,Plenty of salvage. Find the living first.,[relieved] Plenty of salvage. Find the living first.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.bigkill.0
+Dr. Nadiya Sol,Legion,Big kill,Search that one twice.,[relieved] Search that one twice.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.bigkill.1
+Dr. Nadiya Sol,Legion,Big kill,We'll need more beds.,[relieved] We'll need more beds.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.bigkill.2
+Dr. Nadiya Sol,Legion,Hurt,Patch team to the breach.,[concerned] Patch team to the breach.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.hurt.0
+Dr. Nadiya Sol,Legion,Hurt,Injuries? Report.,[concerned] Injuries? Report.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.hurt.1
+Dr. Nadiya Sol,Legion,Hurt,Keep the ward sealed.,[concerned] Keep the ward sealed.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.hurt.2
+Dr. Nadiya Sol,Legion,Low hull,We're losing pressure. Move the patients.,[urgently] We're losing pressure. Move the patients.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.low.0
+Dr. Nadiya Sol,Legion,Low hull,Move the patients. Now!,[urgently] Move the patients. Now!,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.low.1
+Dr. Nadiya Sol,Legion,Low hull,Who can take our critical cases?,[urgently] Who can take our critical cases?,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.low.2
+Dr. Nadiya Sol,Legion,Overload,We're on reserve power. Check life support.,[worried] We're on reserve power. Check life support.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.overload.0
+Dr. Nadiya Sol,Legion,Overload,Keep the monitors running.,[worried] Keep the monitors running.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.overload.1
+Dr. Nadiya Sol,Legion,Overload,Backup power to the ward.,[worried] Backup power to the ward.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.overload.2
+Dr. Nadiya Sol,Legion,Ally lost,There may be survivors. Look again.,[sadly] There may be survivors. Look again.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.allylost.0
+Dr. Nadiya Sol,Legion,Ally lost,Find the breathing ones.,[sadly] Find the breathing ones.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.allylost.1
+Dr. Nadiya Sol,Legion,Ally lost,Send a medic with them.,[sadly] Send a medic with them.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.allylost.2
+Dr. Nadiya Sol,Legion,Victory,Start with the quiet ones. Check every pod.,[warmly] Start with the quiet ones. Check every pod.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.victory.0
+Dr. Nadiya Sol,Legion,Victory,"Triage teams, you're up.","[warmly] Triage teams, you're up.",To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.victory.1
+Dr. Nadiya Sol,Legion,Victory,Bring me the casualty list.,[warmly] Bring me the casualty list.,To review,,L7 Library (Indian female),0.90,17_dr_nadiya_sol.victory.2
 Juno Rask,Afflictor → Harbinger → Doom,Deploy,Last Laugh. Right on time.,[playfully] Last Laugh. Right on time.,To review,,F4 Firebrand,1.05,18_juno_rask.deploy.0
 Juno Rask,Afflictor → Harbinger → Doom,Deploy,Last Laugh here.,[playfully] Last Laugh here.,To review,,F4 Firebrand,1.05,18_juno_rask.deploy.1
 Juno Rask,Afflictor → Harbinger → Doom,Deploy,Anybody taking bets?,[playfully] Anybody taking bets?,To review,,F4 Firebrand,1.05,18_juno_rask.deploy.2
@@ -782,33 +782,33 @@ Sister Ysabet,Vanguard → Enforcer → Dominator,Ally lost,Bring them into the 
 Sister Ysabet,Vanguard → Enforcer → Dominator,Victory,Mercy survives. That is enough.,[fervently] Mercy survives. That is enough.,To review,,F3 Carer,0.95,28_sister_ysabet.victory.0
 Sister Ysabet,Vanguard → Enforcer → Dominator,Victory,Tend to the living.,[fervently] Tend to the living.,To review,,F3 Carer,0.95,28_sister_ysabet.victory.1
 Sister Ysabet,Vanguard → Enforcer → Dominator,Victory,We are spared another day.,[fervently] We are spared another day.,To review,,F3 Carer,0.95,28_sister_ysabet.victory.2
-Octavian Rehn,Fury → Odyssey,Deploy,My people are ready. You may proceed.,[coldly] My people are ready. You may proceed.,To review,,M2 Patrician,0.95,29_octavian_rehn.deploy.0
-Octavian Rehn,Fury → Odyssey,Deploy,Rehn at your service.,[coldly] Rehn at your service.,To review,,M2 Patrician,0.95,29_octavian_rehn.deploy.1
-Octavian Rehn,Fury → Odyssey,Deploy,I believe we have an arrangement.,[coldly] I believe we have an arrangement.,To review,,M2 Patrician,0.95,29_octavian_rehn.deploy.2
-Octavian Rehn,Fury → Odyssey,Deploy,Shall we begin?,[coldly] Shall we begin?,To review,,M2 Patrician,0.95,29_octavian_rehn.deploy.3
-Octavian Rehn,Fury → Odyssey,Kill,That's taken care of.,[coldly] That's taken care of.,To review,,M2 Patrician,0.95,29_octavian_rehn.kill.0
-Octavian Rehn,Fury → Odyssey,Kill,Resolved.,[coldly] Resolved.,To review,,M2 Patrician,0.95,29_octavian_rehn.kill.1
-Octavian Rehn,Fury → Odyssey,Kill,Consider it done.,[coldly] Consider it done.,To review,,M2 Patrician,0.95,29_octavian_rehn.kill.2
-Octavian Rehn,Fury → Odyssey,Kill,A tidy result.,[coldly] A tidy result.,To review,,M2 Patrician,0.95,29_octavian_rehn.kill.3
-Octavian Rehn,Fury → Odyssey,Kill,As requested.,[coldly] As requested.,To review,,M2 Patrician,0.95,29_octavian_rehn.kill.4
-Octavian Rehn,Fury → Odyssey,Big kill,I expect they'll want an explanation.,[satisfied] I expect they'll want an explanation.,To review,,M2 Patrician,0.95,29_octavian_rehn.bigkill.0
-Octavian Rehn,Fury → Odyssey,Big kill,That changes the terms.,[satisfied] That changes the terms.,To review,,M2 Patrician,0.95,29_octavian_rehn.bigkill.1
-Octavian Rehn,Fury → Odyssey,Big kill,Quite a vacancy to fill.,[satisfied] Quite a vacancy to fill.,To review,,M2 Patrician,0.95,29_octavian_rehn.bigkill.2
-Octavian Rehn,Fury → Odyssey,Hurt,Damage noted. Keep the mark.,[coldly] Damage noted. Keep the mark.,To review,,M2 Patrician,0.95,29_octavian_rehn.hurt.0
-Octavian Rehn,Fury → Odyssey,Hurt,A minor complication.,[coldly] A minor complication.,To review,,M2 Patrician,0.95,29_octavian_rehn.hurt.1
-Octavian Rehn,Fury → Odyssey,Hurt,Damage noted.,[coldly] Damage noted.,To review,,M2 Patrician,0.95,29_octavian_rehn.hurt.2
-Octavian Rehn,Fury → Odyssey,Low hull,"I need a way out. Discreetly, if possible.","[tense] I need a way out. Discreetly, if possible.",To review,,M2 Patrician,0.95,29_octavian_rehn.low.0
-Octavian Rehn,Fury → Odyssey,Low hull,I must insist on assistance.,[tense] I must insist on assistance.,To review,,M2 Patrician,0.95,29_octavian_rehn.low.1
-Octavian Rehn,Fury → Odyssey,Low hull,Get us out. Immediately.,[tense] Get us out. Immediately.,To review,,M2 Patrician,0.95,29_octavian_rehn.low.2
-Octavian Rehn,Fury → Odyssey,Overload,"Overloaded. A little assistance, please.","[irritated] Overloaded. A little assistance, please.",To review,,M2 Patrician,0.95,29_octavian_rehn.overload.0
-Octavian Rehn,Fury → Odyssey,Overload,A brief interruption.,[irritated] A brief interruption.,To review,,M2 Patrician,0.95,29_octavian_rehn.overload.1
-Octavian Rehn,Fury → Odyssey,Overload,I find myself exposed.,[irritated] I find myself exposed.,To review,,M2 Patrician,0.95,29_octavian_rehn.overload.2
-Octavian Rehn,Fury → Odyssey,Ally lost,Who was aboard? I want names.,[flatly] Who was aboard? I want names.,To review,,M2 Patrician,0.95,29_octavian_rehn.allylost.0
-Octavian Rehn,Fury → Odyssey,Ally lost,Account for their people.,[flatly] Account for their people.,To review,,M2 Patrician,0.95,29_octavian_rehn.allylost.1
-Octavian Rehn,Fury → Odyssey,Ally lost,I'll notify the families myself.,[flatly] I'll notify the families myself.,To review,,M2 Patrician,0.95,29_octavian_rehn.allylost.2
-Octavian Rehn,Fury → Odyssey,Victory,The account remains open.,[coldly] The account remains open.,To review,,M2 Patrician,0.95,29_octavian_rehn.victory.0
-Octavian Rehn,Fury → Odyssey,Victory,Our business here is concluded.,[coldly] Our business here is concluded.,To review,,M2 Patrician,0.95,29_octavian_rehn.victory.1
-Octavian Rehn,Fury → Odyssey,Victory,"A pleasure, Commander.","[coldly] A pleasure, Commander.",To review,,M2 Patrician,0.95,29_octavian_rehn.victory.2
+Octavian Rehn,Fury → Odyssey,Deploy,My people are ready. You may proceed.,[coldly] My people are ready. You may proceed.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.deploy.0
+Octavian Rehn,Fury → Odyssey,Deploy,Rehn at your service.,[coldly] Rehn at your service.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.deploy.1
+Octavian Rehn,Fury → Odyssey,Deploy,I believe we have an arrangement.,[coldly] I believe we have an arrangement.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.deploy.2
+Octavian Rehn,Fury → Odyssey,Deploy,Shall we begin?,[coldly] Shall we begin?,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.deploy.3
+Octavian Rehn,Fury → Odyssey,Kill,That's taken care of.,[coldly] That's taken care of.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.kill.0
+Octavian Rehn,Fury → Odyssey,Kill,Resolved.,[coldly] Resolved.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.kill.1
+Octavian Rehn,Fury → Odyssey,Kill,Consider it done.,[coldly] Consider it done.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.kill.2
+Octavian Rehn,Fury → Odyssey,Kill,A tidy result.,[coldly] A tidy result.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.kill.3
+Octavian Rehn,Fury → Odyssey,Kill,As requested.,[coldly] As requested.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.kill.4
+Octavian Rehn,Fury → Odyssey,Big kill,I expect they'll want an explanation.,[satisfied] I expect they'll want an explanation.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.bigkill.0
+Octavian Rehn,Fury → Odyssey,Big kill,That changes the terms.,[satisfied] That changes the terms.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.bigkill.1
+Octavian Rehn,Fury → Odyssey,Big kill,Quite a vacancy to fill.,[satisfied] Quite a vacancy to fill.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.bigkill.2
+Octavian Rehn,Fury → Odyssey,Hurt,Damage noted. Keep the mark.,[coldly] Damage noted. Keep the mark.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.hurt.0
+Octavian Rehn,Fury → Odyssey,Hurt,A minor complication.,[coldly] A minor complication.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.hurt.1
+Octavian Rehn,Fury → Odyssey,Hurt,Damage noted.,[coldly] Damage noted.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.hurt.2
+Octavian Rehn,Fury → Odyssey,Low hull,"I need a way out. Discreetly, if possible.","[tense] I need a way out. Discreetly, if possible.",To review,,L6 Library (Indian male),0.95,29_octavian_rehn.low.0
+Octavian Rehn,Fury → Odyssey,Low hull,I must insist on assistance.,[tense] I must insist on assistance.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.low.1
+Octavian Rehn,Fury → Odyssey,Low hull,Get us out. Immediately.,[tense] Get us out. Immediately.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.low.2
+Octavian Rehn,Fury → Odyssey,Overload,"Overloaded. A little assistance, please.","[irritated] Overloaded. A little assistance, please.",To review,,L6 Library (Indian male),0.95,29_octavian_rehn.overload.0
+Octavian Rehn,Fury → Odyssey,Overload,A brief interruption.,[irritated] A brief interruption.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.overload.1
+Octavian Rehn,Fury → Odyssey,Overload,I find myself exposed.,[irritated] I find myself exposed.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.overload.2
+Octavian Rehn,Fury → Odyssey,Ally lost,Who was aboard? I want names.,[flatly] Who was aboard? I want names.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.allylost.0
+Octavian Rehn,Fury → Odyssey,Ally lost,Account for their people.,[flatly] Account for their people.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.allylost.1
+Octavian Rehn,Fury → Odyssey,Ally lost,I'll notify the families myself.,[flatly] I'll notify the families myself.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.allylost.2
+Octavian Rehn,Fury → Odyssey,Victory,The account remains open.,[coldly] The account remains open.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.victory.0
+Octavian Rehn,Fury → Odyssey,Victory,Our business here is concluded.,[coldly] Our business here is concluded.,To review,,L6 Library (Indian male),0.95,29_octavian_rehn.victory.1
+Octavian Rehn,Fury → Odyssey,Victory,"A pleasure, Commander.","[coldly] A pleasure, Commander.",To review,,L6 Library (Indian male),0.95,29_octavian_rehn.victory.2
 Ilya Chen,Scarab → Medusa → Fury,Deploy,Redacted. Signal acquired.,[evenly] Redacted. Signal acquired.,To review,,F5 Quicksilver,1.10,30_ilya_chen.deploy.0
 Ilya Chen,Scarab → Medusa → Fury,Deploy,I know that signature.,[evenly] I know that signature.,To review,,F5 Quicksilver,1.10,30_ilya_chen.deploy.1
 Ilya Chen,Scarab → Medusa → Fury,Deploy,Chen here. Keep this private.,[evenly] Chen here. Keep this private.,To review,,F5 Quicksilver,1.10,30_ilya_chen.deploy.2
@@ -944,33 +944,33 @@ Commander Gideon Shaw,Condor → Heron,Ally lost,Send a wing to look for pods.,[
 Commander Gideon Shaw,Condor → Heron,Victory,Bring the last wing in.,[relieved] Bring the last wing in.,To review,,M3 Steady Hand,0.95,34_commander_gideon_shaw.victory.0
 Commander Gideon Shaw,Condor → Heron,Victory,Count them in.,[relieved] Count them in.,To review,,M3 Steady Hand,0.95,34_commander_gideon_shaw.victory.1
 Commander Gideon Shaw,Condor → Heron,Victory,Deck's open. Come home.,[relieved] Deck's open. Come home.,To review,,M3 Steady Hand,0.95,34_commander_gideon_shaw.victory.2
-Captain Rhea Vance,Falcon → Conquest,Deploy,Ghostrunner. Find the gap.,[dryly] Ghostrunner. Find the gap.,To review,,F1 Old Guard,1,35_captain_rhea_vance.deploy.0
-Captain Rhea Vance,Falcon → Conquest,Deploy,Just an ordinary escort job.,[dryly] Just an ordinary escort job.,To review,,F1 Old Guard,1,35_captain_rhea_vance.deploy.1
-Captain Rhea Vance,Falcon → Conquest,Deploy,Ghostrunner with you.,[dryly] Ghostrunner with you.,To review,,F1 Old Guard,1,35_captain_rhea_vance.deploy.2
-Captain Rhea Vance,Falcon → Conquest,Deploy,Try to look respectable.,[dryly] Try to look respectable.,To review,,F1 Old Guard,1,35_captain_rhea_vance.deploy.3
-Captain Rhea Vance,Falcon → Conquest,Kill,There's a gap. Take it.,[dryly] There's a gap. Take it.,To review,,F1 Old Guard,1,35_captain_rhea_vance.kill.0
-Captain Rhea Vance,Falcon → Conquest,Kill,There's our gap.,[dryly] There's our gap.,To review,,F1 Old Guard,1,35_captain_rhea_vance.kill.1
-Captain Rhea Vance,Falcon → Conquest,Kill,Off our tail.,[dryly] Off our tail.,To review,,F1 Old Guard,1,35_captain_rhea_vance.kill.2
-Captain Rhea Vance,Falcon → Conquest,Kill,One less witness.,[dryly] One less witness.,To review,,F1 Old Guard,1,35_captain_rhea_vance.kill.3
-Captain Rhea Vance,Falcon → Conquest,Kill,That's cleared customs.,[dryly] That's cleared customs.,To review,,F1 Old Guard,1,35_captain_rhea_vance.kill.4
-Captain Rhea Vance,Falcon → Conquest,Big kill,That will complicate their report.,[amused] That will complicate their report.,To review,,F1 Old Guard,1,35_captain_rhea_vance.bigkill.0
-Captain Rhea Vance,Falcon → Conquest,Big kill,They'll be writing reports for weeks.,[amused] They'll be writing reports for weeks.,To review,,F1 Old Guard,1,35_captain_rhea_vance.bigkill.1
-Captain Rhea Vance,Falcon → Conquest,Big kill,"Well, that's the hard part.","[amused] Well, that's the hard part.",To review,,F1 Old Guard,1,35_captain_rhea_vance.bigkill.2
-Captain Rhea Vance,Falcon → Conquest,Hurt,They scratched the registry again.,[dryly] They scratched the registry again.,To review,,F1 Old Guard,1,35_captain_rhea_vance.hurt.0
-Captain Rhea Vance,Falcon → Conquest,Hurt,There goes the registration.,[dryly] There goes the registration.,To review,,F1 Old Guard,1,35_captain_rhea_vance.hurt.1
-Captain Rhea Vance,Falcon → Conquest,Hurt,Keep the engines running.,[dryly] Keep the engines running.,To review,,F1 Old Guard,1,35_captain_rhea_vance.hurt.2
-Captain Rhea Vance,Falcon → Conquest,Low hull,Get us clear. I'll explain later.,[strained] Get us clear. I'll explain later.,To review,,F1 Old Guard,1,35_captain_rhea_vance.low.0
-Captain Rhea Vance,Falcon → Conquest,Low hull,We're out of chances. Move!,[strained] We're out of chances. Move!,To review,,F1 Old Guard,1,35_captain_rhea_vance.low.1
-Captain Rhea Vance,Falcon → Conquest,Low hull,Forget the cargo. Go!,[strained] Forget the cargo. Go!,To review,,F1 Old Guard,1,35_captain_rhea_vance.low.2
-Captain Rhea Vance,Falcon → Conquest,Overload,Overloaded. Someone take the lead.,[irritated] Overloaded. Someone take the lead.,To review,,F1 Old Guard,1,35_captain_rhea_vance.overload.0
-Captain Rhea Vance,Falcon → Conquest,Overload,Lost power. Keep going.,[irritated] Lost power. Keep going.,To review,,F1 Old Guard,1,35_captain_rhea_vance.overload.1
-Captain Rhea Vance,Falcon → Conquest,Overload,Need you in front for a bit.,[irritated] Need you in front for a bit.,To review,,F1 Old Guard,1,35_captain_rhea_vance.overload.2
-Captain Rhea Vance,Falcon → Conquest,Ally lost,Find their pods. Cargo can wait.,[quietly] Find their pods. Cargo can wait.,To review,,F1 Old Guard,1,35_captain_rhea_vance.allylost.0
-Captain Rhea Vance,Falcon → Conquest,Ally lost,We've got room. Bring them over.,[quietly] We've got room. Bring them over.,To review,,F1 Old Guard,1,35_captain_rhea_vance.allylost.1
-Captain Rhea Vance,Falcon → Conquest,Ally lost,We'll come back for the freight.,[quietly] We'll come back for the freight.,To review,,F1 Old Guard,1,35_captain_rhea_vance.allylost.2
-Captain Rhea Vance,Falcon → Conquest,Victory,Nothing to declare.,[dryly] Nothing to declare.,To review,,F1 Old Guard,1,35_captain_rhea_vance.victory.0
-Captain Rhea Vance,Falcon → Conquest,Victory,Smooth as you please.,[dryly] Smooth as you please.,To review,,F1 Old Guard,1,35_captain_rhea_vance.victory.1
-Captain Rhea Vance,Falcon → Conquest,Victory,Just another routine crossing.,[dryly] Just another routine crossing.,To review,,F1 Old Guard,1,35_captain_rhea_vance.victory.2
+Captain Rhea Vance,Falcon → Conquest,Deploy,Ghostrunner. Find the gap.,[dryly] Ghostrunner. Find the gap.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.deploy.0
+Captain Rhea Vance,Falcon → Conquest,Deploy,Just an ordinary escort job.,[dryly] Just an ordinary escort job.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.deploy.1
+Captain Rhea Vance,Falcon → Conquest,Deploy,Ghostrunner with you.,[dryly] Ghostrunner with you.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.deploy.2
+Captain Rhea Vance,Falcon → Conquest,Deploy,Try to look respectable.,[dryly] Try to look respectable.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.deploy.3
+Captain Rhea Vance,Falcon → Conquest,Kill,There's a gap. Take it.,[dryly] There's a gap. Take it.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.kill.0
+Captain Rhea Vance,Falcon → Conquest,Kill,There's our gap.,[dryly] There's our gap.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.kill.1
+Captain Rhea Vance,Falcon → Conquest,Kill,Off our tail.,[dryly] Off our tail.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.kill.2
+Captain Rhea Vance,Falcon → Conquest,Kill,One less witness.,[dryly] One less witness.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.kill.3
+Captain Rhea Vance,Falcon → Conquest,Kill,That's cleared customs.,[dryly] That's cleared customs.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.kill.4
+Captain Rhea Vance,Falcon → Conquest,Big kill,That will complicate their report.,[amused] That will complicate their report.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.bigkill.0
+Captain Rhea Vance,Falcon → Conquest,Big kill,They'll be writing reports for weeks.,[amused] They'll be writing reports for weeks.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.bigkill.1
+Captain Rhea Vance,Falcon → Conquest,Big kill,"Well, that's the hard part.","[amused] Well, that's the hard part.",To review,,L7 Library (Indian female),1,35_captain_rhea_vance.bigkill.2
+Captain Rhea Vance,Falcon → Conquest,Hurt,They scratched the registry again.,[dryly] They scratched the registry again.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.hurt.0
+Captain Rhea Vance,Falcon → Conquest,Hurt,There goes the registration.,[dryly] There goes the registration.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.hurt.1
+Captain Rhea Vance,Falcon → Conquest,Hurt,Keep the engines running.,[dryly] Keep the engines running.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.hurt.2
+Captain Rhea Vance,Falcon → Conquest,Low hull,Get us clear. I'll explain later.,[strained] Get us clear. I'll explain later.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.low.0
+Captain Rhea Vance,Falcon → Conquest,Low hull,We're out of chances. Move!,[strained] We're out of chances. Move!,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.low.1
+Captain Rhea Vance,Falcon → Conquest,Low hull,Forget the cargo. Go!,[strained] Forget the cargo. Go!,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.low.2
+Captain Rhea Vance,Falcon → Conquest,Overload,Overloaded. Someone take the lead.,[irritated] Overloaded. Someone take the lead.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.overload.0
+Captain Rhea Vance,Falcon → Conquest,Overload,Lost power. Keep going.,[irritated] Lost power. Keep going.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.overload.1
+Captain Rhea Vance,Falcon → Conquest,Overload,Need you in front for a bit.,[irritated] Need you in front for a bit.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.overload.2
+Captain Rhea Vance,Falcon → Conquest,Ally lost,Find their pods. Cargo can wait.,[quietly] Find their pods. Cargo can wait.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.allylost.0
+Captain Rhea Vance,Falcon → Conquest,Ally lost,We've got room. Bring them over.,[quietly] We've got room. Bring them over.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.allylost.1
+Captain Rhea Vance,Falcon → Conquest,Ally lost,We'll come back for the freight.,[quietly] We'll come back for the freight.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.allylost.2
+Captain Rhea Vance,Falcon → Conquest,Victory,Nothing to declare.,[dryly] Nothing to declare.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.victory.0
+Captain Rhea Vance,Falcon → Conquest,Victory,Smooth as you please.,[dryly] Smooth as you please.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.victory.1
+Captain Rhea Vance,Falcon → Conquest,Victory,Just another routine crossing.,[dryly] Just another routine crossing.,To review,,L7 Library (Indian female),1,35_captain_rhea_vance.victory.2
 Tomas Greaves,Mule → Venture,Deploy,"If they ask, you're with me.","[evenly] If they ask, you're with me.",To review,,M1 Grafter,1,36_tomas_greaves.deploy.0
 Tomas Greaves,Mule → Venture,Deploy,Greaves here.,[evenly] Greaves here.,To review,,M1 Grafter,1,36_tomas_greaves.deploy.1
 Tomas Greaves,Mule → Venture,Deploy,Papers are fine.,[evenly] Papers are fine.,To review,,M1 Grafter,1,36_tomas_greaves.deploy.2
@@ -1052,33 +1052,33 @@ Mavis Tolland,Buffalo → Colossus,Ally lost,Count the pods twice.,[sadly] Count
 Mavis Tolland,Buffalo → Colossus,Victory,Count everyone twice before we leave.,[relieved] Count everyone twice before we leave.,To review,,F1 Old Guard,1.05,38_mavis_tolland.victory.0
 Mavis Tolland,Buffalo → Colossus,Victory,Check the stores again.,[relieved] Check the stores again.,To review,,F1 Old Guard,1.05,38_mavis_tolland.victory.1
 Mavis Tolland,Buffalo → Colossus,Victory,Everybody sign back in.,[relieved] Everybody sign back in.,To review,,F1 Old Guard,1.05,38_mavis_tolland.victory.2
-Dr. Selene Arct,Aurora → Odyssey,Deploy,First Voice. Are you there?,[thoughtfully] First Voice. Are you there?,To review,,F3 Carer,0.90,39_dr_selene_arct.deploy.0
-Dr. Selene Arct,Aurora → Odyssey,Deploy,Can you hear both of us?,[thoughtfully] Can you hear both of us?,To review,,F3 Carer,0.90,39_dr_selene_arct.deploy.1
-Dr. Selene Arct,Aurora → Odyssey,Deploy,First Voice online.,[thoughtfully] First Voice online.,To review,,F3 Carer,0.90,39_dr_selene_arct.deploy.2
-Dr. Selene Arct,Aurora → Odyssey,Deploy,Let me have this thought.,[thoughtfully] Let me have this thought.,To review,,F3 Carer,0.90,39_dr_selene_arct.deploy.3
-Dr. Selene Arct,Aurora → Odyssey,Kill,One signal ended.,[softly] One signal ended.,To review,,F3 Carer,0.90,39_dr_selene_arct.kill.0
-Dr. Selene Arct,Aurora → Odyssey,Kill,One less voice.,[softly] One less voice.,To review,,F3 Carer,0.90,39_dr_selene_arct.kill.1
-Dr. Selene Arct,Aurora → Odyssey,Kill,I felt it end.,[softly] I felt it end.,To review,,F3 Carer,0.90,39_dr_selene_arct.kill.2
-Dr. Selene Arct,Aurora → Odyssey,Kill,That was ours.,[softly] That was ours.,To review,,F3 Carer,0.90,39_dr_selene_arct.kill.3
-Dr. Selene Arct,Aurora → Odyssey,Kill,Signal gone.,[softly] Signal gone.,To review,,F3 Carer,0.90,39_dr_selene_arct.kill.4
-Dr. Selene Arct,Aurora → Odyssey,Big kill,The chorus is quieter.,[thoughtfully] The chorus is quieter.,To review,,F3 Carer,0.90,39_dr_selene_arct.bigkill.0
-Dr. Selene Arct,Aurora → Odyssey,Big kill,Did you feel that too?,[thoughtfully] Did you feel that too?,To review,,F3 Carer,0.90,39_dr_selene_arct.bigkill.1
-Dr. Selene Arct,Aurora → Odyssey,Big kill,So many voices at once.,[thoughtfully] So many voices at once.,To review,,F3 Carer,0.90,39_dr_selene_arct.bigkill.2
-Dr. Selene Arct,Aurora → Odyssey,Hurt,I felt that twice.,[calmly] I felt that twice.,To review,,F3 Carer,0.90,39_dr_selene_arct.hurt.0
-Dr. Selene Arct,Aurora → Odyssey,Hurt,Was that you or me?,[calmly] Was that you or me?,To review,,F3 Carer,0.90,39_dr_selene_arct.hurt.1
-Dr. Selene Arct,Aurora → Odyssey,Hurt,That hurt us both.,[calmly] That hurt us both.,To review,,F3 Carer,0.90,39_dr_selene_arct.hurt.2
-Dr. Selene Arct,Aurora → Odyssey,Low hull,Stay with me. Stay separate.,[strained] Stay with me. Stay separate.,To review,,F3 Carer,0.90,39_dr_selene_arct.low.0
-Dr. Selene Arct,Aurora → Odyssey,Low hull,Don't let me disappear.,[strained] Don't let me disappear.,To review,,F3 Carer,0.90,39_dr_selene_arct.low.1
-Dr. Selene Arct,Aurora → Odyssey,Low hull,Tell me which one I am.,[strained] Tell me which one I am.,To review,,F3 Carer,0.90,39_dr_selene_arct.low.2
-Dr. Selene Arct,Aurora → Odyssey,Overload,The link is saturated.,[calmly] The link is saturated.,To review,,F3 Carer,0.90,39_dr_selene_arct.overload.0
-Dr. Selene Arct,Aurora → Odyssey,Overload,Too much at once.,[calmly] Too much at once.,To review,,F3 Carer,0.90,39_dr_selene_arct.overload.1
-Dr. Selene Arct,Aurora → Odyssey,Overload,I can't separate the inputs.,[calmly] I can't separate the inputs.,To review,,F3 Carer,0.90,39_dr_selene_arct.overload.2
-Dr. Selene Arct,Aurora → Odyssey,Ally lost,Another mind has gone silent.,[sadly] Another mind has gone silent.,To review,,F3 Carer,0.90,39_dr_selene_arct.allylost.0
-Dr. Selene Arct,Aurora → Odyssey,Ally lost,I felt them go.,[sadly] I felt them go.,To review,,F3 Carer,0.90,39_dr_selene_arct.allylost.1
-Dr. Selene Arct,Aurora → Odyssey,Ally lost,Can you still hear them?,[sadly] Can you still hear them?,To review,,F3 Carer,0.90,39_dr_selene_arct.allylost.2
-Dr. Selene Arct,Aurora → Odyssey,Victory,Are we still two?,[thoughtfully] Are we still two?,To review,,F3 Carer,0.90,39_dr_selene_arct.victory.0
-Dr. Selene Arct,Aurora → Odyssey,Victory,I can hear myself again.,[thoughtfully] I can hear myself again.,To review,,F3 Carer,0.90,39_dr_selene_arct.victory.1
-Dr. Selene Arct,Aurora → Odyssey,Victory,We're both here.,[thoughtfully] We're both here.,To review,,F3 Carer,0.90,39_dr_selene_arct.victory.2
+Dr. Selene Arct,Aurora → Odyssey,Deploy,First Voice. Are you there?,[thoughtfully] First Voice. Are you there?,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.deploy.0
+Dr. Selene Arct,Aurora → Odyssey,Deploy,Can you hear both of us?,[thoughtfully] Can you hear both of us?,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.deploy.1
+Dr. Selene Arct,Aurora → Odyssey,Deploy,First Voice online.,[thoughtfully] First Voice online.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.deploy.2
+Dr. Selene Arct,Aurora → Odyssey,Deploy,Let me have this thought.,[thoughtfully] Let me have this thought.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.deploy.3
+Dr. Selene Arct,Aurora → Odyssey,Kill,One signal ended.,[softly] One signal ended.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.kill.0
+Dr. Selene Arct,Aurora → Odyssey,Kill,One less voice.,[softly] One less voice.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.kill.1
+Dr. Selene Arct,Aurora → Odyssey,Kill,I felt it end.,[softly] I felt it end.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.kill.2
+Dr. Selene Arct,Aurora → Odyssey,Kill,That was ours.,[softly] That was ours.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.kill.3
+Dr. Selene Arct,Aurora → Odyssey,Kill,Signal gone.,[softly] Signal gone.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.kill.4
+Dr. Selene Arct,Aurora → Odyssey,Big kill,The chorus is quieter.,[thoughtfully] The chorus is quieter.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.bigkill.0
+Dr. Selene Arct,Aurora → Odyssey,Big kill,Did you feel that too?,[thoughtfully] Did you feel that too?,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.bigkill.1
+Dr. Selene Arct,Aurora → Odyssey,Big kill,So many voices at once.,[thoughtfully] So many voices at once.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.bigkill.2
+Dr. Selene Arct,Aurora → Odyssey,Hurt,I felt that twice.,[calmly] I felt that twice.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.hurt.0
+Dr. Selene Arct,Aurora → Odyssey,Hurt,Was that you or me?,[calmly] Was that you or me?,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.hurt.1
+Dr. Selene Arct,Aurora → Odyssey,Hurt,That hurt us both.,[calmly] That hurt us both.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.hurt.2
+Dr. Selene Arct,Aurora → Odyssey,Low hull,Stay with me. Stay separate.,[strained] Stay with me. Stay separate.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.low.0
+Dr. Selene Arct,Aurora → Odyssey,Low hull,Don't let me disappear.,[strained] Don't let me disappear.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.low.1
+Dr. Selene Arct,Aurora → Odyssey,Low hull,Tell me which one I am.,[strained] Tell me which one I am.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.low.2
+Dr. Selene Arct,Aurora → Odyssey,Overload,The link is saturated.,[calmly] The link is saturated.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.overload.0
+Dr. Selene Arct,Aurora → Odyssey,Overload,Too much at once.,[calmly] Too much at once.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.overload.1
+Dr. Selene Arct,Aurora → Odyssey,Overload,I can't separate the inputs.,[calmly] I can't separate the inputs.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.overload.2
+Dr. Selene Arct,Aurora → Odyssey,Ally lost,Another mind has gone silent.,[sadly] Another mind has gone silent.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.allylost.0
+Dr. Selene Arct,Aurora → Odyssey,Ally lost,I felt them go.,[sadly] I felt them go.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.allylost.1
+Dr. Selene Arct,Aurora → Odyssey,Ally lost,Can you still hear them?,[sadly] Can you still hear them?,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.allylost.2
+Dr. Selene Arct,Aurora → Odyssey,Victory,Are we still two?,[thoughtfully] Are we still two?,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.victory.0
+Dr. Selene Arct,Aurora → Odyssey,Victory,I can hear myself again.,[thoughtfully] I can hear myself again.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.victory.1
+Dr. Selene Arct,Aurora → Odyssey,Victory,We're both here.,[thoughtfully] We're both here.,To review,,L7 Library (Indian female),0.90,39_dr_selene_arct.victory.2
 Unit ECHO-7,Manticore → Eagle,Deploy,Second Voice. I was already listening.,[evenly] Second Voice. I was already listening.,To review,,L4 Library (ECHO-7),0.95,40_unit_echo_7.deploy.0
 Unit ECHO-7,Manticore → Eagle,Deploy,Second Voice present.,[evenly] Second Voice present.,To review,,L4 Library (ECHO-7),0.95,40_unit_echo_7.deploy.1
 Unit ECHO-7,Manticore → Eagle,Deploy,We hear you thinking.,[evenly] We hear you thinking.,To review,,L4 Library (ECHO-7),0.95,40_unit_echo_7.deploy.2
@@ -1565,33 +1565,33 @@ Felix Dumas,Wolf → Medusa,Ally lost,Who can take their people?,[sadly] Who can
 Felix Dumas,Wolf → Medusa,Victory,Can I go now?,[relieved] Can I go now?,To review,,M5 Rogue,1.10,57_felix_dumas.victory.0
 Felix Dumas,Wolf → Medusa,Victory,Still sealed. Good.,[relieved] Still sealed. Good.,To review,,M5 Rogue,1.10,57_felix_dumas.victory.1
 Felix Dumas,Wolf → Medusa,Victory,I need to make a delivery.,[relieved] I need to make a delivery.,To review,,M5 Rogue,1.10,57_felix_dumas.victory.2
-Dr Priya Deshmukh,Lasher → Sunder,Deploy,"Field Notes, collecting data. Stand by.","[evenly] Field Notes, collecting data. Stand by.",To review,,F2 Command,1.05,58_dr_priya_deshmukh.deploy.0
-Dr Priya Deshmukh,Lasher → Sunder,Deploy,Start a fresh file.,[evenly] Start a fresh file.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.deploy.1
-Dr Priya Deshmukh,Lasher → Sunder,Deploy,Is the probe responding?,[evenly] Is the probe responding?,To review,,F2 Command,1.05,58_dr_priya_deshmukh.deploy.2
-Dr Priya Deshmukh,Lasher → Sunder,Deploy,Field Notes ready.,[evenly] Field Notes ready.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.deploy.3
-Dr Priya Deshmukh,Lasher → Sunder,Kill,Result: confirmed.,[flatly] Result: confirmed.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.kill.0
-Dr Priya Deshmukh,Lasher → Sunder,Kill,Logged.,[flatly] Logged.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.kill.1
-Dr Priya Deshmukh,Lasher → Sunder,Kill,That confirms it.,[flatly] That confirms it.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.kill.2
-Dr Priya Deshmukh,Lasher → Sunder,Kill,Save the reading.,[flatly] Save the reading.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.kill.3
-Dr Priya Deshmukh,Lasher → Sunder,Kill,Another sample.,[flatly] Another sample.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.kill.4
-Dr Priya Deshmukh,Lasher → Sunder,Big kill,That's a publishable result.,[satisfied] That's a publishable result.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.bigkill.0
-Dr Priya Deshmukh,Lasher → Sunder,Big kill,Keep the raw figures.,[satisfied] Keep the raw figures.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.bigkill.1
-Dr Priya Deshmukh,Lasher → Sunder,Big kill,That's quite an outlier.,[satisfied] That's quite an outlier.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.bigkill.2
-Dr Priya Deshmukh,Lasher → Sunder,Hurt,Instruments holding. Mostly.,[evenly] Instruments holding. Mostly.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.hurt.0
-Dr Priya Deshmukh,Lasher → Sunder,Hurt,Check the instruments.,[evenly] Check the instruments.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.hurt.1
-Dr Priya Deshmukh,Lasher → Sunder,Hurt,Did the feed survive?,[evenly] Did the feed survive?,To review,,F2 Command,1.05,58_dr_priya_deshmukh.hurt.2
-Dr Priya Deshmukh,Lasher → Sunder,Low hull,Hull critical. Preserve the data.,[tense] Hull critical. Preserve the data.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.low.0
-Dr Priya Deshmukh,Lasher → Sunder,Low hull,Transmit the results now!,[tense] Transmit the results now!,To review,,F2 Command,1.05,58_dr_priya_deshmukh.low.1
-Dr Priya Deshmukh,Lasher → Sunder,Low hull,Save the only copy!,[tense] Save the only copy!,To review,,F2 Command,1.05,58_dr_priya_deshmukh.low.2
-Dr Priya Deshmukh,Lasher → Sunder,Overload,Overloaded. Instruments dark.,[quickly] Overloaded. Instruments dark.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.overload.0
-Dr Priya Deshmukh,Lasher → Sunder,Overload,I've lost the instruments.,[quickly] I've lost the instruments.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.overload.1
-Dr Priya Deshmukh,Lasher → Sunder,Overload,Overloaded. Mark the gap.,[quickly] Overloaded. Mark the gap.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.overload.2
-Dr Priya Deshmukh,Lasher → Sunder,Ally lost,I have their last position. Sending it now.,[quietly] I have their last position. Sending it now.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.allylost.0
-Dr Priya Deshmukh,Lasher → Sunder,Ally lost,Save the last fix.,[quietly] Save the last fix.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.allylost.1
-Dr Priya Deshmukh,Lasher → Sunder,Ally lost,Look for their beacon.,[quietly] Look for their beacon.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.allylost.2
-Dr Priya Deshmukh,Lasher → Sunder,Victory,Survey complete. Results intact.,[evenly] Survey complete. Results intact.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.victory.0
-Dr Priya Deshmukh,Lasher → Sunder,Victory,Back up everything.,[evenly] Back up everything.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.victory.1
-Dr Priya Deshmukh,Lasher → Sunder,Victory,We have enough for a paper.,[evenly] We have enough for a paper.,To review,,F2 Command,1.05,58_dr_priya_deshmukh.victory.2
+Dr Priya Deshmukh,Lasher → Sunder,Deploy,"Field Notes, collecting data. Stand by.","[evenly] Field Notes, collecting data. Stand by.",To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.deploy.0
+Dr Priya Deshmukh,Lasher → Sunder,Deploy,Start a fresh file.,[evenly] Start a fresh file.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.deploy.1
+Dr Priya Deshmukh,Lasher → Sunder,Deploy,Is the probe responding?,[evenly] Is the probe responding?,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.deploy.2
+Dr Priya Deshmukh,Lasher → Sunder,Deploy,Field Notes ready.,[evenly] Field Notes ready.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.deploy.3
+Dr Priya Deshmukh,Lasher → Sunder,Kill,Result: confirmed.,[flatly] Result: confirmed.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.kill.0
+Dr Priya Deshmukh,Lasher → Sunder,Kill,Logged.,[flatly] Logged.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.kill.1
+Dr Priya Deshmukh,Lasher → Sunder,Kill,That confirms it.,[flatly] That confirms it.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.kill.2
+Dr Priya Deshmukh,Lasher → Sunder,Kill,Save the reading.,[flatly] Save the reading.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.kill.3
+Dr Priya Deshmukh,Lasher → Sunder,Kill,Another sample.,[flatly] Another sample.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.kill.4
+Dr Priya Deshmukh,Lasher → Sunder,Big kill,That's a publishable result.,[satisfied] That's a publishable result.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.bigkill.0
+Dr Priya Deshmukh,Lasher → Sunder,Big kill,Keep the raw figures.,[satisfied] Keep the raw figures.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.bigkill.1
+Dr Priya Deshmukh,Lasher → Sunder,Big kill,That's quite an outlier.,[satisfied] That's quite an outlier.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.bigkill.2
+Dr Priya Deshmukh,Lasher → Sunder,Hurt,Instruments holding. Mostly.,[evenly] Instruments holding. Mostly.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.hurt.0
+Dr Priya Deshmukh,Lasher → Sunder,Hurt,Check the instruments.,[evenly] Check the instruments.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.hurt.1
+Dr Priya Deshmukh,Lasher → Sunder,Hurt,Did the feed survive?,[evenly] Did the feed survive?,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.hurt.2
+Dr Priya Deshmukh,Lasher → Sunder,Low hull,Hull critical. Preserve the data.,[tense] Hull critical. Preserve the data.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.low.0
+Dr Priya Deshmukh,Lasher → Sunder,Low hull,Transmit the results now!,[tense] Transmit the results now!,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.low.1
+Dr Priya Deshmukh,Lasher → Sunder,Low hull,Save the only copy!,[tense] Save the only copy!,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.low.2
+Dr Priya Deshmukh,Lasher → Sunder,Overload,Overloaded. Instruments dark.,[quickly] Overloaded. Instruments dark.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.overload.0
+Dr Priya Deshmukh,Lasher → Sunder,Overload,I've lost the instruments.,[quickly] I've lost the instruments.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.overload.1
+Dr Priya Deshmukh,Lasher → Sunder,Overload,Overloaded. Mark the gap.,[quickly] Overloaded. Mark the gap.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.overload.2
+Dr Priya Deshmukh,Lasher → Sunder,Ally lost,I have their last position. Sending it now.,[quietly] I have their last position. Sending it now.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.allylost.0
+Dr Priya Deshmukh,Lasher → Sunder,Ally lost,Save the last fix.,[quietly] Save the last fix.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.allylost.1
+Dr Priya Deshmukh,Lasher → Sunder,Ally lost,Look for their beacon.,[quietly] Look for their beacon.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.allylost.2
+Dr Priya Deshmukh,Lasher → Sunder,Victory,Survey complete. Results intact.,[evenly] Survey complete. Results intact.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.victory.0
+Dr Priya Deshmukh,Lasher → Sunder,Victory,Back up everything.,[evenly] Back up everything.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.victory.1
+Dr Priya Deshmukh,Lasher → Sunder,Victory,We have enough for a paper.,[evenly] We have enough for a paper.,To review,,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.victory.2
 Oksana Belov,Condor → Heron,Deploy,"Oksana Belov. My ships, my terms.","[warmly] Oksana Belov. My ships, my terms.",To review,,F1 Old Guard,1,59_oksana_belov.deploy.0
 Oksana Belov,Condor → Heron,Deploy,Buyout reporting.,[warmly] Buyout reporting.,To review,,F1 Old Guard,1,59_oksana_belov.deploy.1
 Oksana Belov,Condor → Heron,Deploy,My crews know their jobs.,[warmly] My crews know their jobs.,To review,,F1 Old Guard,1,59_oksana_belov.deploy.2
@@ -1734,8 +1734,8 @@ Mara Venn,Retribution,Death,Nobody burns tod—,[defiant] Nobody burns tod—,To
 Mara Venn,Retribution,Death,Forgive m—,[defiant] Forgive m—,To review,New death line,F3 Carer,1,15_mara_venn.death.1
 Elias Corven,Executor,Death,Not again. Not another—,[gravely] Not again. Not another—,To review,New death line,M2 Patrician,0.95,16_elias_corven.death.0
 Elias Corven,Executor,Death,Tell my family I—,[gravely] Tell my family I—,To review,New death line,M2 Patrician,0.95,16_elias_corven.death.1
-Dr. Nadiya Sol,Legion,Death,Get the patients to the pod—,[urgently] Get the patients to the pod—,To review,New death line,F3 Carer,0.90,17_dr_nadiya_sol.death.0
-Dr. Nadiya Sol,Legion,Death,"Pressure's gone, I—","[urgently] Pressure's gone, I—",To review,New death line,F3 Carer,0.90,17_dr_nadiya_sol.death.1
+Dr. Nadiya Sol,Legion,Death,Get the patients to the pod—,[urgently] Get the patients to the pod—,To review,New death line,L7 Library (Indian female),0.90,17_dr_nadiya_sol.death.0
+Dr. Nadiya Sol,Legion,Death,"Pressure's gone, I—","[urgently] Pressure's gone, I—",To review,New death line,L7 Library (Indian female),0.90,17_dr_nadiya_sol.death.1
 Juno Rask,Afflictor → Harbinger → Doom,Death,Third time's the char—,[strained] Third time's the char—,To review,New death line,F4 Firebrand,1.05,18_juno_rask.death.0
 Juno Rask,Afflictor → Harbinger → Doom,Death,Ha. Here we go agai—,[strained] Ha. Here we go agai—,To review,New death line,F4 Firebrand,1.05,18_juno_rask.death.1
 Elias Finch,Tempest → Fury,Death,Ah. That capacitor was not st—,[urgently] Ah. That capacitor was not st—,To review,New death line,M4 Boffin,1.10,19_elias_finch.death.0
@@ -1758,8 +1758,8 @@ Commander Tamsin Dacre,Shrike → Fury,Death,"Quietus, going dar—","[tense] Qu
 Commander Tamsin Dacre,Shrike → Fury,Death,"Break contact, br—","[tense] Break contact, br—",To review,New death line,F2 Command,1.05,27_commander_tamsin_dacre.death.1
 Sister Ysabet,Vanguard → Enforcer → Dominator,Death,I have not given leave t—,[fervently] I have not given leave t—,To review,New death line,F3 Carer,0.95,28_sister_ysabet.death.0
 Sister Ysabet,Vanguard → Enforcer → Dominator,Death,Stand between them and—,[fervently] Stand between them and—,To review,New death line,F3 Carer,0.95,28_sister_ysabet.death.1
-Octavian Rehn,Fury → Odyssey,Death,This is most undign—,[tense] This is most undign—,To review,New death line,M2 Patrician,0.95,29_octavian_rehn.death.0
-Octavian Rehn,Fury → Odyssey,Death,Account for my peo—,[tense] Account for my peo—,To review,New death line,M2 Patrician,0.95,29_octavian_rehn.death.1
+Octavian Rehn,Fury → Odyssey,Death,This is most undign—,[tense] This is most undign—,To review,New death line,L6 Library (Indian male),0.95,29_octavian_rehn.death.0
+Octavian Rehn,Fury → Odyssey,Death,Account for my peo—,[tense] Account for my peo—,To review,New death line,L6 Library (Indian male),0.95,29_octavian_rehn.death.1
 Ilya Chen,Scarab → Medusa → Fury,Death,Signal lo—,[tense] Signal lo—,To review,New death line,F5 Quicksilver,1.10,30_ilya_chen.death.0
 Ilya Chen,Scarab → Medusa → Fury,Death,Redact th—,[tense] Redact th—,To review,New death line,F5 Quicksilver,1.10,30_ilya_chen.death.1
 Dax Mercer,Brawler → Hammerhead → Eagle,Death,"Okay, that's a final not—","[tense] Okay, that's a final not—",To review,New death line,M5 Rogue,1,31_dax_mercer.death.0
@@ -1770,16 +1770,16 @@ Lieutenant Branka Drazic,Centurion → Enforcer → Dominator,Death,Requesting r
 Lieutenant Branka Drazic,Centurion → Enforcer → Dominator,Death,Take my posit—,[defiant] Take my posit—,To review,New death line,F2 Command,1.05,33_lieutenant_branka_drazic.death.1
 Commander Gideon Shaw,Condor → Heron,Death,Wave them off! Wave—,[strained] Wave them off! Wave—,To review,New death line,M3 Steady Hand,0.95,34_commander_gideon_shaw.death.0
 Commander Gideon Shaw,Condor → Heron,Death,"Pilots, don't come b—","[strained] Pilots, don't come b—",To review,New death line,M3 Steady Hand,0.95,34_commander_gideon_shaw.death.1
-Captain Rhea Vance,Falcon → Conquest,Death,Out of chan—,[strained] Out of chan—,To review,New death line,F1 Old Guard,1,35_captain_rhea_vance.death.0
-Captain Rhea Vance,Falcon → Conquest,Death,I'll explain la—,[strained] I'll explain la—,To review,New death line,F1 Old Guard,1,35_captain_rhea_vance.death.1
+Captain Rhea Vance,Falcon → Conquest,Death,Out of chan—,[strained] Out of chan—,To review,New death line,L7 Library (Indian female),1,35_captain_rhea_vance.death.0
+Captain Rhea Vance,Falcon → Conquest,Death,I'll explain la—,[strained] I'll explain la—,To review,New death line,L7 Library (Indian female),1,35_captain_rhea_vance.death.1
 Tomas Greaves,Mule → Venture,Death,"If they ask, I was never h—","[tense] If they ask, I was never h—",To review,New death line,M1 Grafter,1,36_tomas_greaves.death.0
 Tomas Greaves,Mule → Venture,Death,Time to le—,[tense] Time to le—,To review,New death line,M1 Grafter,1,36_tomas_greaves.death.1
 Jett Halden,Kite → Falcon,Death,There was ro—,[urgently] There was ro—,To review,New death line,L2 Library (Jett),1.15,37_jett_halden.death.0
 Jett Halden,Kite → Falcon,Death,Watch th—,[urgently] Watch th—,To review,New death line,L2 Library (Jett),1.15,37_jett_halden.death.1
 Mavis Tolland,Buffalo → Colossus,Death,Check the stra—,[worried] Check the stra—,To review,New death line,F1 Old Guard,1.05,38_mavis_tolland.death.0
 Mavis Tolland,Buffalo → Colossus,Death,Use the reser—,[worried] Use the reser—,To review,New death line,F1 Old Guard,1.05,38_mavis_tolland.death.1
-Dr. Selene Arct,Aurora → Odyssey,Death,"Echo, are you still th—","[strained] Echo, are you still th—",To review,New death line,F3 Carer,0.90,39_dr_selene_arct.death.0
-Dr. Selene Arct,Aurora → Odyssey,Death,Don't let me disapp—,[strained] Don't let me disapp—,To review,New death line,F3 Carer,0.90,39_dr_selene_arct.death.1
+Dr. Selene Arct,Aurora → Odyssey,Death,"Echo, are you still th—","[strained] Echo, are you still th—",To review,New death line,L7 Library (Indian female),0.90,39_dr_selene_arct.death.0
+Dr. Selene Arct,Aurora → Odyssey,Death,Don't let me disapp—,[strained] Don't let me disapp—,To review,New death line,L7 Library (Indian female),0.90,39_dr_selene_arct.death.1
 Unit ECHO-7,Manticore → Eagle,Death,"Connection lo— lo— lost. Selene, I—","[tense] Connection lo— lo— lost. Selene, I—",To review,New death line,L4 Library (ECHO-7),0.95,40_unit_echo_7.death.0
 Unit ECHO-7,Manticore → Eagle,Death,Do not close the conn—,[tense] Do not close the conn—,To review,New death line,L4 Library (ECHO-7),0.95,40_unit_echo_7.death.1
 Corvin Rook,Eagle → Conquest,Death,"Crows, scat—","[strained] Crows, scat—",To review,New death line,M3 Steady Hand,0.90,41_corvin_rook.death.0
@@ -1816,8 +1816,8 @@ Bridget Penrose,Enforcer → Dominator → Onslaught,Death,I'm not leaving y—,
 Bridget Penrose,Enforcer → Dominator → Onslaught,Death,Stay with the slow—,[urgently] Stay with the slow—,To review,New death line,F3 Carer,1,56_bridget_penrose.death.1
 Felix Dumas,Wolf → Medusa,Death,Return to sen—,[worried] Return to sen—,To review,New death line,M5 Rogue,1.10,57_felix_dumas.death.0
 Felix Dumas,Wolf → Medusa,Death,Checking the exi—,[worried] Checking the exi—,To review,New death line,M5 Rogue,1.10,57_felix_dumas.death.1
-Dr Priya Deshmukh,Lasher → Sunder,Death,Transmit the res—,[tense] Transmit the res—,To review,New death line,F2 Command,1.05,58_dr_priya_deshmukh.death.0
-Dr Priya Deshmukh,Lasher → Sunder,Death,Data incomp—,[tense] Data incomp—,To review,New death line,F2 Command,1.05,58_dr_priya_deshmukh.death.1
+Dr Priya Deshmukh,Lasher → Sunder,Death,Transmit the res—,[tense] Transmit the res—,To review,New death line,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.death.0
+Dr Priya Deshmukh,Lasher → Sunder,Death,Data incomp—,[tense] Data incomp—,To review,New death line,L7 Library (Indian female),1.05,58_dr_priya_deshmukh.death.1
 Oksana Belov,Condor → Heron,Death,"My ship, my ter—","[urgently] My ship, my ter—",To review,New death line,F1 Old Guard,1,59_oksana_belov.death.0
 Oksana Belov,Condor → Heron,Death,Get my crew cl—,[urgently] Get my crew cl—,To review,New death line,F1 Old Guard,1,59_oksana_belov.death.1
 Beatrice Havelock,Brawler → Hammerhead → Eradicator,Death,I did not yi—,[gravely] I did not yi—,Approved,New death line,F2 Command,0.95,60_beatrice_havelock.death.0
