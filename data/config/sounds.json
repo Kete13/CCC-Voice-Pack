@@ -10149,6 +10149,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_56_bridget_penrose_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_death_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_death_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_kill_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_kill_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_kill_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_kill_3": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_kill_4": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_low_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_low_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_low_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_overload_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_overload_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_overload_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_victory_0": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_victory_1": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_56_bridget_penrose_victory_2": [
+  {
+   "file": "sounds/ccc_voices/56_bridget_penrose/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_57_felix_dumas_allylost_0": [
   {
    "file": "sounds/ccc_voices/57_felix_dumas/allylost_0.ogg",
