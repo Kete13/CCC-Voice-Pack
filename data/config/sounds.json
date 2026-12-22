@@ -4465,6 +4465,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_58_dr_priya_deshmukh_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_death_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_death_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_kill_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_kill_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_kill_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_kill_3": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_kill_4": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_low_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_low_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_low_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_overload_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_overload_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_overload_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_victory_0": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_victory_1": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_58_dr_priya_deshmukh_victory_2": [
+  {
+   "file": "sounds/ccc_voices/58_dr_priya_deshmukh/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_59_oksana_belov_allylost_0": [
   {
    "file": "sounds/ccc_voices/59_oksana_belov/allylost_0.ogg",
