@@ -4262,6 +4262,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_36_tomas_greaves_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_death_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_death_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_kill_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_kill_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_kill_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_kill_3": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_kill_4": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_low_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_low_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_low_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_overload_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_overload_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_overload_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_victory_0": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_victory_1": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_36_tomas_greaves_victory_2": [
+  {
+   "file": "sounds/ccc_voices/36_tomas_greaves/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_39_dr_selene_arct_allylost_0": [
   {
    "file": "sounds/ccc_voices/39_dr_selene_arct/allylost_0.ogg",
