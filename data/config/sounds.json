@@ -7713,6 +7713,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_38_mavis_tolland_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_death_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_death_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_kill_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_kill_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_kill_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_kill_3": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_kill_4": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_low_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_low_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_low_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_overload_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_overload_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_overload_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_victory_0": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_victory_1": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_38_mavis_tolland_victory_2": [
+  {
+   "file": "sounds/ccc_voices/38_mavis_tolland/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_39_dr_selene_arct_allylost_0": [
   {
    "file": "sounds/ccc_voices/39_dr_selene_arct/allylost_0.ogg",
