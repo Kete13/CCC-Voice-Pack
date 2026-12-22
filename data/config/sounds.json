@@ -2841,6 +2841,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_20_petra_korr_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_death_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_death_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_kill_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_kill_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_kill_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_kill_3": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_kill_4": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_low_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_low_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_low_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_overload_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_overload_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_overload_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_victory_0": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_victory_1": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_20_petra_korr_victory_2": [
+  {
+   "file": "sounds/ccc_voices/20_petra_korr/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_21_mei_arakawa_allylost_0": [
   {
    "file": "sounds/ccc_voices/21_mei_arakawa/allylost_0.ogg",
