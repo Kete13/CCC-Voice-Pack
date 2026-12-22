@@ -1623,6 +1623,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_17_dr_nadiya_sol_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_death_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_death_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_kill_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_kill_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_kill_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_kill_3": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_kill_4": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_low_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_low_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_low_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_overload_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_overload_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_overload_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_victory_0": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_victory_1": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_17_dr_nadiya_sol_victory_2": [
+  {
+   "file": "sounds/ccc_voices/17_dr_nadiya_sol/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_21_mei_arakawa_allylost_0": [
   {
    "file": "sounds/ccc_voices/21_mei_arakawa/allylost_0.ogg",
