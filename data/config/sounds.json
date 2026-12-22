@@ -8322,6 +8322,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_57_felix_dumas_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_death_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_death_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_kill_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_kill_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_kill_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_kill_3": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_kill_4": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_low_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_low_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_low_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_overload_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_overload_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_overload_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_victory_0": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_victory_1": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_57_felix_dumas_victory_2": [
+  {
+   "file": "sounds/ccc_voices/57_felix_dumas/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_58_dr_priya_deshmukh_allylost_0": [
   {
    "file": "sounds/ccc_voices/58_dr_priya_deshmukh/allylost_0.ogg",
