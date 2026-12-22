@@ -1,4 +1,207 @@
 {
+ "ccc_voice_00_irena_voss_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_death_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_death_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_kill_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_kill_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_kill_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_kill_3": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_kill_4": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_low_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_low_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_low_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_overload_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_overload_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_overload_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_victory_0": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_victory_1": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_00_irena_voss_victory_2": [
+  {
+   "file": "sounds/ccc_voices/00_irena_voss/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_01_sable_okonkwo_allylost_0": [
   {
    "file": "sounds/ccc_voices/01_sable_okonkwo/allylost_0.ogg",
