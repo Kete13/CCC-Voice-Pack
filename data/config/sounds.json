@@ -6698,6 +6698,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_45_tamsin_grey_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_death_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_death_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_kill_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_kill_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_kill_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_kill_3": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_kill_4": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_low_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_low_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_low_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_overload_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_overload_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_overload_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_victory_0": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_victory_1": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_45_tamsin_grey_victory_2": [
+  {
+   "file": "sounds/ccc_voices/45_tamsin_grey/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_46_elian_voss_allylost_0": [
   {
    "file": "sounds/ccc_voices/46_elian_voss/allylost_0.ogg",
