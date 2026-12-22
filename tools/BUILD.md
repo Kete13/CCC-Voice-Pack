@@ -31,6 +31,8 @@ Each run is capped by `max_characters_per_run` in `manifest/settings.json`, and 
 
 Edit `post_process` in `manifest/settings.json`, then run `python3 tools/apply_radio.py` to rebuild every game file from the masters. No credits are used.
 
+Captains who share a voice are told apart by `captain_pitch` in `post_process`: a pitch shift (not speed) per captain folder, such as `"47_valeria": 0.88`. Change it and re-run `python3 tools/apply_radio.py <captain folder>`.
+
 Death lines (`death_0.ogg`, `death_1.ogg`) also get `death_tail`: the last moment of speech is trimmed (`trim_end` seconds) and the signal dies in a static burst (`static`), so the line always ends mid-word.
 
 ## 4. Refresh the sound list

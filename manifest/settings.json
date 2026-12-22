@@ -21,6 +21,15 @@
       "_comment": "Death lines only: trim_end seconds are cut from the end of the speech, then the signal dies in this static burst.",
       "trim_end": 0.12,
       "static": "anoisesrc=c=white:a=0.35:d=0.45:r=44100,highpass=f=700,lowpass=f=3800,acrusher=bits=6:mode=log:aa=1,afade=t=out:st=0.1:d=0.35,aformat=sample_rates=44100:channel_layouts=mono"
+    },
+    "captain_pitch": {
+      "_comment": "Pitch (not speed) per captain, baked in with the radio effect, to tell apart captains who share a voice. 1 or missing is unchanged.",
+      "47_valeria": 0.88,
+      "14_seraphine_marr": 1.12,
+      "01_sable_okonkwo": 0.88,
+      "21_mei_arakawa": 1.12,
+      "08_darius_holt": 0.88,
+      "04_lin_qadir": 1.1
     }
   }
 }

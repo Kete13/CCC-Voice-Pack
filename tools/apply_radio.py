@@ -20,15 +20,20 @@ def duration(path):
 
 
 def process(src, dest, pp):
-    """Death lines (death_<n>.ogg) also get the "death_tail": the last moment of speech is cut off and the
+    """A captain listed in "captain_pitch" is shifted in pitch, not speed. Death lines (death_<n>.ogg) also get the "death_tail": the last moment of speech is cut off and the
     signal dies in a burst of static, so the line ends mid-word however the voice delivered it."""
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    graph = (f"[0]aformat=sample_fmts=fltp,{pp['voice_filter']}[v];{pp['noise']}[n];"
+    pre = "aformat=sample_fmts=fltp"
+    pitch = (pp.get("captain_pitch") or {}).get(os.path.basename(os.path.dirname(dest)))
+    if isinstance(pitch, (int, float)) and pitch != 1:
+        # Pitch only: the rate change raises or lowers pitch and speed, atempo puts the speed back.
+        pre += f",aresample=44100,asetrate={44100 * pitch:.0f},aresample=44100,atempo={1 / pitch:.5f}"
+    graph = (f"[0]{pre},{pp['voice_filter']}[v];{pp['noise']}[n];"
              f"[v][n]amix=inputs=2:duration=first:normalize=0,{pp['loudness']}[out]")
     tail = pp.get("death_tail")
     if tail and os.path.basename(dest).startswith("death_"):
         end = max(0.3, duration(src) - tail["trim_end"])
-        graph = (f"[0]aformat=sample_fmts=fltp,atrim=end={end:.3f},{pp['voice_filter']}[v];{pp['noise']}[n];"
+        graph = (f"[0]{pre},atrim=end={end:.3f},{pp['voice_filter']}[v];{pp['noise']}[n];"
                  f"[v][n]amix=inputs=2:duration=first:normalize=0,{pp['loudness']}[speech];"
                  f"{tail['static']}[st];[speech][st]concat=n=2:v=0:a=1[out]")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-filter_complex", graph,
