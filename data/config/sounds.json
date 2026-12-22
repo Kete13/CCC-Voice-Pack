@@ -3856,6 +3856,209 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_50_jill_allylost_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/allylost_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_allylost_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/allylost_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_allylost_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/allylost_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_bigkill_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/bigkill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_bigkill_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/bigkill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_bigkill_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/bigkill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_death_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_death_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_deploy_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/deploy_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_deploy_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/deploy_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_deploy_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/deploy_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_deploy_3": [
+  {
+   "file": "sounds/ccc_voices/50_jill/deploy_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_hurt_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/hurt_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_hurt_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/hurt_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_hurt_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/hurt_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_kill_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/kill_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_kill_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/kill_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_kill_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/kill_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_kill_3": [
+  {
+   "file": "sounds/ccc_voices/50_jill/kill_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_kill_4": [
+  {
+   "file": "sounds/ccc_voices/50_jill/kill_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_low_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/low_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_low_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/low_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_low_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/low_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_overload_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/overload_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_overload_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/overload_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_overload_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/overload_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_victory_0": [
+  {
+   "file": "sounds/ccc_voices/50_jill/victory_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_victory_1": [
+  {
+   "file": "sounds/ccc_voices/50_jill/victory_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_50_jill_victory_2": [
+  {
+   "file": "sounds/ccc_voices/50_jill/victory_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_51_jack_allylost_0": [
   {
    "file": "sounds/ccc_voices/51_jack/allylost_0.ogg",
