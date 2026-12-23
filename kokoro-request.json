@@ -1,6 +1,6 @@
 {
   "_comment": "Committing a change to this file starts a free Kokoro run (no ElevenLabs credits). ai_lines: every AI personality line in every look's chosen voice (tools/kokoro_ai.py). voices or takes: test runs (tools/kokoro_test.py).",
-  "request_id": "k006-ai-lines",
+  "request_id": "k007-ai-death-lines",
   "ai_lines": true,
   "force": false
 }
