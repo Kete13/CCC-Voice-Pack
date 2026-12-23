@@ -19,12 +19,31 @@ def duration(path):
     return float(out)
 
 
+_VOICES = None
+
+
+def line_voice(folder, stem):
+    """The first word of a line's voice in manifest/lines.csv (such as F4), for a captain with lines in two voices."""
+    global _VOICES
+    if _VOICES is None:
+        import csv
+        _VOICES = {}
+        with open(os.path.join(ROOT, "manifest", "lines.csv"), encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                cap, event, variant = r["Line ID"].split(".")
+                _VOICES[(cap, f"{event}_{variant}")] = r["Voice"].split(" ")[0]
+    return _VOICES.get((folder, stem))
+
+
 def process(src, dest, pp):
     """A captain listed in "captain_pitch" is shifted in pitch, not speed. Death lines (death_<n>.ogg) also get the "death_tail": the last moment of speech is cut off and the
     signal dies in a burst of static, so the line ends mid-word however the voice delivered it."""
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     pre = "aformat=sample_fmts=fltp"
-    pitch = (pp.get("captain_pitch") or {}).get(os.path.basename(os.path.dirname(dest)))
+    folder = os.path.basename(os.path.dirname(dest))
+    pitch = (pp.get("captain_pitch") or {}).get(folder)
+    if isinstance(pitch, dict):
+        pitch = pitch.get(line_voice(folder, os.path.basename(dest)[:-4]))
     if isinstance(pitch, (int, float)) and pitch != 1:
         # Pitch only: the rate change raises or lowers pitch and speed, atempo puts the speed back.
         pre += f",aresample=44100,asetrate={44100 * pitch:.0f},aresample=44100,atempo={1 / pitch:.5f}"
