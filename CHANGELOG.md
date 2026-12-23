@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Every captain who shares a voice now has its own pitch (speed unchanged), so the 58 captains on shared voices can be told apart: women from 0.88 to 1.12, men from 0.88 to 1.10. The Ninth Throne's Valeria lines match Valeria and its Aurelian lines match Aurelian. The 5 captains with a voice of their own are unchanged.
+
 ## 0.1.0 (unreleased)
 
 - Captain voices for Anouk Bisset (53) and Edith Farrow (62): 29 lines each. Free-plan audio unless the PRs say otherwise; listen before release.
