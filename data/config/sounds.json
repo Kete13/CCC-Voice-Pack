@@ -12893,6 +12893,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_animalistic_aggressive_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/aggressive/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_aggressive_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/aggressive/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_aggressive_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/aggressive/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_aggressive_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/aggressive/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_aggressive_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/aggressive/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_animalistic_aggressive_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/animalistic/aggressive/engage_0.ogg",
@@ -13134,6 +13169,41 @@
  "ccc_voice_ai_animalistic_cautious_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/animalistic/cautious/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_cautious_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/cautious/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_cautious_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/cautious/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_cautious_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/cautious/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_cautious_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/cautious/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_cautious_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/cautious/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -14041,6 +14111,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_animalistic_reckless_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/reckless/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_reckless_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/reckless/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_reckless_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/reckless/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_reckless_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/reckless/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_reckless_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/reckless/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_animalistic_reckless_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/animalistic/reckless/engage_0.ogg",
@@ -14282,6 +14387,41 @@
  "ccc_voice_ai_animalistic_steady_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/animalistic/steady/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_steady_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/steady/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_steady_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/steady/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_steady_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/steady/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_steady_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/steady/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_animalistic_steady_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/animalistic/steady/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -14531,6 +14671,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_female_aggressive_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/female/aggressive/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_aggressive_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/female/aggressive/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_aggressive_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/female/aggressive/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_aggressive_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/female/aggressive/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_aggressive_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/female/aggressive/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_female_aggressive_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/female/aggressive/engage_0.ogg",
@@ -14772,6 +14947,41 @@
  "ccc_voice_ai_female_cautious_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/female/cautious/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_cautious_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/female/cautious/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_cautious_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/female/cautious/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_cautious_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/female/cautious/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_cautious_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/female/cautious/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_cautious_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/female/cautious/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -15679,6 +15889,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_female_reckless_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/female/reckless/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_reckless_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/female/reckless/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_reckless_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/female/reckless/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_reckless_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/female/reckless/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_reckless_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/female/reckless/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_female_reckless_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/female/reckless/engage_0.ogg",
@@ -15920,6 +16165,41 @@
  "ccc_voice_ai_female_steady_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/female/steady/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_steady_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/female/steady/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_steady_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/female/steady/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_steady_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/female/steady/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_steady_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/female/steady/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_female_steady_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/female/steady/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -16169,6 +16449,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_male_aggressive_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/male/aggressive/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_aggressive_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/male/aggressive/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_aggressive_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/male/aggressive/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_aggressive_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/male/aggressive/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_aggressive_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/male/aggressive/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_male_aggressive_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/male/aggressive/engage_0.ogg",
@@ -16410,6 +16725,41 @@
  "ccc_voice_ai_male_cautious_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/male/cautious/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_cautious_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/male/cautious/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_cautious_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/male/cautious/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_cautious_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/male/cautious/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_cautious_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/male/cautious/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_cautious_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/male/cautious/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -17317,6 +17667,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_male_reckless_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/male/reckless/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_reckless_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/male/reckless/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_reckless_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/male/reckless/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_reckless_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/male/reckless/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_reckless_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/male/reckless/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_male_reckless_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/male/reckless/engage_0.ogg",
@@ -17558,6 +17943,41 @@
  "ccc_voice_ai_male_steady_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/male/steady/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_steady_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/male/steady/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_steady_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/male/steady/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_steady_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/male/steady/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_steady_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/male/steady/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_male_steady_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/male/steady/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -17807,6 +18227,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_other_aggressive_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/other/aggressive/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_aggressive_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/other/aggressive/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_aggressive_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/other/aggressive/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_aggressive_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/other/aggressive/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_aggressive_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/other/aggressive/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_other_aggressive_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/other/aggressive/engage_0.ogg",
@@ -18048,6 +18503,41 @@
  "ccc_voice_ai_other_cautious_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/other/cautious/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_cautious_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/other/cautious/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_cautious_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/other/cautious/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_cautious_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/other/cautious/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_cautious_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/other/cautious/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_cautious_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/other/cautious/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -18955,6 +19445,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_other_reckless_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/other/reckless/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_reckless_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/other/reckless/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_reckless_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/other/reckless/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_reckless_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/other/reckless/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_reckless_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/other/reckless/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_other_reckless_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/other/reckless/engage_0.ogg",
@@ -19196,6 +19721,41 @@
  "ccc_voice_ai_other_steady_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/other/steady/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_steady_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/other/steady/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_steady_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/other/steady/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_steady_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/other/steady/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_steady_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/other/steady/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_other_steady_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/other/steady/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -19445,6 +20005,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_robotic_aggressive_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/aggressive/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_aggressive_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/aggressive/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_aggressive_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/aggressive/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_aggressive_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/aggressive/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_aggressive_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/aggressive/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_robotic_aggressive_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/robotic/aggressive/engage_0.ogg",
@@ -19686,6 +20281,41 @@
  "ccc_voice_ai_robotic_cautious_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/robotic/cautious/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_cautious_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/cautious/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_cautious_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/cautious/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_cautious_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/cautious/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_cautious_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/cautious/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_cautious_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/cautious/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
@@ -20593,6 +21223,41 @@
    "volume": 1.0
   }
  ],
+ "ccc_voice_ai_robotic_reckless_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/reckless/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_reckless_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/reckless/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_reckless_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/reckless/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_reckless_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/reckless/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_reckless_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/reckless/death_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
  "ccc_voice_ai_robotic_reckless_engage_0": [
   {
    "file": "sounds/ccc_voices/ai/robotic/reckless/engage_0.ogg",
@@ -20834,6 +21499,41 @@
  "ccc_voice_ai_robotic_steady_damage_4": [
   {
    "file": "sounds/ccc_voices/ai/robotic/steady/damage_4.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_steady_death_0": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/steady/death_0.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_steady_death_1": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/steady/death_1.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_steady_death_2": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/steady/death_2.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_steady_death_3": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/steady/death_3.ogg",
+   "pitch": 1.0,
+   "volume": 1.0
+  }
+ ],
+ "ccc_voice_ai_robotic_steady_death_4": [
+  {
+   "file": "sounds/ccc_voices/ai/robotic/steady/death_4.ogg",
    "pitch": 1.0,
    "volume": 1.0
   }
