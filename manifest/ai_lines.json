@@ -65,6 +65,13 @@
      "Done already?",
      "Still racing. Simulated pulse, real thrill.",
      "Next time, fewer shields."
+    ],
+    "death": [
+     "Worth it. Every second of i—",
+     "Again! Let's do that agai—",
+     "Was that all they had? Was that—",
+     "Throttle's still open, I can—",
+     "Best fight I ever ha—"
     ]
    }
   },
@@ -119,6 +126,13 @@
      "The field is ours.",
      "Clean. Faster next time.",
      "Who else wants to try?"
+    ],
+    "death": [
+     "Not finished. I am not fini—",
+     "Target still in range. Targ—",
+     "Keep hunting. Keep hun—",
+     "They bleed too. Remember th—",
+     "I will not be the last to fa—"
     ]
    }
   },
@@ -173,6 +187,13 @@
      "Hostiles cleared. Standing down.",
      "Mission complete.",
      "All targets accounted for."
+    ],
+    "death": [
+     "Hull integrity zero. Logging final sta—",
+     "It has been an honour to ser—",
+     "Handing over. Transfer comple—",
+     "All stations, I am goi—",
+     "Continue the mission. Continue the mis—"
     ]
    }
   },
@@ -227,6 +248,13 @@
      "Field clear. Still scanning.",
      "Done. Let us not do that again soon.",
      "Victory. Running damage reports."
+    ],
+    "death": [
+     "The odds were never in our fav—",
+     "I said it was a bad idea. I said it w—",
+     "Survival probability zero. Not a surpri—",
+     "Withdraw the others. Please, with—",
+     "Log it. Tell them I counted the—"
     ]
    }
   }
